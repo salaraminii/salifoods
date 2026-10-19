@@ -1,0 +1,13 @@
+{
+  "source": "User attachment image(20261010-205311).png",
+  "date": "2026-10-10",
+  "nativeDimensions": [
+    533,
+    744
+  ],
+  "outputs": [
+    "public/assets/home/catalogue-cover-320.webp",
+    "public/assets/home/catalogue-cover-533.webp"
+  ],
+  "postProcessing": "Archived proportional WebP exports of the supplied catalogue cover. Current runtime uses its text-free landscape adaptation documented in docs/updated-visuals.json."
+}

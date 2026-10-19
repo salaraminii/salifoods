@@ -1,0 +1,75 @@
+{
+  "mode": "real downloaded photographs; no imagegen",
+  "selected": [
+    "piarom-dates",
+    "mazafati-bam-dates"
+  ],
+  "entries": [
+    {
+      "id": "piarom-dates",
+      "file": "piarom-dates-original.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%85%D8%A7_%D9%BE%DB%8C%D8%A7%D8%B1%D9%85.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/d/d7/%D8%AE%D8%B1%D9%85%D8%A7_%D9%BE%DB%8C%D8%A7%D8%B1%D9%85.jpg",
+      "author": "Behnam N",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "nativeWidth": 1600,
+      "nativeHeight": 1200,
+      "description": "Actual Piarom dates in carton. Long narrow brown date fruit with wrinkled thin skin. Candid photograph, modest sharpness; no branding or watermark. Wikimedia own-work photograph dated 24 July 2018.",
+      "attribution": "Piarom dates — Behnam N, Wikimedia Commons, CC BY 4.0. Resized and converted to WebP; no content edits.",
+      "descriptionSupport": [
+        {
+          "url": "https://www.yarifarm.com/products/dates-piarom.php",
+          "supported": "Piarom is a semi-dry date with thin black-brown skin, produced around Hajjiabad, Hormozgan."
+        }
+      ],
+      "outputs": [
+        "public/assets/dates/references/piarom-dates-320.webp",
+        "public/assets/dates/references/piarom-dates-640.webp",
+        "public/assets/dates/references/piarom-dates-960.webp",
+        "public/assets/dates/references/piarom-dates-detail.webp"
+      ],
+      "modifications": "Proportional downsampling and WebP encoding only. No crop, padding, background replacement, enlargement or generative edits.",
+      "qa": "Original and all exports fully decoded; dimensions checked; original proportions retained; no enlargement.",
+      "detailDimensions": [
+        1600,
+        1200
+      ],
+      "webDetailPolicy": "Detail capped at 3200px wide for performance; original native dimensions and file retained."
+    },
+    {
+      "id": "mazafati-bam-dates",
+      "file": "mazafati-dates-macro-original.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mazafati_dates_-_whole,_halved_and_seed.jpg",
+      "sourceImage": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mazafati_dates_-_whole%2C_halved_and_seed.jpg",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "nativeWidth": 8256,
+      "nativeHeight": 5504,
+      "description": "Actual Mazafati date, whole and halved with seed. Grown in Iran per photographer's description; photograph does not establish this specimen's exact Bam provenance. Product-only macro photo, no watermark or text. Featured Commons photograph dated 6 February 2022. Photographer used focus stacking of 47 photographs; no generative AI.",
+      "attribution": "Mazafati dates — Ivar Leidus, Wikimedia Commons, CC BY-SA 4.0. Resized and converted to WebP; no content edits. Image derivatives remain CC BY-SA 4.0.",
+      "descriptionSupport": [
+        {
+          "url": "https://amootiranian.com/landing/iran-dates-ads.html",
+          "supported": "Exporter sources Mazafati dates directly from Bam; describes the rutab stage as soft, dark and sweet."
+        }
+      ],
+      "outputs": [
+        "public/assets/dates/references/mazafati-bam-dates-320.webp",
+        "public/assets/dates/references/mazafati-bam-dates-640.webp",
+        "public/assets/dates/references/mazafati-bam-dates-960.webp",
+        "public/assets/dates/references/mazafati-bam-dates-detail.webp"
+      ],
+      "modifications": "Proportional downsampling and WebP encoding only. No crop, padding, background replacement, enlargement or generative edits.",
+      "qa": "Original and all exports fully decoded; dimensions checked; original proportions retained; no enlargement.",
+      "detailDimensions": [
+        3200,
+        2133
+      ],
+      "webDetailPolicy": "Detail capped at 3200px wide for performance; original native dimensions and file retained."
+    }
+  ],
+  "date": "2026-10-10",
+  "postProcessing": "Real source photos retained as references. Proportional downsampling/WebP encoding only; current date presentation files are generated assets documented separately."
+}

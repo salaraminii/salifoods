@@ -1,0 +1,147 @@
+{
+  "mode": "built-in imagegen",
+  "entries": [
+    {
+      "id": "apple",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating clear warm amber-gold apple juice concentrate, naturally translucent amber colour in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/apple-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/apple-application-320.webp",
+        "public/assets/applications/apple-application-640.webp",
+        "public/assets/applications/apple-application-960.webp",
+        "public/assets/applications/apple-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "pomegranate",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating deep garnet-red pomegranate juice concentrate, naturally dark ruby thick syrup-like liquid in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/pomegranate-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/pomegranate-application-320.webp",
+        "public/assets/applications/pomegranate-application-640.webp",
+        "public/assets/applications/pomegranate-application-960.webp",
+        "public/assets/applications/pomegranate-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "orange",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating deep warm orange orange-juice concentrate, cloudy thick fluid with fine suspended fruit solids in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/orange-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/orange-application-320.webp",
+        "public/assets/applications/orange-application-640.webp",
+        "public/assets/applications/orange-application-960.webp",
+        "public/assets/applications/orange-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "sour-cherry",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating dark red sour-cherry juice concentrate, translucent burgundy edges in its thick red syrup-like fluid in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/sour-cherry-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/sour-cherry-application-320.webp",
+        "public/assets/applications/sour-cherry-application-640.webp",
+        "public/assets/applications/sour-cherry-application-960.webp",
+        "public/assets/applications/sour-cherry-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "carrot",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating earthy carrot-orange juice concentrate, cloudy orange thick fluid with fine suspended vegetable solids in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/carrot-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/carrot-application-320.webp",
+        "public/assets/applications/carrot-application-640.webp",
+        "public/assets/applications/carrot-application-960.webp",
+        "public/assets/applications/carrot-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "plum",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating dark ruby-purple plum juice concentrate, thick fluid with deep burgundy-plum colour in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/plum-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/plum-application-320.webp",
+        "public/assets/applications/plum-application-640.webp",
+        "public/assets/applications/plum-application-960.webp",
+        "public/assets/applications/plum-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    },
+    {
+      "id": "grape",
+      "prompt": "Use case: product-mockup.\nAsset type: secondary 'Concentrate application' illustrative photo for food ingredient website.\nInput image 1: supporting reference ONLY for ingredient family and the forest-green scene palette/light style. It is NOT the concentrate's actual appearance. Do not reproduce its fruit bowl.\nPrimary request: Create a believable photographic close-up demonstrating deep purple-ruby grape juice concentrate, translucent wine-red edges in dark thick fluid in concentrated liquid form. Use one small unlabelled cylindrical clear-glass vessel with a wide open mouth, half filled with the concentrate. A simple small brushed stainless spoon extends diagonally into view above the vessel, with a modest short thick liquid ribbon running off the spoon back into the vessel. Viscosity should be understandable; the main subject is concentrated LIQUID rather than whole fruit. Entire vessel, its base, its rim and its contents fully visible, spoon's bowl visible, no hands. Square frame, vessel centered occupying about sixty percent, small clear border around all objects.\nScene/backdrop: seamless deep forest-green #0b2e23 tabletop and backdrop matching supporting photo; understated soft window daylight from left, natural shadows, realistic subtle glass reflections. Close macro food photography with genuine material texture; glass must look physically plausible, no CGI gloss, neon colours or stylized effects. Concentrate surface has a visible meniscus and gentle ripple where the ribbon meets it, not foam or splash.\nConstraints: This is a GENERIC ILLUSTRATIVE application example. Exact supplied product clarity, colour, viscosity and numerical specifications are unknown; no claims, measurement scales or numbers. No fresh fruit bowl, no whole fruit as main subject, no garnish, leaves, people, hands, packages, bottles with labels, brands, certification claims, words, watermarks or logos. A single simple spoon and clear unmarked vessel only. Do not portray the concentrate as jam chunks or fresh fruit pieces.",
+      "source": "public/assets/bowls/grape-ingredient-960.webp",
+      "sourceRole": "Supporting ingredient-family and scene-style reference only; not actual concentrate",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generic concentrate application; exact supplied appearance unknown",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "outputs": [
+        "public/assets/applications/grape-application-320.webp",
+        "public/assets/applications/grape-application-640.webp",
+        "public/assets/applications/grape-application-960.webp",
+        "public/assets/applications/grape-application-detail.webp"
+      ],
+      "qualityReview": "Inspected individually: fully visible clear glass vessel with fluid concentrate and short flowing ribbon, plausible generic colour, forest-green scene; no text or branding. All WebP exports fully decoded and dimensions checked.",
+      "integrationReview": "Inspected individually: clear glass, visible concentrated liquid and spoon ribbon, green backdrop, no labels, text or main fruit bowl. Illustrative secondary application visual, not supplied stock photography."
+    }
+  ],
+  "date": "2026-10-10",
+  "postProcessing": "Downsampling and WebP encoding only. All 28 exported images fully decoded and verified before integration. Primary ingredient images remain unchanged."
+}

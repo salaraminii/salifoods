@@ -1,0 +1,178 @@
+{
+  "date": "2026-10-10",
+  "mode": "Built-in imagegen",
+  "product_cutouts": {
+    "tool": "image_gen__imagegen",
+    "transparent_background": true,
+    "prompt": "Use case: background-extraction.\nInput image 1 is the EDIT TARGET: an existing catalogue product photograph, not a style reference.\nPrimary request: remove ONLY the white studio background to genuine transparent alpha. Retain the identical photographic dried fruit from the supplied image.\nInvariants: keep every existing fruit piece, its exact shape, cut, count, arrangement, position, size, colors, highlights, wrinkles, seed patterns, pores and natural physical texture unchanged. Retain the original square framing. Do not redraw, reinterpret, stylize, improve, replace, rearrange or add product pieces. Preserve fine irregular edges and remove white fringes. Internal empty gaps exposing the white background become transparent too.\nKeep a soft, faint natural semi-transparent contact shadow immediately beneath the existing product; remove the white ground itself. The cutout will be composited on dark studio green by the website, so do not generate a colored background or recolor the food.\nConstraints: genuine transparent background, no fresh fruit, no extra leaves, bowls, jars, props, packaging, text or branding. This is a precise background removal edit, not a newly generated food photograph.",
+    "quality_notes": "All eight inspected before and after editing. Fruit identities, principal cuts and arrangements remain recognizable with no added props or fresh fruit. Tool output has mild sharpening/saturation and small edge/shadow variations, so it is not a pixel-identical extraction. Source pear photograph has clipped peripheral pieces; that framing remains.",
+    "assets": [
+      {
+        "id": "dried-mango",
+        "source": "public/assets/catalogue/dried-mango-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-mango-320.webp",
+          "public/assets/studio/dried-mango-640.webp",
+          "public/assets/studio/dried-mango-960.webp"
+        ]
+      },
+      {
+        "id": "sliced-figs",
+        "source": "public/assets/catalogue/sliced-figs-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/sliced-figs-320.webp",
+          "public/assets/studio/sliced-figs-640.webp",
+          "public/assets/studio/sliced-figs-960.webp"
+        ]
+      },
+      {
+        "id": "dried-banana",
+        "source": "public/assets/catalogue/dried-banana-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-banana-320.webp",
+          "public/assets/studio/dried-banana-640.webp",
+          "public/assets/studio/dried-banana-960.webp"
+        ]
+      },
+      {
+        "id": "freeze-dried-strawberry",
+        "source": "public/assets/catalogue/freeze-dried-strawberry-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/freeze-dried-strawberry-320.webp",
+          "public/assets/studio/freeze-dried-strawberry-640.webp",
+          "public/assets/studio/freeze-dried-strawberry-960.webp"
+        ]
+      },
+      {
+        "id": "dried-pear-brown-rim",
+        "source": "public/assets/catalogue/dried-pear-brown-rim-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-pear-brown-rim-320.webp",
+          "public/assets/studio/dried-pear-brown-rim-640.webp",
+          "public/assets/studio/dried-pear-brown-rim-960.webp"
+        ]
+      },
+      {
+        "id": "dried-fig-flower-cut",
+        "source": "public/assets/catalogue/dried-fig-flower-cut-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-fig-flower-cut-320.webp",
+          "public/assets/studio/dried-fig-flower-cut-640.webp",
+          "public/assets/studio/dried-fig-flower-cut-960.webp"
+        ]
+      },
+      {
+        "id": "dried-orange",
+        "source": "public/assets/catalogue/dried-orange-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-orange-320.webp",
+          "public/assets/studio/dried-orange-640.webp",
+          "public/assets/studio/dried-orange-960.webp"
+        ]
+      },
+      {
+        "id": "dried-nectarine",
+        "source": "public/assets/catalogue/dried-nectarine-960.webp",
+        "source_role": "edit-target",
+        "source_dimensions": [
+          960,
+          960
+        ],
+        "generated_dimensions": [
+          1254,
+          1254
+        ],
+        "outputs": [
+          "public/assets/studio/dried-nectarine-320.webp",
+          "public/assets/studio/dried-nectarine-640.webp",
+          "public/assets/studio/dried-nectarine-960.webp"
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "transparent_background": false,
+    "type": "Illustrative studio composition based on catalogue products",
+    "prompt_brief": "Create a photorealistic wide studio food composition on a deep forest-green backdrop and tabletop. Use catalogue dried mango, ring-cut figs with visible seeds, lengthwise dried banana and porous freeze-dried strawberries as identity references. Group realistic matte food piles toward center/right and retain roughly forty percent quiet negative space on the left for live HTML copy. Natural food texture, soft studio lighting, no invented glossy fruit, labels, logos, packaging or leaves. Adopt the uploaded forest-green/gold theme as the style reference.",
+    "references": [
+      "public/assets/catalogue/dried-mango-960.webp",
+      "public/assets/catalogue/sliced-figs-960.webp",
+      "public/assets/catalogue/dried-banana-960.webp",
+      "public/assets/catalogue/freeze-dried-strawberry-960.webp"
+    ],
+    "style_reference": "User-supplied forest-green/gold website reference, 10 October 2026",
+    "generated_dimensions": [
+      1672,
+      941
+    ],
+    "outputs": [
+      "public/assets/studio/hero-960.webp",
+      "public/assets/studio/hero-1280.webp",
+      "public/assets/studio/hero-1672.webp"
+    ]
+  },
+  "post_processing": "Downsampling and WebP encoding only; originals retained. CSS supplies green surfaces and soft drop shadows."
+}

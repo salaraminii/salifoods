@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-10",
+  "mode": "Built-in imagegen",
+  "hero": {
+    "source": "User attachment image(20261010-205311).png",
+    "sourceRole": "Edit target; preserve the dried fruit border and green surface while removing printed catalogue panel and adapting to landscape.",
+    "prompt": "Use case: precise-object-edit. Asset type: full-screen desktop website hero background, landscape 16:9. Input image 1 is the EDIT TARGET: the Salar Foods dried-fruit catalogue cover. The user wants its photographic fruit border and dark forest-green surface, with the entire central catalogue panel removed. Remove all printed text, logo, gold rule and rounded rectangle frame; reconstruct the underlying continuous deep forest-green textured surface naturally. Adapt the portrait composition into a generous wide 16:9 photographic background, retaining the exact food identities, cuts, natural colours and realistic textures of the target: golden leathery mango strips, seeded cross-cut dried fig slices with brown skin, lengthwise dried banana halves with visible central seeded stripe, thin dried citrus rings, pear slices, dried peach rings, pineapple ring and freeze-dried strawberry pieces. Arrange these same fruits as a loose, irregular border at top/right/bottom edges, leaving the left 45 percent and centre mostly quiet, dark green for live website text to be added later in HTML. Fruit remains visible at top/right/bottom edges without obscuring the central left copy space. Do not place new text into the image. Natural elevated overhead food photography, genuine dark green matte textured tabletop, real fibrous dried texture, naturally curled edges and imperfect cuts, soft diffuse daylight, realistic contact shadows, restrained photographic contrast, no CGI gloss or synthetic sheen. The photographic theme should closely match the target, not a different hero concept. No bowls, packaging, extra foods, new decorations, large leaves, logos, words, numbers, watermark, gold frame or central tile. This is an illustrative background adapted from the supplied cover. Output wide landscape about16:9, high native detail.",
+    "generatedDimensions": [
+      1672,
+      940
+    ],
+    "outputs": [
+      "public/assets/home/fruit-border-960.webp",
+      "public/assets/home/fruit-border-1280.webp",
+      "public/assets/home/fruit-border-1672.webp"
+    ],
+    "review": "Inspected: no text, logos, centre tile or gold border; photographic dried-fruit border with quiet left copy space. Responsive exports downsampled and fully decoded."
+  },
+  "dates": {
+    "record": "docs/date-image-sources.json",
+    "outputs": [
+      "public/assets/dates/piarom-dates-320.webp",
+      "public/assets/dates/piarom-dates-640.webp",
+      "public/assets/dates/piarom-dates-960.webp",
+      "public/assets/dates/piarom-dates-detail.webp",
+      "public/assets/dates/mazafati-bam-dates-320.webp",
+      "public/assets/dates/mazafati-bam-dates-640.webp",
+      "public/assets/dates/mazafati-bam-dates-960.webp",
+      "public/assets/dates/mazafati-bam-dates-detail.webp"
+    ],
+    "mode": "Built-in imagegen; illustrative date presentations guided by licensed real variety references."
+  },
+  "postProcessing": "Downsampling and WebP encoding only. Hero and date images are illustrative generated/edit outputs, not documentary stock photographs."
+}

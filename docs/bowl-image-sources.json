@@ -1,0 +1,604 @@
+{
+  "date": "2026-10-10",
+  "mode": "Built-in imagegen",
+  "type": "Catalogue presentation compositing",
+  "rootAssets": [
+    {
+      "id": "dried-coconut-rings",
+      "prompt": "Use case: precise product-photo compositing for a wholesale food catalogue. Input image 1 is the real coconut product EDIT TARGET. Keep the same skin-on coconut ring slices: ivory-white coconut flesh, thin dark brown skin edges, real slightly translucent fibrous texture, irregular complete and broken circles, the same physical thickness and shape. Change the presentation ONLY: arrange this same coconut product in a single shallow round natural walnut-wood bowl, with fine genuine wood grain and a modest rounded rim. A believable bowl of coconut, viewed from a consistent elevated three-quarter food-photography angle, whole bowl visible and centered, occupying roughly 80% of a square canvas. Forest-green seamless tabletop and backdrop, uniform deep green #0b2e23 at image edges, no white backdrop anywhere. Soft broad daylight from upper left, realistic subtle contact shadow, understated photographic colour, no excessive saturation or gloss, crisp natural detail suitable for magnification. Preserve product identity and actual cut; no fresh coconut shell, no chunks, no other foods, no leaves, no cutlery, no text, no labels, no logos, no decorative props. This is an illustrative presentation edit using the supplied catalogue photograph. Produce a square image.",
+      "source": "public/assets/catalogue/dried-coconut-rings-960.webp",
+      "generatedDimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-coconut-rings-320.webp",
+        "public/assets/bowls/dried-coconut-rings-640.webp",
+        "public/assets/bowls/dried-coconut-rings-960.webp",
+        "public/assets/bowls/dried-coconut-rings-detail.webp"
+      ]
+    },
+    {
+      "id": "hero",
+      "prompt": "Use case: photorealistic wholesale food hero using supplied catalogue products. Images 1-4 are PRODUCT IDENTITY REFERENCES: actual catalogue lengthwise dried banana halves, ring-cut dried figs, whole freeze-dried strawberries and dried mango slices respectively. Image 5 is STYLE AND WOODEN BOWL reference only, do not insert coconut from it. Create an understated, believable wide food photograph of four modest shallow walnut wooden bowls, each containing ONE of these four exact dried product types, resting naturally on a dark forest-green matte tabletop against a seamless deep green backdrop #0b2e23. Wide landscape around 16:9. Bowls clustered in center/right and foreground, roughly realistic equal food scale, full bowls visible, leave the left 40% quiet dark green space for real website headings. Actual banana lengthwise halves with seeded stripes, NOT round chips. Actual dried figs retain slightly green-brown wrinkled skin, thin irregular seeded cross-cut slices, NOT fresh plump figs. Actual freeze-dried strawberry whole porous fruits with pale natural exposed interiors, NOT fresh glossy berries. Mango must be irregular thin leathery slices, naturally golden-orange, not huge glossy syrup pieces. Preserve the supplied textures and colours without beautifying into a different product. Plain realistic DSLR food photography, soft large-window daylight, controlled natural contrast, subtle imperfections, modest saturation, no cinematic effects, no exaggerated highlights, no shallow blur hiding food, no oversharpening, fine wood grain and physical contact shadows. No other foods, leaves, flowers, spoons, spills, packaging, labels, text, logos or watermarks. An illustrative arrangement based closely on catalogue photos; avoid the synthetic AI advertising look.",
+      "sources": [
+        "public/assets/catalogue/dried-banana-960.webp",
+        "public/assets/catalogue/sliced-figs-960.webp",
+        "public/assets/catalogue/freeze-dried-strawberry-960.webp",
+        "public/assets/catalogue/dried-mango-960.webp"
+      ],
+      "generatedDimensions": [
+        1672,
+        941
+      ],
+      "outputs": [
+        "public/assets/bowls/hero-960.webp",
+        "public/assets/bowls/hero-1280.webp",
+        "public/assets/bowls/hero-1672.webp"
+      ]
+    }
+  ],
+  "postProcessing": "Downsampling and WebP encoding only. All product identity references retained. Bowl pictures and hero are illustrative presentation edits, not new photography of supplied stock. Concentrate/puree pictures show source ingredients, not finished liquids.",
+  "products": [
+    {
+      "id": "apple-ingredient",
+      "source": "public/assets/concentrates/apple-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Green apples matching the source's yellow-green mottled skin; two whole apples and three modest freshly cut apple wedges, cream flesh, no leaves.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/apple-ingredient-320.webp",
+        "public/assets/bowls/apple-ingredient-640.webp",
+        "public/assets/bowls/apple-ingredient-960.webp",
+        "public/assets/bowls/apple-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "orange-ingredient",
+      "source": "public/assets/concentrates/orange-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Oranges matching the source, naturally pebbled orange skin, two whole oranges and three source-style wedges with bright juicy orange flesh.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/orange-ingredient-320.webp",
+        "public/assets/bowls/orange-ingredient-640.webp",
+        "public/assets/bowls/orange-ingredient-960.webp",
+        "public/assets/bowls/orange-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "sour-cherry-ingredient",
+      "source": "public/assets/concentrates/sour-cherry-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Small bright red sour cherries with thin green-brown stems, preserving source cherry identity, natural modest sheen and minute freckles; a bowlful, no leaves.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/sour-cherry-ingredient-320.webp",
+        "public/assets/bowls/sour-cherry-ingredient-640.webp",
+        "public/assets/bowls/sour-cherry-ingredient-960.webp",
+        "public/assets/bowls/sour-cherry-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "pomegranate-ingredient",
+      "source": "public/assets/concentrates/pomegranate-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: One whole red pomegranate and two source-style cut pomegranate halves with ruby arils, pale cream pith, plus a few loose arils within the bowl; no greenery.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/pomegranate-ingredient-320.webp",
+        "public/assets/bowls/pomegranate-ingredient-640.webp",
+        "public/assets/bowls/pomegranate-ingredient-960.webp",
+        "public/assets/bowls/pomegranate-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "carrot-ingredient",
+      "source": "public/assets/concentrates/carrot-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Small orange carrots matching the source root shape and texture, several whole carrots laid in the bowl with a few short natural stub ends, no green tops, no drink or juice glass.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/carrot-ingredient-320.webp",
+        "public/assets/bowls/carrot-ingredient-640.webp",
+        "public/assets/bowls/carrot-ingredient-960.webp",
+        "public/assets/bowls/carrot-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "plum-ingredient",
+      "source": "public/assets/concentrates/plum-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Round fresh burgundy red-purple plums matching source's smooth freckled maroon skin; five whole round plums and one half showing orange-golden flesh and a brown stone. MUST remain round burgundy plum variety, not elongated black prune plums.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/plum-ingredient-320.webp",
+        "public/assets/bowls/plum-ingredient-640.webp",
+        "public/assets/bowls/plum-ingredient-960.webp",
+        "public/assets/bowls/plum-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "grape-ingredient",
+      "source": "public/assets/concentrates/grape-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: A natural mixed bunch of red-purple and pale green grapes exactly as in source, realistic light waxy bloom with tiny natural droplets, connected small brown stems, no leaves.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/grape-ingredient-320.webp",
+        "public/assets/bowls/grape-ingredient-640.webp",
+        "public/assets/bowls/grape-ingredient-960.webp",
+        "public/assets/bowls/grape-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "apricot-ingredient",
+      "source": "public/assets/concentrates/apricot-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Small fresh apricots matching source's warm orange skin with a gentle reddish blush and fine velvety skin; four whole apricots and two halves showing orange flesh and the natural stone cavity, no leaves.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/apricot-ingredient-320.webp",
+        "public/assets/bowls/apricot-ingredient-640.webp",
+        "public/assets/bowls/apricot-ingredient-960.webp",
+        "public/assets/bowls/apricot-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "peach-ingredient",
+      "source": "public/assets/concentrates/peach-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Fresh yellow-flesh peaches matching source, softly fuzzy warm red/yellow skin, two whole peaches, one half with dark ridged brown pit and red flesh immediately around the pit, two yellow peach wedges; no props.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/peach-ingredient-320.webp",
+        "public/assets/bowls/peach-ingredient-640.webp",
+        "public/assets/bowls/peach-ingredient-960.webp",
+        "public/assets/bowls/peach-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "black-plum-ingredient",
+      "source": "public/assets/concentrates/black-plum-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Elongated oval dark purple almost black plums matching the source, authentic pale lavender waxy bloom and tiny natural marks, seven whole oval plums, no cut halves. Preserve source's elongated dark plum varietal identity; NOT round burgundy-red plums.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/black-plum-ingredient-320.webp",
+        "public/assets/bowls/black-plum-ingredient-640.webp",
+        "public/assets/bowls/black-plum-ingredient-960.webp",
+        "public/assets/bowls/black-plum-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "tomato-ingredient",
+      "source": "public/assets/concentrates/tomato-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic ingredient display image for a food supplier's website, square composition.\nInput image 1 is the ingredient identity reference/edit target. Input image 2 is ONLY a supporting bowl, lighting and green-backdrop style reference; do not include its coconut food.\nPrimary request: Show the ingredient from image 1 naturally arranged inside a shallow round natural walnut wooden bowl. Subject: Three natural bright red round tomatoes matching source's tomato shape, tiny green sepals integral to the tomatoes allowed, one tomato half with natural seed locules. No glass sauce bowl, mint, wooden spoon, sauce or purée.\nMatch image 2's wooden bowl colour/grain, elevated three-quarter view and soft natural daylight. The complete bowl must be centered, fully visible, occupy about 80 percent of a square frame, with comfortable border all round. Seamless deep forest-green #0b2e23 studio background and tabletop, subtle contact shadow, no white backdrop. Realistic photographed food textures, modest slightly imperfect natural appearance, plausible anatomy, true fruit colours. Preserve ingredient identity, varietal shape, natural texture and cuts from input 1; reposition the ingredient in the bowl only.\nNo coconut or other foods, leaves, packaging, invented liquid concentrates, garnish, glassware, utensils, extraneous objects, text, logos or watermarks. Avoid unnatural gloss, oversaturation and plastic AI look. This is an ingredient visual, not an assertion of final concentrate/purée appearance.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/tomato-ingredient-320.webp",
+        "public/assets/bowls/tomato-ingredient-640.webp",
+        "public/assets/bowls/tomato-ingredient-960.webp",
+        "public/assets/bowls/tomato-ingredient-detail.webp"
+      ],
+      "review": "Inspected individually; ingredient identity and source colours preserved, realistic texture, fully visible natural wood bowl, forest-green background, no white backdrop, no concentrate or puree liquid."
+    },
+    {
+      "id": "freeze-dried-strawberry",
+      "source": "public/assets/catalogue/freeze-dried-strawberry-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Porous, wrinkled, matte coral-red freeze-dried WHOLE strawberries with pale seed specks and some cream stem scars. No green stems; they must be dry brittle strawberries, never glossy fresh fruit or slices. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/freeze-dried-strawberry-320.webp",
+        "public/assets/bowls/freeze-dried-strawberry-640.webp",
+        "public/assets/bowls/freeze-dried-strawberry-960.webp",
+        "public/assets/bowls/freeze-dried-strawberry-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-nectarine",
+      "source": "public/assets/catalogue/dried-nectarine-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Thin irregular golden-yellow dried nectarine rings, dark amber/red-purple skin edges and red-brown pit-hole centres; delicate wrinkled translucent leathery flesh. Exact ring cuts shown, NOT fresh nectarine halves. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-nectarine-320.webp",
+        "public/assets/bowls/dried-nectarine-640.webp",
+        "public/assets/bowls/dried-nectarine-960.webp",
+        "public/assets/bowls/dried-nectarine-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-plum",
+      "source": "public/assets/catalogue/dried-plum-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Thin amber orange dried plum ring slices with dark wine-red skin rims and irregular central pit openings. Preserve the leathery wrinkles and natural subtle sheen; no black whole prunes or fresh plums. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-plum-320.webp",
+        "public/assets/bowls/dried-plum-640.webp",
+        "public/assets/bowls/dried-plum-960.webp",
+        "public/assets/bowls/dried-plum-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-fig-flower-cut",
+      "source": "public/assets/catalogue/dried-fig-flower-cut-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Whole dried figs opened radially into broad rounded flower petals joined at centre, greenish-golden skin and dark burgundy interior densely dotted with golden seeds. Broad rounded flower lobes exactly as source; NOT thin rings or star spikes. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-fig-flower-cut-320.webp",
+        "public/assets/bowls/dried-fig-flower-cut-640.webp",
+        "public/assets/bowls/dried-fig-flower-cut-960.webp",
+        "public/assets/bowls/dried-fig-flower-cut-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-fig-star-cut",
+      "source": "public/assets/catalogue/dried-fig-star-cut-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Whole dried figs cut open into MANY sharply pointed radial triangular narrow lobes joined in the centre, star silhouettes, green-tan skin edges and burgundy-red seed interiors. Preserve pointed star geometry source. No generic fig rings or rounded flowers. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-fig-star-cut-320.webp",
+        "public/assets/bowls/dried-fig-star-cut-640.webp",
+        "public/assets/bowls/dried-fig-star-cut-960.webp",
+        "public/assets/bowls/dried-fig-star-cut-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-fig-blossom-cut",
+      "source": "public/assets/catalogue/dried-fig-blossom-cut-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: square website product detail photo. Image 1 is the EXACT FOOD EDIT TARGET; Image 2 is STYLE ONLY for wooden bowl, backdrop and lighting. Replace white background and present only Image 1's exact dried food in a shallow round natural walnut wood bowl. Preserve food identity, shapes, cuts, colour and seed/wrinkle textures closely; rearrange naturally in bowl. Whole dried figs partly split into chunky open blossom lobes, thick wrinkled green-golden skin folded outward and deep burgundy densely seeded interiors. Preserve source open cupped partial blossoms; NOT rings, flat stars, generic dried whole figs. Photograph style: highly natural real product photography with fine authentic textures, soft daylight and restrained natural colours, NO overly glossy AI appearance. Scene: seamless matte deep forest-green #0b2e23 backdrop AND tabletop like Image 2. Same elevated three-quarter camera, complete centered shallow round wooden bowl occupying about 80% width, square 1:1 image with green margin on every side and gentle grounded contact shadow. Wooden bowl visibly contains the food with natural wood grain and same depth as Image 2. Focus sharp across product; natural imperfections and uneven cuts. Avoid any white background, coconut or other food from style image, leaves, extra fruit, fresh replacement, text, logos, packaging, decorative props or cropped bowl. Food in Image 2 must NEVER transfer. Output one image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-fig-blossom-cut-320.webp",
+        "public/assets/bowls/dried-fig-blossom-cut-640.webp",
+        "public/assets/bowls/dried-fig-blossom-cut-960.webp",
+        "public/assets/bowls/dried-fig-blossom-cut-detail.webp"
+      ],
+      "review": "Food cut, seed texture, colour and identity visually checked against source; complete walnut bowl and forest-green background confirmed."
+    },
+    {
+      "id": "dried-banana",
+      "source": "public/assets/catalogue/dried-banana-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Longitudinal dried banana halves and long curved strips with characteristic central dark seed lines, pale beige-gold matte leathery surfaces. Absolutely no round banana coins or chips; no fresh bananas.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-banana-320.webp",
+        "public/assets/bowls/dried-banana-640.webp",
+        "public/assets/bowls/dried-banana-960.webp",
+        "public/assets/bowls/dried-banana-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "dried-mango",
+      "source": "public/assets/catalogue/dried-mango-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Broad long irregular flat golden-orange dried mango strips, tapered fibrous edges and matte wrinkled/leathery surfaces exactly like image 1. No mango cubes, fresh mango wedges, pale coconut pieces or glossy candied strips.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-mango-320.webp",
+        "public/assets/bowls/dried-mango-640.webp",
+        "public/assets/bowls/dried-mango-960.webp",
+        "public/assets/bowls/dried-mango-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "sliced-figs",
+      "source": "public/assets/catalogue/sliced-figs-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Many thin round and irregular dried fig cross-sectional slices with olive-green/tan wrinkled skin rims and reddish-pink seed interiors as image 1. Clearly dehydrated leathery and matte, preserving the dense small seeds. No whole figs, fig wedges or flower-cut figs.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/sliced-figs-320.webp",
+        "public/assets/bowls/sliced-figs-640.webp",
+        "public/assets/bowls/sliced-figs-960.webp",
+        "public/assets/bowls/sliced-figs-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "dried-peach",
+      "source": "public/assets/catalogue/dried-peach-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Thin irregular golden-yellow/orange dried peach cross-sectional rings with central stone holes, reddish-brown accents around holes and fine wrinkles, as image 1. No fresh peach wedges, plump halves, cubes or nectarines. Preserve dry matte surface.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-peach-320.webp",
+        "public/assets/bowls/dried-peach-640.webp",
+        "public/assets/bowls/dried-peach-960.webp",
+        "public/assets/bowls/dried-peach-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "dried-pear",
+      "source": "public/assets/catalogue/dried-pear-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Thin golden-rimmed dried pear cross-sections, pale ivory/tan flesh and gently golden skin rims, central oval seed cavities and a few naturally visible brown seeds, fine matte dried wrinkles. Preserve the broad uneven oval/pear shapes from image 1. No fresh pears, pear wedges, uniform apple rings or dark brown skin-rim variety.\nCritical: any original white background visible through seed/core holes or between fruit pieces must be replaced by the actual wooden bowl or underlying fruit. No white ground remnants inside holes.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-pear-320.webp",
+        "public/assets/bowls/dried-pear-640.webp",
+        "public/assets/bowls/dried-pear-960.webp",
+        "public/assets/bowls/dried-pear-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "dried-pear-brown-rim",
+      "source": "public/assets/catalogue/dried-pear-brown-rim-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Thin irregular broad cross-section dried pear slices with distinct dark brown skin rims, pale beige/ivory flesh, occasional seed cavity markings and small natural brown centers, matte dry paper-thin texture. Keep image 1's dark rims and slightly angular uneven forms. No coconut rings, apple rings, smooth white chunks or the gold-rimmed pear variety.\nCritical: any original white background visible through seed/core holes or between fruit pieces must be replaced by the actual wooden bowl or underlying fruit. No white ground remnants inside holes.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-pear-brown-rim-320.webp",
+        "public/assets/bowls/dried-pear-brown-rim-640.webp",
+        "public/assets/bowls/dried-pear-brown-rim-960.webp",
+        "public/assets/bowls/dried-pear-brown-rim-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "peeled-dried-apple",
+      "source": "public/assets/catalogue/peeled-dried-apple-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing.\nAsset type: realistic illustrative dried-fruit catalogue presentation, square.\nInput image 1: EDIT TARGET, the product-identity source. Preserve this exact type and cut of dried fruit and its characteristic natural color, matte wrinkles, seeds and texture.\nInput image 2: STYLE ONLY reference for the shallow round walnut wooden bowl, camera angle, light and forest-green setting. Do not copy or include the coconut shown in image 2.\nPrimary edit: arrange only the dried fruit from image 1 in a shallow round walnut wooden bowl matching image 2, on a deep forest-green #0b2e23 tabletop and seamless forest-green backdrop. Show the entire round wooden bowl centered at an elevated three-quarter view, approximately 80% of the square frame's width. Keep the distinctive source food cuts intact when placing them in the bowl; permit realistic overlap and settling, but do not replace them with a different cut, fresher version or another fruit.\nLighting: realistic soft natural daylight, soft contact shadow, accurate neutral food color, restrained saturation, natural matte surfaces.\nConstraints: one fruit type only, product identity from image 1 exclusively. No coconut, other fruits, props, leaves, utensils, white background, labels, lettering or branding. Do not make dried fruit wet, glossy, candied, plastic, saturated or artificially perfect. Bowl rim must remain clearly visible all around, no cropped bowl.\nSubject invariants: Many pale cream and light yellow peeled dried apple cross-section rings with irregular central core holes and thin curved natural dry matte wrinkled surfaces exactly like image 1. No peel or dark outer skin rim. Keep full transverse apple ring slices, including small natural breaks, without turning them into fresh apple slices, wedges, cubes or coconut rings.\nCritical: any original white background visible through seed/core holes or between fruit pieces must be replaced by the actual wooden bowl or underlying fruit. No white ground remnants inside holes.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/peeled-dried-apple-320.webp",
+        "public/assets/bowls/peeled-dried-apple-640.webp",
+        "public/assets/bowls/peeled-dried-apple-960.webp",
+        "public/assets/bowls/peeled-dried-apple-detail.webp"
+      ],
+      "review": "Inspected: actual food identity/cut retained, green background and wooden bowl."
+    },
+    {
+      "id": "dried-apple-with-peel",
+      "source": "public/assets/catalogue/dried-apple-with-peel-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Dry thin golden cream apple rings with deep-brown retained skin rims and rough central core holes. Preserve the slightly curled, wrinkled matte papery flesh; not fresh juicy apple. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-apple-with-peel-320.webp",
+        "public/assets/bowls/dried-apple-with-peel-640.webp",
+        "public/assets/bowls/dried-apple-with-peel-960.webp",
+        "public/assets/bowls/dried-apple-with-peel-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "beetroot-colored-apple",
+      "source": "public/assets/catalogue/beetroot-colored-apple-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Dry thin apple rings colored intense beetroot-pink/magenta, yellow-tan skin rims and rough central core holes. This strong pink is the actual catalogue product. Preserve wrinkled dehydrated texture and irregular edges; not beetroot slices or fresh apple. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/beetroot-colored-apple-320.webp",
+        "public/assets/bowls/beetroot-colored-apple-640.webp",
+        "public/assets/bowls/beetroot-colored-apple-960.webp",
+        "public/assets/bowls/beetroot-colored-apple-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "dried-persimmon",
+      "source": "public/assets/catalogue/dried-persimmon-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Thin dehydrated orange persimmon cross-section discs, uneven scalloped rims, visible brown central starburst seed markings, slightly translucent dry leathery orange flesh. Preserve actual source cut and texture; not fresh persimmon wedges. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-persimmon-320.webp",
+        "public/assets/bowls/dried-persimmon-640.webp",
+        "public/assets/bowls/dried-persimmon-960.webp",
+        "public/assets/bowls/dried-persimmon-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "dried-orange",
+      "source": "public/assets/catalogue/dried-orange-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Thin dried orange cross-section wheels, warm muted orange segments, white pith ring and pale orange outer rind; preserve wrinkled dehydrated segment membranes and matte slightly translucent dry flesh, no fresh glossy citrus. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-orange-320.webp",
+        "public/assets/bowls/dried-orange-640.webp",
+        "public/assets/bowls/dried-orange-960.webp",
+        "public/assets/bowls/dried-orange-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "dried-mandarin",
+      "source": "public/assets/catalogue/dried-mandarin-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Small thin dried mandarin/tangerine round cross-section wheels, golden orange segments and distinct dark olive-green/brown rind as in Image1. Keep these dry wrinkled slices and rind colour, do not substitute large orange wheels or fresh fruit. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-mandarin-320.webp",
+        "public/assets/bowls/dried-mandarin-640.webp",
+        "public/assets/bowls/dried-mandarin-960.webp",
+        "public/assets/bowls/dried-mandarin-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "dried-strawberry",
+      "source": "public/assets/catalogue/dried-strawberry-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Dehydrated thin strawberry cross-section slices, natural muted dark red/maroon edges, lighter red centers and visible yellow-tan seeds. Remove the clear plastic bag and place only these same dry flat sliced berries in the bowl. No fresh strawberries or whole freeze-dried pieces. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/dried-strawberry-320.webp",
+        "public/assets/bowls/dried-strawberry-640.webp",
+        "public/assets/bowls/dried-strawberry-960.webp",
+        "public/assets/bowls/dried-strawberry-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    },
+    {
+      "id": "gummy-strawberry",
+      "source": "public/assets/catalogue/gummy-strawberry-960.webp",
+      "source_role": "product identity reference / edit target",
+      "style_reference": "Coconut bowl presentation in rootAssets",
+      "prompt": "Use case: compositing. Asset type: product presentation photograph for Salar Foods website. Image 1 is the exact FOOD edit target. Image 2 is a STYLE ONLY reference for bowl, background, camera and light; do not copy its coconut. Edit Image1 by arranging the same actual product in a shallow round natural walnut-wood bowl, centered in a square frame, elevated three-quarter overhead view. Entire bowl visible, occupies around 80% of frame. Seamless forest-green #0b2e23 tabletop and background, subtle soft daylight shadow. Subject invariants: Small irregular compact chewy dehydrated strawberry pieces, many partially whole or roughly halved berries with deeply wrinkled red/maroon surface, lots of tiny yellow seeds; preserve exact source gummy-dried strawberry look, not shiny candy, not fresh berries, not freeze-dried porous light-pink pieces. Match Image2 natural wood grain, soft light, green surface and framing. Photographic realism, slight natural variation, sharp enough to zoom into food detail, no CGI smoothness. Keep food physical identity, cuts, skin, seeds, dry texture, natural source colours unchanged. Change only presentation/background/container; never add other foods, fresh fruit, leaves, props, labels, text or logos. No white background. Request a high-detail square image.",
+      "native_dimensions": [
+        1254,
+        1254
+      ],
+      "outputs": [
+        "public/assets/bowls/gummy-strawberry-320.webp",
+        "public/assets/bowls/gummy-strawberry-640.webp",
+        "public/assets/bowls/gummy-strawberry-960.webp",
+        "public/assets/bowls/gummy-strawberry-detail.webp"
+      ],
+      "review": "Passed: correct dried food cuts, skin/seed texture and green bowl presentation; source identity preserved."
+    }
+  ],
+  "presentationNote": "32 distinct bowl images cover all 33 products: source-ingredient apple is shared by apple concentrate and apple purée. All display paths resolve to forest-green bowl images. Native detail versions load on demand; originals remain separately accessible.",
+  "encodingVerification": "All 128 product WebP files decoded successfully after encoding; five incomplete encodes were rebuilt from accepted PNG masters without content changes."
+}

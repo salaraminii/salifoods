@@ -1,0 +1,12 @@
+import {readFile} from 'node:fs/promises';
+import {spawnSync} from 'node:child_process';
+const sourceText=await readFile('wrangler.json','utf8');
+const source=JSON.parse(sourceText);
+if(sourceText!==await readFile('dist/wrangler.snapshot.json','utf8'))throw Error('Cloudflare configuration changed: rebuild before deployment.');
+const built=JSON.parse(await readFile('dist/server/wrangler.json','utf8'));
+if(!source.account_id||source.d1_databases[0].database_id==='00000000-0000-4000-8000-000000000000')throw Error('Run npm run configure with real account and D1 IDs first.');
+if(source.account_id!==built.account_id||source.name!==built.name||JSON.stringify(source.vars)!==JSON.stringify(built.vars)||source.d1_databases[0].database_id!==built.d1_databases?.[0]?.database_id||source.workers_dev!==built.workers_dev)throw Error('Configuration changed: rebuild before deployment.');
+const config=await readFile('app/lib/site-config.ts','utf8');
+const snapshot=await readFile('dist/site-config.snapshot','utf8');
+if(config!==snapshot)throw Error('SEO configuration changed: rebuild before deployment.');
+const result=spawnSync(process.execPath,['node_modules/wrangler/bin/wrangler.js','deploy','--config','dist/server/wrangler.json'],{stdio:'inherit'});process.exitCode=result.status??1;

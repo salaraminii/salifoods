@@ -1,0 +1,565 @@
+{
+  "source_site": "https://hamedgroup.org/",
+  "retrieved_date": "2026-10-10",
+  "processing": "Aspect ratio contained on transparent square canvases; source alpha preserved; downsampled with Lanczos; never enlarged beyond native resolution; 960 canvases pad smaller originals. WebP quality 84, method 6.",
+  "missing_ids": [],
+  "ids_without_supplier_cutouts": [
+    "carrot",
+    "grape",
+    "peach",
+    "black-plum",
+    "tomato"
+  ],
+  "assets": {
+    "apple": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_187_Pomme_verte-220254-800px-copie-768x768-1.webp",
+      "source_dimensions": [
+        768,
+        768
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "apple-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 12416
+        },
+        "640": {
+          "filename": "apple-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 31848
+        },
+        "960": {
+          "filename": "apple-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            768,
+            768
+          ],
+          "bytes": 32184
+        }
+      }
+    },
+    "apricot": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_259_Abricot-220203-800px-copie-768x768-1.webp",
+      "source_dimensions": [
+        768,
+        768
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "apricot-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 14768
+        },
+        "640": {
+          "filename": "apricot-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 37836
+        },
+        "960": {
+          "filename": "apricot-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            768,
+            768
+          ],
+          "bytes": 37532
+        }
+      }
+    },
+    "sour-cherry": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_280_cerise-morello-vg-copie-768x768-1.webp",
+      "source_dimensions": [
+        768,
+        768
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "sour-cherry-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 23780
+        },
+        "640": {
+          "filename": "sour-cherry-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 65674
+        },
+        "960": {
+          "filename": "sour-cherry-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            768,
+            768
+          ],
+          "bytes": 65552
+        }
+      }
+    },
+    "pomegranate": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_253_Grenade-220230-800px-copie-768x768-1.webp",
+      "source_dimensions": [
+        768,
+        768
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "pomegranate-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 19078
+        },
+        "640": {
+          "filename": "pomegranate-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 49776
+        },
+        "960": {
+          "filename": "pomegranate-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            768,
+            768
+          ],
+          "bytes": 49886
+        }
+      }
+    },
+    "plum": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/prune-rouge-vg-copie.webp",
+      "source_dimensions": [
+        800,
+        800
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "plum-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 12294
+        },
+        "640": {
+          "filename": "plum-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 31690
+        },
+        "960": {
+          "filename": "plum-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            800,
+            800
+          ],
+          "bytes": 31846
+        }
+      }
+    },
+    "orange": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_232_orange-vg-copie-768x768-1.webp",
+      "source_dimensions": [
+        768,
+        768
+      ],
+      "source_has_transparency": true,
+      "type": "transparent-fruit-cutout",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Verified fruit cutout from supplier homepage carousel.",
+      "variants": {
+        "320": {
+          "filename": "orange-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            320
+          ],
+          "bytes": 16534
+        },
+        "640": {
+          "filename": "orange-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            640
+          ],
+          "bytes": 43856
+        },
+        "960": {
+          "filename": "orange-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            768,
+            768
+          ],
+          "bytes": 46638
+        }
+      }
+    },
+    "grape": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_332_premium_photo-1681826659316-fa513caebdb1.webp",
+      "source_dimensions": [
+        1000,
+        667
+      ],
+      "source_has_transparency": false,
+      "type": "ingredient-photograph",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Red and green grapes in a fruit closeup photograph.",
+      "variants": {
+        "320": {
+          "filename": "grape-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            213
+          ],
+          "bytes": 10856
+        },
+        "640": {
+          "filename": "grape-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            427
+          ],
+          "bytes": 26804
+        },
+        "960": {
+          "filename": "grape-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            960,
+            640
+          ],
+          "bytes": 44316
+        }
+      }
+    },
+    "peach": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_324_premium_photo-1672977183685-8f0fb2d71117-scaled.webp",
+      "source_dimensions": [
+        1710,
+        2560
+      ],
+      "source_has_transparency": false,
+      "type": "ingredient-photograph",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Cut peaches on a plate with tableware in a lifestyle photograph.",
+      "variants": {
+        "320": {
+          "filename": "peach-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            214,
+            320
+          ],
+          "bytes": 7926
+        },
+        "640": {
+          "filename": "peach-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            428,
+            640
+          ],
+          "bytes": 20440
+        },
+        "960": {
+          "filename": "peach-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            641,
+            960
+          ],
+          "bytes": 35706
+        }
+      }
+    },
+    "black-plum": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_199_photo-1613482083900-30775c584a74.webp",
+      "source_dimensions": [
+        1800,
+        1013
+      ],
+      "source_has_transparency": false,
+      "type": "ingredient-photograph",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Whole dark plums in a closeup photograph.",
+      "variants": {
+        "320": {
+          "filename": "black-plum-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            180
+          ],
+          "bytes": 10356
+        },
+        "640": {
+          "filename": "black-plum-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            360
+          ],
+          "bytes": 32162
+        },
+        "960": {
+          "filename": "black-plum-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            960,
+            540
+          ],
+          "bytes": 60824
+        }
+      }
+    },
+    "tomato": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/tomato-puree-hamedgroup.webp.webp",
+      "source_dimensions": [
+        1290,
+        860
+      ],
+      "source_has_transparency": false,
+      "type": "ingredient-photograph",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Tomatoes and tomato puree with a wooden spoon on a white background.",
+      "variants": {
+        "320": {
+          "filename": "tomato-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            213
+          ],
+          "bytes": 8536
+        },
+        "640": {
+          "filename": "tomato-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            427
+          ],
+          "bytes": 21924
+        },
+        "960": {
+          "filename": "tomato-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            960,
+            640
+          ],
+          "bytes": 36842
+        }
+      }
+    },
+    "carrot": {
+      "source_url": "https://hamedgroup.org/wp-content/uploads/2026/09/imgi_13_6UR28HIKXPD0JvlJku8fuP9mQZL2WbHsevU7yvOlGoF3cnfkNZ4-wNRwW6l0JlQjqP5JrjoVEUKd0mX4mxwDpCgQjfkrLCdV6VLDCDjwxL0rrDHnIk1gYCFbpRvcuBxB3iFJIjYgGUjSLQM956RQXOV8H_DRvXxgUVtK_tRUakWXFRWFrPGJASDD2VzJva0v.webp",
+      "source_dimensions": [
+        1024,
+        976
+      ],
+      "source_has_transparency": false,
+      "type": "ingredient-photograph",
+      "license": null,
+      "license_note": "No explicit license, credit, or copyright metadata was supplied by the retrieved WordPress media record. Supplier hosting establishes provenance, not a reuse license.",
+      "notes": "Carrots beside orange carrot juice on a dark background; matched supplier media title. Linked carrot-concentrate page returned HTTP 404.",
+      "variants": {
+        "320": {
+          "filename": "carrot-320.webp",
+          "canvas": [
+            320,
+            320
+          ],
+          "contained_pixels": [
+            320,
+            305
+          ],
+          "bytes": 4938
+        },
+        "640": {
+          "filename": "carrot-640.webp",
+          "canvas": [
+            640,
+            640
+          ],
+          "contained_pixels": [
+            640,
+            610
+          ],
+          "bytes": 12678
+        },
+        "960": {
+          "filename": "carrot-960.webp",
+          "canvas": [
+            960,
+            960
+          ],
+          "contained_pixels": [
+            960,
+            915
+          ],
+          "bytes": 21856
+        }
+      }
+    }
+  }
+}

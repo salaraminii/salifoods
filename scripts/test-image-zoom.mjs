@@ -1,0 +1,16 @@
+import {createRequire} from 'node:module';
+import {mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url);
+const {build}=createRequire(require.resolve('wrangler'))('esbuild');
+await mkdir('.sites-runtime',{recursive:true});
+await build({entryPoints:['tests/image-zoom-entry.ts'],bundle:true,platform:'node',format:'esm',outfile:'.sites-runtime/image-zoom-bundle.mjs'});
+const {clampZoom,pinchDistance,zoomScrollOffset,lockModalScroll}=await import('../.sites-runtime/image-zoom-bundle.mjs');
+assert.equal(clampZoom(.1),1);assert.equal(clampZoom(5),3);assert.equal(clampZoom(1.75),1.75);assert.equal(clampZoom(NaN),1);assert.equal(clampZoom(Infinity),1);
+assert.equal(pinchDistance([{x:0,y:0},{x:3,y:4}]),5);assert.equal(pinchDistance([{x:2,y:5}]),0);assert.equal(pinchDistance([]),0);
+assert.equal(zoomScrollOffset(100,400,1,2),400);assert.equal(zoomScrollOffset(400,400,2,1),100);assert.equal(zoomScrollOffset(0,400,2,1),0);
+globalThis.document={body:{style:{overflow:'auto'}}};
+const preview=lockModalScroll(),image=lockModalScroll();assert.equal(document.body.style.overflow,'hidden');
+preview();assert.equal(document.body.style.overflow,'hidden');preview();assert.equal(document.body.style.overflow,'hidden');image();assert.equal(document.body.style.overflow,'auto');
+const anotherPreview=lockModalScroll(),anotherImage=lockModalScroll();anotherImage();assert.equal(document.body.style.overflow,'hidden');anotherPreview();assert.equal(document.body.style.overflow,'auto');
+console.log('Image zoom bounds, pinch distance, centred zoom and nested-dialog scroll restoration checks passed.');

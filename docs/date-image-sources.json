@@ -1,0 +1,61 @@
+{
+  "mode": "built-in imagegen",
+  "entries": [
+    {
+      "id": "piarom-dates",
+      "subject": "Whole unpitted Piarom dates: elongated slender oblong fruits, reddish brown to dark chestnut brown, thin naturally wrinkled skin adhered to the flesh, semidry matte finish with only subtle natural highlights. Distinct lean narrow Iranian Piarom identity matching supporting reference; do not make large fat black Medjool dates. Natural slightly irregular individual sizes, curved ends and wrinkles, modest quantity about twenty-two dates.",
+      "author": "Behnam N",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%85%D8%A7_%D9%BE%DB%8C%D8%A7%D8%B1%D9%85.jpg",
+      "prompt": "Use case: product-mockup.\nAsset type: illustrative generated date presentation for food supplier website, square photorealistic asset.\nInput image 1 is STYLE REFERENCE ONLY for the shallow walnut wooden bowl, green background, elevated three-quarter framing and left daylight; do not include its bananas. Input image 2 is VARIETY IDENTITY REFERENCE ONLY for fruit shape/skin/colour; do not reproduce its photographic composition, blue colour cast, white background, seed or carton.\nSubject: Whole unpitted Piarom dates: elongated slender oblong fruits, reddish brown to dark chestnut brown, thin naturally wrinkled skin adhered to the flesh, semidry matte finish with only subtle natural highlights. Distinct lean narrow Iranian Piarom identity matching supporting reference; do not make large fat black Medjool dates. Natural slightly irregular individual sizes, curved ends and wrinkles, modest quantity about twenty-two dates.\nPrimary request: create a NEW extremely realistic food-photography composition of this date variety naturally loosely arranged in a single shallow walnut wood bowl, with a believable handful layered inside; physically plausible scale and contact shadows, each fruit discrete, some overlap but no fused skin. Bowl fully visible and centered, about eighty percent of square frame with comfortable border. Match style reference's bowl grain/material and seamless deep forest-green #0b2e23 tabletop and background. Elevated three-quarter camera view, soft natural window daylight from the LEFT; natural neutral white balance, accurate brown fruit colour, delicate fine details, photographic imperfect textures. Square image with native1254×1254 composition, no upscale-looking details.\nAvoid: text, labels, logos, branding, watermark, leaves, packages, stems or flowers, spoons, artificial white background, plastic/CGI textures, sugary glaze, excessive gloss, repetitive identical fruits, unrealistic very large dates, insects/flies, dirt, clutter, people. Only wholesome whole dates and wooden bowl. Not a real documentary photograph of supplied stock: an illustrative generated product presentation.",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generated date presentation; not stock photography or supplied-batch evidence",
+      "sourceRole": "Variety identity supporting reference only; new generated bowl composition",
+      "styleReference": "public/assets/bowls/dried-banana-960.webp",
+      "outputs": [
+        "public/assets/dates/piarom-dates-320.webp",
+        "public/assets/dates/piarom-dates-640.webp",
+        "public/assets/dates/piarom-dates-960.webp",
+        "public/assets/dates/piarom-dates-detail.webp"
+      ],
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "sourceAttribution": "Variety reference: Behnam N, Wikimedia Commons, CC BY 4.0. New generated illustrative composition in a wooden bowl.",
+      "derivativeLicense": "CC BY 4.0",
+      "derivativeLicenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "qa": "Inspected individually: whole fruit, Piarom lean brown versus Mazafati plump dark, physical discrete date shapes and wrinkles, consistent wooden bowl/green background, no text/insects/labels/clutter. All PNG/WebP files fully decoded and dimensions checked.",
+      "referencePhoto": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%85%D8%A7_%D9%BE%DB%8C%D8%A7%D8%B1%D9%85.jpg"
+    },
+    {
+      "id": "mazafati-bam-dates",
+      "subject": "Whole unpitted Mazafati Bam dates: plump medium-size oblong soft fruits, dark brown to nearly black, fine irregular natural wrinkles, tender slightly lustrous skin with soft modest highlights. Preserve the source's distinctly plump dark Iranian Mazafati identity, without giant Medjool size, uniformly polished syrup gloss or plastic skin. Natural varied fruit widths and curved ends, modest quantity about seventeen dates. WHOLE fruits only, no halves or loose seeds.",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mazafati_dates_-_whole,_halved_and_seed.jpg",
+      "prompt": "Use case: product-mockup.\nAsset type: illustrative generated date presentation for food supplier website, square photorealistic asset.\nInput image 1 is STYLE REFERENCE ONLY for the shallow walnut wooden bowl, green background, elevated three-quarter framing and left daylight; do not include its bananas. Input image 2 is VARIETY IDENTITY REFERENCE ONLY for fruit shape/skin/colour; do not reproduce its photographic composition, blue colour cast, white background, seed or carton.\nSubject: Whole unpitted Mazafati Bam dates: plump medium-size oblong soft fruits, dark brown to nearly black, fine irregular natural wrinkles, tender slightly lustrous skin with soft modest highlights. Preserve the source's distinctly plump dark Iranian Mazafati identity, without giant Medjool size, uniformly polished syrup gloss or plastic skin. Natural varied fruit widths and curved ends, modest quantity about seventeen dates. WHOLE fruits only, no halves or loose seeds.\nPrimary request: create a NEW extremely realistic food-photography composition of this date variety naturally loosely arranged in a single shallow walnut wood bowl, with a believable handful layered inside; physically plausible scale and contact shadows, each fruit discrete, some overlap but no fused skin. Bowl fully visible and centered, about eighty percent of square frame with comfortable border. Match style reference's bowl grain/material and seamless deep forest-green #0b2e23 tabletop and background. Elevated three-quarter camera view, soft natural window daylight from the LEFT; natural neutral white balance, accurate brown fruit colour, delicate fine details, photographic imperfect textures. Square image with native1254×1254 composition, no upscale-looking details.\nAvoid: text, labels, logos, branding, watermark, leaves, packages, stems or flowers, spoons, artificial white background, plastic/CGI textures, sugary glaze, excessive gloss, repetitive identical fruits, unrealistic very large dates, insects/flies, dirt, clutter, people. Only wholesome whole dates and wooden bowl. Not a real documentary photograph of supplied stock: an illustrative generated product presentation.",
+      "mode": "built-in imagegen",
+      "classification": "illustrative generated date presentation; not stock photography or supplied-batch evidence",
+      "sourceRole": "Variety identity supporting reference only; new generated bowl composition",
+      "styleReference": "public/assets/bowls/dried-banana-960.webp",
+      "outputs": [
+        "public/assets/dates/mazafati-bam-dates-320.webp",
+        "public/assets/dates/mazafati-bam-dates-640.webp",
+        "public/assets/dates/mazafati-bam-dates-960.webp",
+        "public/assets/dates/mazafati-bam-dates-detail.webp"
+      ],
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "sourceAttribution": "Variety reference: Ivar Leidus, Wikimedia Commons, CC BY-SA 4.0. New generated illustrative composition in a wooden bowl.",
+      "derivativeLicense": "CC BY-SA 4.0",
+      "derivativeLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "qa": "Inspected individually: whole fruit, Piarom lean brown versus Mazafati plump dark, physical discrete date shapes and wrinkles, consistent wooden bowl/green background, no text/insects/labels/clutter. All PNG/WebP files fully decoded and dimensions checked.",
+      "referencePhoto": "https://commons.wikimedia.org/wiki/File:Mazafati_dates_-_whole,_halved_and_seed.jpg"
+    }
+  ]
+}
