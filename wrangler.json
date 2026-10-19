@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "salifoods-staging",
-      "database_id": "00000000-0000-4000-8000-000000000000",
+      "database_id": "f44a92aa-ea25-4c4e-ae55-426ff13fea11",
       "migrations_dir": "migrations"
     }
   ],
@@ -19,5 +19,6 @@
     "OWNER_EMAIL": "",
     "ACCESS_TEAM_DOMAIN": "",
     "ACCESS_AUD": ""
-  }
+  },
+  "account_id": "fc1d9d72958ce60620ea5848a9923229"
 }
