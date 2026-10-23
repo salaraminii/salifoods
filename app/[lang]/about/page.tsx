@@ -1,5 +1,5 @@
 import {notFound} from 'next/navigation';
-import {ArrowUpRight,Leaf} from 'lucide-react';
+import {Leaf} from 'lucide-react';
 import {isLang,t} from '../../lib/content';
 import {seo} from '../../lib/seo';
 import {Breadcrumb,CTA} from '../../components/Editorial';
