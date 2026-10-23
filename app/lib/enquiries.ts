@@ -15,7 +15,7 @@ export async function saveEnquiry(db:D1Database,input:unknown,clientKey:string,n
  const record={name:data.name,email:data.email.toLowerCase(),company:data.company,country:data.country,destination:data.destination,packaging:data.packaging,items:JSON.stringify(data.items),notes:data.notes,sample:data.sample?1:0,language:data.language};
  const matches=(row:Record<string,unknown>)=>Object.entries(record).every(([key,value])=>row[key]===value);
  const existing=await db.prepare('SELECT * FROM enquiries WHERE id = ?').bind(data.id).first<Record<string,unknown>>();
- if(existing){if(!matches(existing))throw new EnquiryError(409,'These details changed. Please start a new enquiry.');return {id:data.id};}
+ if(existing){if(!matches(existing))throw new EnquiryError(409,'These details changed. Please start a new enquiry.');return {id:data.id,created:false,data};}
  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`${clientKey}|${Math.floor(now/3600000)}`));
  const hash=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('');
  await db.prepare('DELETE FROM rate_limits WHERE expires_at < ?').bind(now).run();
@@ -26,5 +26,5 @@ export async function saveEnquiry(db:D1Database,input:unknown,clientKey:string,n
  const saved=await db.prepare('SELECT * FROM enquiries WHERE id = ?').bind(data.id).first<Record<string,unknown>>();
  if(!saved)throw new EnquiryError(503,'Your enquiry could not be saved. Please try again.');
  if(!matches(saved))throw new EnquiryError(409,'These details changed. Please start a new enquiry.');
- return {id:data.id};
+ return {id:data.id,created:(result.meta?.changes??0)>0,data};
 }

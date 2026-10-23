@@ -9,7 +9,7 @@ const db={
   const bound=args=>({
    async first(){if(staleReads>0&&sql.startsWith('SELECT * FROM enquiries')){staleReads--;return null;}return sqlite.prepare(sql).get(...args)||null;},
    async all(){return {results:sqlite.prepare(sql).all(...args)};},
-   async run(){if(failWrites&&sql.startsWith('INSERT INTO enquiries'))throw new Error('Database unavailable');sqlite.prepare(sql).run(...args);return {success:true};}
+   async run(){if(failWrites&&sql.startsWith('INSERT INTO enquiries'))throw new Error('Database unavailable');const info=sqlite.prepare(sql).run(...args);return {success:true,meta:{changes:info.changes}};}
   });
   return {...bound([]),bind(...args){return bound(args);}};
  }
@@ -56,6 +56,16 @@ globalThis.__TEST_ENV__.DB={prepare(){return {bind(){return {async all(){return 
 globalThis.__TEST_ENV__.DB={prepare(){throw Error('Database unavailable');}};assert.equal((await backupEnquiries()).status,503);checks++;
 let reads=0;globalThis.__TEST_ENV__.DB={prepare(sql){const statement=db.prepare(sql);return {bind(...args){const bound=statement.bind(...args);return {async all(){if(++reads>1)throw Error('Interrupted');return bound.all();}};}};}};const interrupted=await backupEnquiries();await assert.rejects(interrupted.text(),/backup was interrupted/);checks++;
 globalThis.__TEST_ENV__.DB=db;
+{failWrites=false;staleReads=0;globalThis.__TEST_ENV__.DB=db;const sent=[];globalThis.__TEST_ENV__.NOTIFY={async send(m){sent.push(m);}};globalThis.__TEST_WAIT__=[];
+const data={...valid(),name:'Åsa Ünicode',company:'Nordic Bakery AB',notes:'Line one\nLine two',items:[{id:'dried-mango',quantity:200,unit:'kg'}]};
+const first=await submit(data,{'cf-connecting-ip':'192.0.2.50'});assert.equal(first.status,201);await Promise.all(globalThis.__TEST_WAIT__);
+assert.equal(sent.length,1);assert.equal(sent[0].from,'enquiries@salifoods.com');assert.equal(sent[0].to,'salaramini1993@gmail.com');
+const raw=sent[0].raw;assert.match(raw,/^Reply-To: =\?UTF-8\?B\?[A-Za-z0-9+/=]+\?= <buyer@example\.invalid>\r?$/mi);assert.match(raw,/^Message-ID: <[0-9a-f-]+@salifoods\.com>\r?$/m);assert.ok(!/\r?\n\r?\nLine two/.test(raw.split('\r\n\r\n')[0]));
+const body=Buffer.from(raw.split('\r\n\r\n')[1].replace(/\s/g,''),'base64').toString('utf8');assert.match(body,/Åsa Ünicode/);assert.match(body,/Nordic Bakery AB/);assert.match(body,/200 kg/);assert.match(body,new RegExp(data.id));checks++;
+const retry=await submit(data,{'cf-connecting-ip':'192.0.2.50'});assert.equal(retry.status,201);await Promise.all(globalThis.__TEST_WAIT__);assert.equal(sent.length,1,'retries must not send a second email');checks++;
+const header={...valid(),name:'Evil\r\nBcc: x@example.invalid'};const bad=await submit(header,{'cf-connecting-ip':'192.0.2.51'});if(bad.status===201){await Promise.all(globalThis.__TEST_WAIT__);assert.ok(!/^Bcc:/m.test(sent.at(-1).raw));}checks++;
+globalThis.__TEST_ENV__.NOTIFY={async send(){throw Error('Email Routing not enabled');}};const origError=console.error;console.error=()=>{};const failing=await submit(valid(),{'cf-connecting-ip':'192.0.2.52'});await Promise.all(globalThis.__TEST_WAIT__);console.error=origError;assert.equal(failing.status,201,'mail failure must not block an enquiry');checks++;
+globalThis.__TEST_ENV__.NOTIFY=undefined;assert.equal((await submit(valid(),{'cf-connecting-ip':'192.0.2.53'})).status,201);checks++;}
 globalThis.__TEST_ENV__.DB=undefined;assert.equal((await submit(valid(),{'cf-connecting-ip':'192.0.2.3'})).status,503);assert.equal((await backupEnquiries()).status,503);checks++;
-console.log(`${checks} enquiry checks passed: persistence, validation, retry handling, rate limits, request bounds, failure reporting, owner authorization, inbox updates, CSV export and complete paginated backup.`);
+console.log(`${checks} enquiry checks passed: persistence, validation, retry handling, rate limits, request bounds, failure reporting, owner authorization, inbox updates, CSV export and complete paginated backup, owner email notifications.`);
 sqlite.close();

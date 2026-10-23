@@ -20,5 +20,11 @@
     "ACCESS_TEAM_DOMAIN": "",
     "ACCESS_AUD": ""
   },
-  "account_id": "fc1d9d72958ce60620ea5848a9923229"
+  "account_id": "fc1d9d72958ce60620ea5848a9923229",
+  "send_email": [
+    {
+      "name": "NOTIFY",
+      "destination_address": "salaramini1993@gmail.com"
+    }
+  ]
 }
