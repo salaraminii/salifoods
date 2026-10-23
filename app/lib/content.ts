@@ -1,7 +1,7 @@
 export type Lang = 'en' | 'sv';
 export const brand = 'Sali Foods';
 export {origin, preview} from './site-config';
-export const contact = {email:'info@salifoods.com',phone:'+46 70 747 85 62',phoneHref:'+46707478562'};
+export const contact = {email:'info@salifoods.com',phone:'+46 70 747 85 62',phoneHref:'+46707478562',whatsappHref:'https://wa.me/46707478562'};
 export const t = (lang: Lang, en: string, sv: string) => lang === 'sv' ? sv : en;
 export const isLang = (value: string): value is Lang => value === 'en' || value === 'sv';
 export const local = (lang: Lang, pair: readonly [string,string]) => pair[lang === 'en' ? 0 : 1];

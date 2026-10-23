@@ -1,5 +1,6 @@
 import {Mail,Phone} from 'lucide-react';
 import {contact,t,type Lang} from '../lib/content';
+import {WhatsAppIcon,whatsappLink} from './WhatsApp';
 
 export function Contact({lang}:{lang:Lang}){
   return <section id="contact" className="wrap section contact-section" aria-labelledby="contact-heading">
@@ -12,6 +13,7 @@ export function Contact({lang}:{lang:Lang}){
     <address className="contact-details">
       <a className="contact-method" href={`mailto:${contact.email}`}><span className="contact-icon"><Mail size={24} strokeWidth={1.4}/></span><span><span className="contact-label">{t(lang,'Email us','Mejla oss')}</span><span className="contact-value">{contact.email}</span></span></a>
       <a className="contact-method" href={`tel:${contact.phoneHref}`}><span className="contact-icon"><Phone size={24} strokeWidth={1.4}/></span><span><span className="contact-label">{t(lang,'Call us','Ring oss')}</span><span className="contact-value">{contact.phone}</span></span></a>
+      <a className="contact-method" href={whatsappLink(lang)} target="_blank" rel="noopener noreferrer"><span className="contact-icon whatsapp-icon"><WhatsAppIcon size={24}/></span><span><span className="contact-label">{t(lang,'Chat on WhatsApp','Chatta på WhatsApp')}</span><span className="contact-value">{contact.phone}</span></span></a>
       <p>{t(lang,'For a quote, include the products, estimated quantities and delivery destination.','För en offert: ange produkter, uppskattade mängder och leveransdestination.')}</p>
     </address>
   </section>;
