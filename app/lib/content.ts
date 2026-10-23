@@ -1,6 +1,7 @@
 export type Lang = 'en' | 'sv';
 export const brand = 'Sali Foods';
 export {origin, preview} from './site-config';
+export const siteUpdated = '2026-10-23';
 export const contact = {email:'info@salifoods.com',phone:'+46 70 747 85 62',phoneHref:'+46707478562',whatsappHref:'https://wa.me/46707478562'};
 export const t = (lang: Lang, en: string, sv: string) => lang === 'sv' ? sv : en;
 export const isLang = (value: string): value is Lang => value === 'en' || value === 'sv';
@@ -18,13 +19,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Mango, fikon, banan och persika."
   ],
   "detail": [
-   "Mango, fig, banana and peach. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Mango, fikon, banan och persika. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Dried mango, banana, peach and sliced figs: popular, versatile fruits for snacking, retail packs and bakery. Ask for samples and wholesale prices.",
+   "Torkad mango, banan, persika och skivade fikon: populära, mångsidiga frukter för snacks, detaljhandel och bageri. Begär prov och grossistpriser."
   ],
   "image": "dried-banana",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Snacking · Retail packs · Bakery",
+   "Snacks · Detaljhandel · Bageri"
   ]
  },
  {
@@ -38,13 +39,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Ett urval av päron och äpplen, inklusive rödbetsfärgat äpple."
   ],
   "detail": [
-   "Pear and apple selections, including beetroot-colored apple. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Ett urval av päron och äpplen, inklusive rödbetsfärgat äpple. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Dried pear and apple: golden- and brown-rim pear slices, peeled and unpeeled apple rings and a beetroot-red apple. Classics for muesli, snacks and tea blends.",
+   "Torkade päron och äpplen: päronskivor med gyllene och brun kant, skalade och oskalade äppelringar och ett rödbetsrött äpple. Klassiker för müsli, snacks och te."
   ],
   "image": "dried-pear-brown-rim",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Muesli · Snacking · Tea blends",
+   "Müsli · Snacks · Teblandningar"
   ]
  },
  {
@@ -58,13 +59,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Persimon, apelsin och mandarin."
   ],
   "detail": [
-   "Persimmon, orange and mandarin. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Persimon, apelsin och mandarin. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Dried persimmon, orange and mandarin slices with bright colours and aromatic flavours. Popular for drinks, tea blends, baking, chocolate and decoration.",
+   "Torkade skivor av persimon, apelsin och mandarin med klara färger och aromatiska smaker. Populära i drycker, teblandningar, bakning, choklad och dekoration."
   ],
   "image": "dried-orange",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Drinks · Tea blends · Decoration",
+   "Drycker · Teblandningar · Dekoration"
   ]
  },
  {
@@ -78,13 +79,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Tre olika former av jordgubbar."
   ],
   "detail": [
-   "Three distinct strawberry formats. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Tre olika former av jordgubbar. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Three strawberry formats: sliced dried, soft gummy pieces and whole crisp freeze-dried berries. Choose the texture that fits your product.",
+   "Tre jordgubbsformat: skivade torkade, mjuka gummiaktiga bitar och hela, krispiga frystorkade bär. Välj den konsistens som passar din produkt."
   ],
   "image": "freeze-dried-strawberry",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Muesli · Confectionery · Desserts",
+   "Müsli · Konfektyr · Desserter"
   ]
  },
  {
@@ -98,13 +99,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Nektarin, plommon och kokosringar."
   ],
   "detail": [
-   "Nectarine, plum and coconut rings. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Nektarin, plommon och kokosringar. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Dried nectarine and plum rings with rich, sweet-tart flavours, plus skin-on coconut slices with a crisp bite. Colourful ingredients for snack mixes and granola.",
+   "Torkade nektarin- och plommonringar med fyllig, sötsyrlig smak, samt kokosskivor med skal och krispig tugga. Färgglada ingredienser för snacksmixar och granola."
   ],
   "image": "dried-coconut-rings",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Snack mixes · Granola · Toppings",
+   "Snacksmixar · Granola · Toppings"
   ]
  },
  {
@@ -118,13 +119,13 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Tre olika öppna skärningar."
   ],
   "detail": [
-   "Three distinctive open-cut presentations. Explore the formats from our wholesale catalogue. Enquire about availability, samples, quantities and packaging.",
-   "Tre olika öppna skärningar. Utforska formerna i vår grossistkatalog. Fråga om tillgänglighet, prov, mängder och förpackning."
+   "Dried figs cut into decorative flower, star and blossom shapes that reveal the seed-filled interior. Premium formats for gift boxes, cheese boards and desserts.",
+   "Torkade fikon skurna i dekorativa blom-, stjärn- och blomsterformer som visar den fröfyllda insidan. Premiumformat för presentaskar, ostbrickor och desserter."
   ],
   "image": "dried-fig-flower-cut",
   "uses": [
-   "Wholesale selection · Samples · Packaging on request",
-   "Grossistsortiment · Prov · Förpackning på begäran"
+   "Gift boxes · Cheese boards · Desserts",
+   "Presentaskar · Ostbrickor · Desserter"
   ]
  },
  {
@@ -138,8 +139,8 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Piarom och Mazafati Bam — två iranska dadelsorter."
   ],
   "detail": [
-   "Explore our Piarom and Mazafati Bam dates from Iran. Discuss your preferred variety, grade, quantity and packaging with us.",
-   "Utforska våra Piarom- och Mazafati Bam-dadlar från Iran. Diskutera önskad sort, kvalitet, mängd och förpackning med oss."
+   "Piarom and Mazafati Bam dates from Iran, two of the country's best-known varieties, for retail packs, snacking and food production. Ask about grades and prices.",
+   "Piarom- och Mazafati Bam-dadlar från Iran, två av landets mest kända sorter, för detaljhandel, snacks och livsmedelsproduktion. Fråga om kvaliteter och priser."
   ],
   "image": "piarom-dates",
   "uses": [
@@ -159,16 +160,16 @@ export const products:Product[] = [
    "Torkad banan"
   ],
   "description": [
-   "Dried banana, presented in our wholesale catalogue as pakistan | dried halves. Contact us for availability, a product sample and packaging options.",
-   "Torkad banan, presenterat i vår grossistkatalog som pakistan | torkade halvor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried banana halves with a dense, chewy texture and a naturally sweet, rich banana flavour. A popular choice for snack mixes, muesli and retail packs.",
+   "Torkade bananhalvor med fast, seg konsistens och naturligt söt, fyllig bananarom. Ett populärt val för snacksmixar, müsli och detaljhandelsförpackningar."
   ],
   "form": [
-   "Pakistan | Dried halves",
-   "Pakistan | Torkade halvor"
+   "Dried halves",
+   "Torkade halvor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, muesli and granola, bakery, retail packs",
+   "Snacksmixar, müsli och granola, bageri, detaljhandelsförpackningar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -195,16 +196,16 @@ export const products:Product[] = [
    "Torkad mango"
   ],
   "description": [
-   "Dried mango, presented in our wholesale catalogue as ghalam cut | slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad mango, presenterat i vår grossistkatalog som ghalam-skärning | skivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Long, pen-cut slices of dried mango with a soft, chewy bite and bright tropical sweetness. Great as a snack on its own, in trail mixes or as a colourful topping.",
+   "Långa, pennformade skivor av torkad mango med mjuk, seg tugga och frisk tropisk sötma. Perfekt som snacks, i nötmixar eller som färgstark topping."
   ],
   "form": [
-   "Ghalam cut | Slices",
-   "Ghalam-skärning | Skivor"
+   "Long slices (ghalam cut)",
+   "Långa skivor (ghalam-skärning)"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snacking, trail mixes, toppings, bakery, retail packs",
+   "Snacks, nötmixar, toppings, bageri, detaljhandelsförpackningar"
   ],
   "imageKind": "illustrative",
   "checks": [
@@ -231,16 +232,16 @@ export const products:Product[] = [
    "Skivade torkade fikon"
   ],
   "description": [
-   "Sliced dried fig, presented in our wholesale catalogue as cross-cut slices. Contact us for availability, a product sample and packaging options.",
-   "Skivade torkade fikon, presenterat i vår grossistkatalog som tvärskurna skivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Cross-cut dried fig slices that show the fig's natural seed pattern. Sweet and honey-like with a pleasant crunch, ideal for cheese boards, desserts and premium snacks.",
+   "Tvärskurna skivor av torkat fikon som visar fikonets naturliga frömönster. Söta och honungsaktiga med behaglig krispighet, perfekta till ostbrickor, desserter och exklusiva snacks."
   ],
   "form": [
    "Cross-cut slices",
    "Tvärskurna skivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Cheese boards, desserts, bakery, premium snacks",
+   "Ostbrickor, desserter, bageri, exklusiva snacks"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -267,16 +268,16 @@ export const products:Product[] = [
    "Torkad persika"
   ],
   "description": [
-   "Dried peach, presented in our wholesale catalogue as ring slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad persika, presenterat i vår grossistkatalog som ringskivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Ring-sliced dried peach with a soft, juicy texture and a fruity sweet-tart flavour. Adds colour and a summery taste to snack mixes, breakfast products and baking.",
+   "Ringskivad torkad persika med mjuk, saftig konsistens och fruktig, sötsyrlig smak. Ger färg och sommarsmak åt snacksmixar, frukostprodukter och bakning."
   ],
   "form": [
    "Ring slices",
    "Ringskivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, breakfast cereals, bakery, retail packs",
+   "Snacksmixar, frukostflingor, bageri, detaljhandelsförpackningar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -303,16 +304,16 @@ export const products:Product[] = [
    "Torkat päron — gyllene kant"
   ],
   "description": [
-   "Dried pear — golden rim, presented in our wholesale catalogue as golden-rim slices. Contact us for availability, a product sample and packaging options.",
-   "Torkat päron — gyllene kant, presenterat i vår grossistkatalog som skivor med gyllene kant. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Thin dried pear slices with a golden edge and a light, delicate sweetness. Their elegant shape suits gift packs, cheese boards and the decoration of desserts and cakes.",
+   "Tunna skivor torkat päron med gyllene kant och lätt, delikat sötma. Den eleganta formen passar i presentförpackningar, på ostbrickor och som dekoration på desserter och tårtor."
   ],
   "form": [
    "Golden-rim slices",
    "Skivor med gyllene kant"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Gift packs, cheese boards, cake decoration, snacking",
+   "Presentförpackningar, ostbrickor, tårtdekoration, snacks"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -339,16 +340,16 @@ export const products:Product[] = [
    "Torkat päron — brun kant"
   ],
   "description": [
-   "Dried pear — brown rim, presented in our wholesale catalogue as brown-rim slices. Contact us for availability, a product sample and packaging options.",
-   "Torkat päron — brun kant, presenterat i vår grossistkatalog som skivor med brun kant. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried pear slices with a natural brown rim and a deeper, caramel-like pear flavour. A rustic look that suits muesli, snack mixes and artisan bakery.",
+   "Skivor torkat päron med naturligt brun kant och en djupare, kolaliknande päronsmak. Ett rustikt utseende som passar müsli, snacksmixar och hantverksbageri."
   ],
   "form": [
    "Brown-rim slices",
    "Skivor med brun kant"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Muesli, snack mixes, artisan bakery, retail packs",
+   "Müsli, snacksmixar, hantverksbageri, detaljhandelsförpackningar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -375,16 +376,16 @@ export const products:Product[] = [
    "Skalat torkat äpple"
   ],
   "description": [
-   "Peeled dried apple, presented in our wholesale catalogue as ring slices. Contact us for availability, a product sample and packaging options.",
-   "Skalat torkat äpple, presenterat i vår grossistkatalog som ringskivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Peeled apple rings dried to a light colour with a mild, clean apple taste. A classic, versatile ingredient for snacking, muesli, baking and children's snack packs.",
+   "Skalade äppelringar torkade till ljus färg med mild, ren äppelsmak. En klassisk, mångsidig ingrediens för snacks, müsli, bakning och mellanmål för barn."
   ],
   "form": [
    "Ring slices",
    "Ringskivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snacking, muesli, bakery, kids' snack packs",
+   "Snacks, müsli, bageri, mellanmål för barn"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -411,16 +412,16 @@ export const products:Product[] = [
    "Torkat äpple med skal"
   ],
   "description": [
-   "Dried apple with peel, presented in our wholesale catalogue as ring slices. Contact us for availability, a product sample and packaging options.",
-   "Torkat äpple med skal, presenterat i vår grossistkatalog som ringskivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Apple rings dried with the peel on, giving a natural red-edged look and a fuller, fruity flavour. Well suited to snack packs, tea blends and decoration.",
+   "Äppelringar torkade med skalet kvar, vilket ger ett naturligt utseende med röd kant och en fylligare, fruktig smak. Passar väl i snackspåsar, teblandningar och som dekoration."
   ],
   "form": [
-   "Ring slices",
-   "Ringskivor"
+   "Ring slices with peel",
+   "Ringskivor med skal"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack packs, tea blends, decoration, bakery",
+   "Snackspåsar, teblandningar, dekoration, bageri"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -447,16 +448,16 @@ export const products:Product[] = [
    "Rödbetsfärgat äpple"
   ],
   "description": [
-   "Beetroot-colored apple, presented in our wholesale catalogue as unpeeled ring slices. Contact us for availability, a product sample and packaging options.",
-   "Rödbetsfärgat äpple, presenterat i vår grossistkatalog som ringskivor med skal. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Unpeeled apple rings with a striking beetroot-red colour. A distinctive ingredient for eye-catching snack mixes, gift packs and dessert decoration.",
+   "Oskalade äppelringar med slående rödbetsröd färg. En särpräglad ingrediens för iögonfallande snacksmixar, presentförpackningar och dessertdekoration."
   ],
   "form": [
    "Unpeeled ring slices",
-   "Ringskivor med skal"
+   "Oskalade ringskivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, gift packs, dessert decoration",
+   "Snacksmixar, presentförpackningar, dessertdekoration"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -483,16 +484,16 @@ export const products:Product[] = [
    "Torkad persimon"
   ],
   "description": [
-   "Dried persimmon, presented in our wholesale catalogue as cross-cut slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad persimon, presenterat i vår grossistkatalog som tvärskurna skivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Cross-cut slices of dried persimmon with a soft, date-like texture and mild, honeyed sweetness. A less common fruit that lifts premium snacks, cheese boards and desserts.",
+   "Tvärskurna skivor av torkad persimon (kaki) med mjuk, dadelliknande konsistens och mild, honungslik sötma. En mindre vanlig frukt som lyfter exklusiva snacks, ostbrickor och desserter."
   ],
   "form": [
    "Cross-cut slices",
    "Tvärskurna skivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Premium snacks, cheese boards, desserts",
+   "Exklusiva snacks, ostbrickor, desserter"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -519,16 +520,16 @@ export const products:Product[] = [
    "Torkad apelsin"
   ],
   "description": [
-   "Dried orange, presented in our wholesale catalogue as cross-cut slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad apelsin, presenterat i vår grossistkatalog som tvärskurna skivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Whole dried orange slices with a bright colour, intense citrus aroma and a pleasant bittersweet note from the peel. Popular for drinks, tea blends, baking and decoration.",
+   "Hela torkade apelsinskivor med klar färg, intensiv citrusarom och en behaglig bittersöt ton från skalet. Populära i drycker, teblandningar, bakning och dekoration."
   ],
   "form": [
    "Cross-cut slices",
    "Tvärskurna skivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Drinks and cocktails, tea blends, bakery, decoration",
+   "Drycker och cocktails, teblandningar, bageri, dekoration"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -555,16 +556,16 @@ export const products:Product[] = [
    "Torkad mandarin"
   ],
   "description": [
-   "Dried mandarin, presented in our wholesale catalogue as cross-cut slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad mandarin, presenterat i vår grossistkatalog som tvärskurna skivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried mandarin slices with a sweeter, softer citrus character than orange. Their smaller size is ideal for garnishing drinks, tea blends, chocolate and seasonal gift packs.",
+   "Torkade mandarinskivor med sötare och mildare citruskaraktär än apelsin. Den mindre storleken är perfekt för garnering av drycker, teblandningar, choklad och säsongens presentförpackningar."
   ],
   "form": [
    "Cross-cut slices",
    "Tvärskurna skivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Drink garnish, tea blends, chocolate, gift packs",
+   "Garnering av drycker, teblandningar, choklad, presentförpackningar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -591,16 +592,16 @@ export const products:Product[] = [
    "Torkade jordgubbar"
   ],
   "description": [
-   "Dried strawberry, presented in our wholesale catalogue as sliced. Contact us for availability, a product sample and packaging options.",
-   "Torkade jordgubbar, presenterat i vår grossistkatalog som skivade. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Sliced dried strawberries with a deep red colour and an intense sweet-tart berry flavour. A colourful addition to muesli, granola, yoghurt toppings and baking.",
+   "Skivade torkade jordgubbar med djupröd färg och intensiv, sötsyrlig bärsmak. Ett färgglatt tillskott i müsli, granola, som yoghurttopping och i bakning."
   ],
   "form": [
-   "Sliced",
-   "Skivade"
+   "Slices",
+   "Skivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Muesli and granola, yoghurt toppings, bakery, snack mixes",
+   "Müsli och granola, yoghurttopping, bageri, snacksmixar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -627,16 +628,16 @@ export const products:Product[] = [
    "Jordgubbar — gummy"
   ],
   "description": [
-   "Gummy strawberry, presented in our wholesale catalogue as small-cut pieces. Contact us for availability, a product sample and packaging options.",
-   "Jordgubbar — gummy, presenterat i vår grossistkatalog som små bitar. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Small, soft strawberry pieces with a chewy, gummy-like texture and a sweet, fruity taste. Easy to portion and well suited to snack mixes, bakery fillings and confectionery.",
+   "Små, mjuka jordgubbsbitar med seg, gummiliknande konsistens och söt fruktsmak. Lätta att portionera och passar väl i snacksmixar, bakfyllningar och konfektyr."
   ],
   "form": [
    "Small-cut pieces",
    "Små bitar"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, bakery fillings, confectionery",
+   "Snacksmixar, bakfyllningar, konfektyr"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -663,16 +664,16 @@ export const products:Product[] = [
    "Frystorkade jordgubbar"
   ],
   "description": [
-   "Freeze-dried strawberry, presented in our wholesale catalogue as whole fruit. Contact us for availability, a product sample and packaging options.",
-   "Frystorkade jordgubbar, presenterat i vår grossistkatalog som hela bär. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Whole freeze-dried strawberries: light and crisp, with the berry's shape, colour and fresh flavour preserved. Ideal for cereals, desserts, chocolate and premium snacks.",
+   "Hela frystorkade jordgubbar: lätta och krispiga, med bärets form, färg och friska smak bevarade. Perfekta i flingor, desserter, choklad och exklusiva snacks."
   ],
   "form": [
    "Whole fruit",
    "Hela bär"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Cereals, desserts, chocolate, premium snacks",
+   "Flingor, desserter, choklad, exklusiva snacks"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -699,16 +700,16 @@ export const products:Product[] = [
    "Torkad nektarin"
   ],
   "description": [
-   "Dried nectarine, presented in our wholesale catalogue as ring slices. Contact us for availability, a product sample and packaging options.",
-   "Torkad nektarin, presenterat i vår grossistkatalog som ringskivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Ring-sliced dried nectarine with a smooth skin, vivid colour and a juicy, sweet stone-fruit flavour. A colourful choice for snack mixes, breakfast products and baking.",
+   "Ringskivad torkad nektarin med slätt skal, livfull färg och saftig, söt stenfruktsmak. Ett färgglatt val för snacksmixar, frukostprodukter och bakning."
   ],
   "form": [
    "Ring slices",
    "Ringskivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, breakfast products, bakery",
+   "Snacksmixar, frukostprodukter, bageri"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -735,16 +736,16 @@ export const products:Product[] = [
    "Torkat plommon"
   ],
   "description": [
-   "Dried plum, presented in our wholesale catalogue as ring slices. Contact us for availability, a product sample and packaging options.",
-   "Torkat plommon, presenterat i vår grossistkatalog som ringskivor. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried plum rings with a deep colour and a rich, sweet-tart flavour. A good match for muesli, baking, cheese boards and cooking.",
+   "Torkade plommonringar med djup färg och fyllig, sötsyrlig smak. Passar bra i müsli, bakning, på ostbrickor och i matlagning."
   ],
   "form": [
    "Ring slices",
    "Ringskivor"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Muesli, bakery, cheese boards, cooking",
+   "Müsli, bageri, ostbrickor, matlagning"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -771,16 +772,16 @@ export const products:Product[] = [
    "Torkade kokosringar"
   ],
   "description": [
-   "Dried coconut rings, presented in our wholesale catalogue as skin-on slices. Contact us for availability, a product sample and packaging options.",
-   "Torkade kokosringar, presenterat i vår grossistkatalog som skivor med brunt skal. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried coconut slices with the brown skin left on, for a natural two-tone look and a crisp, rich coconut taste. Great in snack mixes, granola, toppings and decoration.",
+   "Torkade kokosskivor med det bruna skalet kvar, för ett naturligt tvåfärgat utseende och en krispig, fyllig kokossmak. Utmärkta i snacksmixar, granola, toppings och dekoration."
   ],
   "form": [
    "Skin-on slices",
-   "Skivor med brunt skal"
+   "Skivor med skal"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Snack mixes, granola, toppings, decoration",
+   "Snacksmixar, granola, toppings, dekoration"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -807,16 +808,16 @@ export const products:Product[] = [
    "Torkade fikon — blomform"
   ],
   "description": [
-   "Dried fig — flower cut, presented in our wholesale catalogue as open flower pattern. Contact us for availability, a product sample and packaging options.",
-   "Torkade fikon — blomform, presenterat i vår grossistkatalog som öppet blommönster. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried figs cut and opened into a flower shape that shows the fig's seed-filled interior. A decorative premium format for gift packs, cheese boards and desserts.",
+   "Torkade fikon skurna och öppnade i blomform som visar fikonets fröfyllda insida. Ett dekorativt premiumformat för presentförpackningar, ostbrickor och desserter."
   ],
   "form": [
    "Open flower pattern",
    "Öppet blommönster"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Gift packs, cheese boards, dessert presentation",
+   "Presentförpackningar, ostbrickor, dessertpresentation"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -843,16 +844,16 @@ export const products:Product[] = [
    "Torkade fikon — stjärnform"
   ],
   "description": [
-   "Dried fig — star cut, presented in our wholesale catalogue as multi-point star pattern. Contact us for availability, a product sample and packaging options.",
-   "Torkade fikon — stjärnform, presenterat i vår grossistkatalog som fleruddigt stjärnmönster. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried figs cut into a multi-point star that opens up the fruit's rich red interior. An eye-catching format for premium snack boxes, gift packs and festive displays.",
+   "Torkade fikon skurna i en fleruddig stjärna som öppnar upp fruktens rika, röda insida. Ett iögonfallande format för exklusiva snacksaskar, presentförpackningar och festliga uppläggningar."
   ],
   "form": [
    "Multi-point star pattern",
    "Fleruddigt stjärnmönster"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Premium snack boxes, gift packs, festive displays",
+   "Exklusiva snacksaskar, presentförpackningar, festliga uppläggningar"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -879,16 +880,16 @@ export const products:Product[] = [
    "Torkade fikon — utslagen blomma"
   ],
   "description": [
-   "Dried fig — blossom cut, presented in our wholesale catalogue as open blossom pattern. Contact us for availability, a product sample and packaging options.",
-   "Torkade fikon — utslagen blomma, presenterat i vår grossistkatalog som öppet utslaget blommönster. Kontakta oss om tillgänglighet, produktprov och förpackning."
+   "Dried figs opened into a full blossom shape with soft, layered petals. A distinctive presentation for luxury gift boxes, cheese boards and dessert plating.",
+   "Torkade fikon öppnade i en fullt utslagen blomform med mjuka, skiktade kronblad. En särpräglad presentation för lyxiga presentaskar, ostbrickor och dessertupplägg."
   ],
   "form": [
    "Open blossom pattern",
    "Öppet utslaget blommönster"
   ],
   "use": [
-   "Discuss your intended use with us",
-   "Diskutera ditt användningsområde med oss"
+   "Luxury gift boxes, cheese boards, dessert plating",
+   "Lyxiga presentaskar, ostbrickor, dessertupplägg"
   ],
   "imageKind": "catalogue",
   "checks": [
@@ -917,12 +918,12 @@ export const products:Product[] = [
    "Piarom-dadlar"
   ],
   "description": [
-   "Whole Piarom dates from Iran for retail, snacking and food production. Contact us to discuss your preferred grade, quantity and packaging.",
-   "Hela Piarom-dadlar från Iran för detaljhandel, snacks och livsmedelsproduktion. Kontakta oss för att diskutera önskad kvalitet, mängd och förpackning."
+   "Piarom dates from Iran: a semi-dry variety with thin, dark skin and firm, caramel-like flesh. Valued for their rich flavour and good keeping quality.",
+   "Piarom-dadlar från Iran: en halvtorr sort med tunt, mörkt skal och fast, kolaliknande fruktkött. Uppskattade för sin fylliga smak och goda hållbarhet."
   ],
   "form": [
-   "Whole dates — grade and pack size to confirm",
-   "Hela dadlar — kvalitet och förpackningsstorlek bekräftas"
+   "Whole dates",
+   "Hela dadlar"
   ],
   "use": [
    "Retail packs, snack selections, bakery and food production",
@@ -955,12 +956,12 @@ export const products:Product[] = [
    "Mazafati Bam-dadlar"
   ],
   "description": [
-   "Whole Mazafati Bam dates from Iran for retail, snacking and food production. Contact us to discuss your preferred grade, quantity and packaging.",
-   "Hela Mazafati Bam-dadlar från Iran för detaljhandel, snacks och livsmedelsproduktion. Kontakta oss för att diskutera önskad kvalitet, mängd och förpackning."
+   "Mazafati dates from Bam, Iran: a soft, moist variety with dark skin and sweet, syrupy flesh. A favourite for fresh eating and retail, best kept chilled.",
+   "Mazafati-dadlar från Bam i Iran: en mjuk och saftig sort med mörkt skal och sött, sirapsaktigt fruktkött. En favorit att äta som de är och i detaljhandeln, förvaras helst kylt."
   ],
   "form": [
-   "Whole dates — grade and pack size to confirm",
-   "Hela dadlar — kvalitet och förpackningsstorlek bekräftas"
+   "Whole dates",
+   "Hela dadlar"
   ],
   "use": [
    "Retail packs, snack selections, bakery and food production",
@@ -987,4 +988,4 @@ export const cat=(id:CategoryId)=>categories.find(c=>c.id===id)!;
 export const productImagePath=(p:Product,width:number)=>p.category==='dates'?`/assets/dates/${p.id}-${width}.webp`:`/assets/bowls/${p.id}-${width}.webp`;
 export const productDetailImagePath=(p:Product)=>p.category==='dates'?`/assets/dates/${p.id}-detail.webp`:`/assets/bowls/${p.id}-detail.webp`;
 export const productOriginalImagePath=(p:Product,width:number)=>p.category==='dates'?productImagePath(p,width):`/assets/catalogue/${p.id}-${width}.webp`;
-export const productPhotoNote=(lang:Lang,p:Product)=>p.imageKind==='generated'?t(lang,'Illustrative product presentation. Request a sample to confirm the supplied grade and appearance.','Illustrativ produktpresentation. Begär ett prov för att bekräfta levererad kvalitet och utseende.'):p.imageKind==='reference'?t(lang,'Real reference photograph of this date variety. Request a sample to confirm the supplied grade and appearance.','Verkligt referensfoto av denna dadelsort. Begär ett prov för att bekräfta levererad kvalitet och utseende.'):p.imageKind==='illustrative'?t(lang,'Illustrative mango image, as marked in the catalogue. Request a sample to confirm the supplied product.','Illustrativ mangobild, enligt märkningen i katalogen. Begär ett prov för att bekräfta den levererade produkten.'):t(lang,'Illustrative presentation based on our catalogue product image. Request a sample to confirm appearance and specifications.','Illustrativ presentation baserad på produktbilden från vår katalog. Begär ett prov för att bekräfta utseende och specifikationer.');
+export const productPhotoNote=(lang:Lang,p:Product)=>p.imageKind==='reference'?t(lang,'Reference photo of this variety.','Referensfoto av sorten.'):p.imageKind==='catalogue'?t(lang,'Image from our product catalogue.','Bild från vår produktkatalog.'):t(lang,'Illustrative image.','Illustrativ bild.');
