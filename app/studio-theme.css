@@ -51,3 +51,45 @@ h1,h2,h3{color:var(--ink)}h1,h2{font-weight:500}em{color:var(--gold)}.eyebrow{co
 .whatsapp-float{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + 60px);z-index:36;width:52px;height:52px;display:grid;place-items:center;border-radius:50%;background:#25D366;color:#fff;box-shadow:0 8px 24px #0003;transition:transform .2s ease,box-shadow .2s ease}.whatsapp-float:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 12px 30px #0004}.whatsapp-float:focus-visible{outline:3px solid #e7cd8e;outline-offset:3px}.contact-icon.whatsapp-icon{color:#25D366}@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}.whatsapp-float:hover{transform:none}}@media print{.whatsapp-float{display:none}}
 .founder{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:70px;align-items:center;padding-block:60px 70px;border-top:1px solid var(--line)}.founder-photo{margin:0}.founder-photo img{display:block;width:100%;height:auto;aspect-ratio:460/537;object-fit:cover;border-radius:180px 180px 14px 14px;border:1px solid #c4ac7666;box-shadow:0 20px 50px #0003}.founder-copy h2{font-size:clamp(30px,4vw,42px);margin-top:12px}.founder-role{color:#d6be7e;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}.founder-copy p:not(.eyebrow):not(.founder-role){font-size:14px;line-height:1.9;margin-top:18px;max-width:560px}.founder-copy .founder-goal{font-family:var(--serif);font-size:18px!important;color:#ead4a1;border-left:2px solid #d6be7e;padding-left:18px}@media(max-width:800px){.founder{grid-template-columns:1fr;gap:32px;padding-block:40px 50px}.founder-photo{max-width:300px;margin-inline:auto}}
 .about-hero{border-top:0;padding-block:20px 70px;align-items:start}.about-hero .founder-photo{position:sticky;top:110px}.about-hero h1{font-size:clamp(36px,4.6vw,56px);line-height:1.08;margin-top:14px}.about-hero .about-lead{font-family:var(--serif);font-size:19px!important;color:#e3c98f;margin-top:16px!important}.founder-sign{margin-top:26px!important;display:flex;flex-direction:column;gap:4px}.founder-sign strong{font-family:var(--serif);font-size:20px;font-weight:400;color:#f0dca6}.founder-sign span{color:#d6be7e;font-size:12px;letter-spacing:.06em;text-transform:uppercase}@media(max-width:800px){.about-hero{padding-block:10px 50px}.about-hero .founder-photo{position:static}}
+
+/* ===== Type system (Oct 2026): self-hosted Fraunces (display, optical sizing) + Figtree (text).
+   Raises body copy to readable sizes and keeps form fields at 16px so iOS does not zoom on focus. ===== */
+:root{--serif:'Fraunces Variable',Georgia,'Times New Roman',serif;--sans:'Figtree Variable',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+body{font-size:16px;line-height:1.65;font-optical-sizing:auto;text-rendering:optimizeLegibility}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;font-optical-sizing:auto}
+h1{line-height:1.04}h2{line-height:1.1}
+h3{font-family:var(--sans);font-weight:600;letter-spacing:-.005em}
+em{font-weight:350}
+.eyebrow,.home-hero .eyebrow{font-size:12px;letter-spacing:.16em;font-weight:600}
+.breadcrumb{font-size:13px}
+.announcement{font-size:13px}
+.desktop-nav a,.desktop-nav>a,.product-menu>summary{font-size:15px}
+.language{font-size:13px}
+.button,.hero-actions .button,.form-submit .button,.cta-inner .button{font-size:15px}
+.button.small,.product-card .button,.add-row .button,.preview-actions .button{font-size:14px}
+.text-link,.section-heading .text-link,.hero-actions .text-link,.preview-actions .text-link,.fruit-family-links .text-link,.quote-help .text-link{font-size:15px}
+/* Body copy */
+.home-hero .hero-description,.hero-description,.page-heading p:not(.eyebrow),.category-hero p:not(.eyebrow),.editorial-split>div>p,.approach-intro>p:not(.eyebrow),.product-detail .lead,.product-checks p:not(.eyebrow),.specification-block p:not(.eyebrow),.cta-inner p:not(.eyebrow),.fruit-intro>p:last-child,.contact-intro>p:not(.eyebrow),.story-hero p:not(.eyebrow),.values p,.guide-layout article p,.prose-page article p,.quote-layout>aside>p:not(.eyebrow),.preview-copy>p:not(.eyebrow),.success-panel>p:not(.eyebrow),.founder-copy p:not(.eyebrow):not(.founder-role){font-size:clamp(16px,1.05vw,17px);line-height:1.75}
+.home-hero .hero-description{font-size:clamp(16px,1.2vw,18px)}
+.product-detail .lead{font-size:clamp(17px,1.3vw,19px)}
+/* Secondary text */
+.steps p,.collection p,.product-card-body>p,.check-list li,.product-checks .check-list li,.quote-help .check-list li,.faq details p,.contact-details>p,.spec-table,.preview-copy dl,.footer p,.footer-grid>div:not(:first-child)>a,.guide-layout aside a,.quote-form fieldset>p,.enquiry-item h3,.enquiry-empty,.mobile-product-families a,.flyout-columns>div>a,.flyout-heading>a,.contact-label,.promise-strip>div,.home-hero .hero-note,.hero-note{font-size:15px;line-height:1.6}
+.faq summary{font-size:17px}
+.footer p.muted,.footer-bottom,.footer-bottom a,.flyout-footer,.flyout-footer a,.catalogue-note,.uses,.results,.category-links,.filters button,.filters a,.form-grid>label,.checkbox,.form-error,.fruit-name,.toast{font-size:14px}
+.footer h3{font-size:13px;letter-spacing:.12em}
+.fruit-type,.quick-view,.product-detail figcaption,.image-viewer-footer,.image-viewer-footer .viewer-photo-note,.preview-copy .preview-note,.step-number,.values span,.founder-sign span{font-size:13px}
+.founder-role{font-size:13px;letter-spacing:.1em}
+/* Forms: 16px prevents iOS auto-zoom on focus */
+.quote-form input:not([type=checkbox]),.quote-form select,.quote-form textarea,.search input,.enquiry-item input,.enquiry-item select{font-size:16px}
+.quote-form input::placeholder,.quote-form textarea::placeholder{font-size:15px}
+.mobile-nav>a{font-size:18px;font-family:var(--serif)}
+@media(max-width:700px){
+ body{font-size:16px}
+ .eyebrow,.home-hero .eyebrow{font-size:11px}
+ .announcement{font-size:12px}
+ .brand small{font-size:8px}
+ .collection p,.product-card-body>p,.fruit-name,.fruit-type,.quick-view,.product-card .button{font-size:13px}
+ .product-detail figure{order:0}.product-detail>div{order:1}
+}
+.mobile-nav-actions{display:flex;flex-direction:column;gap:16px;padding-top:22px}.mobile-nav-actions .button{width:100%}.mobile-nav-contact{display:flex;flex-wrap:wrap;gap:10px 18px}.mobile-nav-contact a{font-size:15px;color:#e2c68c;border:0!important;padding:0!important}
+.not-found{padding-block:12vh 10vh;max-width:760px}.not-found-brand{display:inline-block;font-family:var(--serif);font-size:26px;color:#edd49d;margin-bottom:48px}.not-found>p:not(.eyebrow){font-size:17px;line-height:1.75;margin-top:22px;max-width:600px}.not-found>p span{display:block;margin-top:6px}.not-found-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}.not-found-contact a{color:#e2c68c;text-decoration:underline;text-underline-offset:3px}
