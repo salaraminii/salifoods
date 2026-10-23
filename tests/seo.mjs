@@ -8,8 +8,8 @@ for(const lang of ['en','sv']){
  for(const text of ['Behnam N','Ivar Leidus','CC BY 4.0','CC BY-SA 4.0','creativecommons.org','commons.wikimedia.org'])assert.ok(credits.includes(text),text);
  const meta=await homeMetadata({params:Promise.resolve({lang})});assert.equal(meta.alternates.canonical,`${origin}/${lang}`);assert.ok(meta.alternates.languages.en);assert.ok(meta.alternates.languages.sv);assert.equal(meta.robots.index,!preview);
  const html=renderToStaticMarkup(React.createElement(EnquiryProvider,null,await Home({params:Promise.resolve({lang})})));
- assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('application/ld+json'));assert.ok(html.includes(`/${lang}/catalogue/fig-patterns`));assert.ok(html.includes('/assets/home/fruit-border-1672.webp'));assert.ok(html.includes('home-hero'));assert.ok(html.includes('full-bleed-art'));assert.ok(html.includes(lang==='sv'?'Pausa animation på startsidan':'Pause homepage animation'));
- assert.ok(html.includes(lang==='en'?'Dried fruits.':'Torkad frukt.'));
+ assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('application/ld+json'));assert.ok(html.includes(`/${lang}/catalogue/fig-patterns`));assert.ok(html.includes('cream-hero'));assert.ok(html.includes('/assets/cutouts/'));assert.ok(html.includes('product-traits'));
+ assert.ok(html.includes(lang==='en'?'Dried fruit':'Torkad frukt'));
  assert.ok(!html.includes('catalogue-cover-art'));assert.ok(html.includes('srcSet=')||html.includes('srcset='));assert.ok(html.includes('loading="lazy"'));
  assert.ok(html.includes(lang==='sv'?'bild från produktkatalogen':'product catalogue image'));
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
@@ -29,9 +29,8 @@ for(const product of products){
 for(const lang of ['en','sv']){
  const render=element=>renderToStaticMarkup(React.createElement(EnquiryProvider,null,element));
  const home=render(await Home({params:Promise.resolve({lang})}));
- assert.ok(home.includes('fruit-showcase'));assert.ok(home.includes(lang==='en'?'Pause fruit carousel':'Pausa fruktkarusellen'));assert.ok(home.includes('aria-haspopup="dialog"'));
- const showcase=home.slice(home.indexOf('fruit-showcase'),home.indexOf('fruit-bottom'));
- for(const label of lang==='en'?['Dried fruit','Dates']:['Torkad frukt','Dadlar'])assert.ok(showcase.includes(label),`Showcase includes ${label}`);
+ assert.ok(home.includes('products-grid'));assert.equal((home.match(/class="product-card"/g)||[]).length,12,'Home shows 12 featured products');
+ for(const p of products.filter(x=>home.includes(`/${lang}/products/${x.id}"`)))for(const tr of p.traits)assert.ok(home.includes(tr[lang==='sv'?1:0].replace('&','&amp;')),`Traits shown for ${p.id}`);
  const catalogue=render(await CataloguePage({params:Promise.resolve({lang})}));
  for(const product of products){
   const page=render(await ProductPage({params:Promise.resolve({lang,slug:product.id})}));

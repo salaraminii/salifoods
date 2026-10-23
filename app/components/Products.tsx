@@ -1,6 +1,6 @@
 'use client';
 import {useEffect,useRef,useState,type ReactNode} from 'react';
-import {Check,Plus,Search,X} from 'lucide-react';
+import {Check,Leaf,Plus,Search,X} from 'lucide-react';
 import {categories,cat,local,products,productImagePath,productPhotoNote,t,type Lang,type CategoryId,type Product} from '../lib/content';
 import {useEnquiry} from './EnquiryProvider';
 import {ImageZoom} from './ImageZoom';
@@ -30,8 +30,10 @@ export function ProductPreview({product:p,lang,children,className='',tabIndex,du
  },[shown]);
  return <><button type="button" className={className||'quick-view'} tabIndex={tabIndex} aria-hidden={duplicate?true:undefined} aria-haspopup="dialog" aria-label={`${t(lang,'Preview','Förhandsvisa')} ${local(lang,p.name)}`} onClick={()=>setShown(true)}>{children||t(lang,'Quick view','Snabbvy')}</button><dialog ref={ref} className="product-preview" aria-label={local(lang,p.name)} onClose={()=>setShown(false)} onClick={e=>{if(e.target===e.currentTarget)ref.current?.close();}}>{shown&&<div className="preview-content"><button autoFocus type="button" className="preview-close" aria-label={t(lang,'Close product preview','Stäng produktvy')} onClick={()=>ref.current?.close()}><X size={20}/></button><div className="preview-visual"><ImageZoom product={p} lang={lang}><ProductImage product={p} lang={lang}/></ImageZoom></div><div className="preview-copy"><p className="eyebrow">{local(lang,cat(p.category).name)}</p><h2>{local(lang,p.name)}</h2><p>{local(lang,p.description)}</p><dl><dt>{t(lang,'Format','Form')}</dt><dd>{local(lang,p.form)}</dd><dt>{t(lang,'Applications','Användningsområden')}</dt><dd>{local(lang,p.use)}</dd></dl><p className="preview-note">{productPhotoNote(lang,p)}</p><div className="preview-actions"><AddProduct id={p.id} lang={lang}/><a className="text-link" href={`/${lang}/products/${p.id}`}>{t(lang,'Full product details','Alla produktuppgifter')}</a></div></div></div>}</dialog></>;
 }
-export function ProductCard({product:p,lang}:{product:Product;lang:Lang}){
- return <article className="product-card"><ImageZoom product={p} lang={lang} className="product-image-link product-zoom-trigger"><ProductImage product={p} lang={lang}/><span className="image-label">{local(lang,cat(p.category).name)}</span></ImageZoom><div className="product-card-body"><a className="product-name" href={`/${lang}/products/${p.id}`}><h3>{local(lang,p.name)}</h3></a><p>{local(lang,p.form)}</p><div className="product-card-actions"><AddProduct id={p.id} lang={lang}/><ProductPreview product={p} lang={lang}/></div></div></article>;
+/** Infographic-style card: cut-out photo, spaced serif name, two short traits. */
+export function ProductCard({product:p,lang,action=true}:{product:Product;lang:Lang;action?:boolean}){
+ const href=`/${lang}/products/${p.id}`;
+ return <article className="product-card"><a className="product-photo" href={href} tabIndex={-1} aria-hidden="true"><ProductImage product={p} lang={lang}/></a><h3><a href={href}><span>{local(lang,p.name)}</span></a></h3><p className="product-traits">{p.traits.map(x=><span key={x[0]}>{local(lang,x)}</span>)}</p><Leaf className="product-mark" size={14} aria-hidden="true"/>{action&&<div className="product-card-actions"><AddProduct id={p.id} lang={lang}/></div>}</article>;
 }
 export function Catalogue({lang,category}:{lang:Lang;category?:CategoryId}){
  const [filter,setFilter]=useState<CategoryId|'all'>(category||'all');const [search,setSearch]=useState('');

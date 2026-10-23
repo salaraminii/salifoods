@@ -149,7 +149,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
   ]
  }
 ];
-export type Product = {id:string;category:CategoryId;number:number;name:[string,string];description:[string,string];form:[string,string];use:[string,string];imageKind:'catalogue'|'illustrative'|'reference'|'generated';photoWidth?:number;photoHeight?:number;checks:[string,string][]};
+export type Product = {id:string;category:CategoryId;number:number;name:[string,string];description:[string,string];form:[string,string];use:[string,string];imageKind:'catalogue'|'illustrative'|'reference'|'generated';photoWidth?:number;photoHeight?:number;checks:[string,string][];traits:[string,string][]};
 export const products:Product[] = [
  {
   "id": "dried-banana",
@@ -184,6 +184,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "naturally sweet + dense",
+    "naturligt söt + fyllig"
+   ],
+   [
+    "great for muesli & snacks",
+    "perfekt i müsli & snacks"
    ]
   ]
  },
@@ -221,6 +231,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "sweet + chewy",
+    "söt + seg"
+   ],
+   [
+    "a classic snack",
+    "en klassisk snacks"
+   ]
   ]
  },
  {
@@ -256,6 +276,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "honey-sweet + seedy crunch",
+    "honungssöt + krispiga frön"
+   ],
+   [
+    "made for cheese boards",
+    "gjord för ostbrickan"
    ]
   ]
  },
@@ -293,6 +323,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "sweet-tart + juicy",
+    "sötsyrlig + saftig"
+   ],
+   [
+    "great in breakfast mixes",
+    "perfekt i frukostblandningar"
+   ]
   ]
  },
  {
@@ -328,6 +368,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "light + delicate",
+    "lätt + delikat"
+   ],
+   [
+    "elegant in gift packs",
+    "elegant i presentförpackningar"
    ]
   ]
  },
@@ -365,6 +415,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "caramel-like + rustic",
+    "kolalik + rustik"
+   ],
+   [
+    "great for artisan baking",
+    "perfekt för hantverksbageri"
+   ]
   ]
  },
  {
@@ -400,6 +460,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "mild + clean",
+    "mild + ren"
+   ],
+   [
+    "an everyday favourite",
+    "en vardagsfavorit"
    ]
   ]
  },
@@ -437,6 +507,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "fruity + red-edged",
+    "fruktig + med röd kant"
+   ],
+   [
+    "lovely in tea blends",
+    "fin i teblandningar"
+   ]
   ]
  },
  {
@@ -472,6 +552,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "striking red colour",
+    "slående röd färg"
+   ],
+   [
+    "eye-catching in mixes",
+    "iögonfallande i mixar"
    ]
   ]
  },
@@ -509,6 +599,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "soft + honeyed",
+    "mjuk + honungslik"
+   ],
+   [
+    "a less common favourite",
+    "en ovanlig favorit"
+   ]
   ]
  },
  {
@@ -544,6 +644,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "citrusy + bright",
+    "citrusfrisk + klar"
+   ],
+   [
+    "perfect drink garnish",
+    "perfekt garnering till drycker"
    ]
   ]
  },
@@ -581,6 +691,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "sweet + aromatic",
+    "söt + aromatisk"
+   ],
+   [
+    "ideal for tea & chocolate",
+    "perfekt till te & choklad"
+   ]
   ]
  },
  {
@@ -616,6 +736,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "sweet + tangy",
+    "söt + syrlig"
+   ],
+   [
+    "great in granola",
+    "perfekt i granola"
    ]
   ]
  },
@@ -653,6 +783,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "soft + chewy",
+    "mjuk + seg"
+   ],
+   [
+    "made for confectionery",
+    "gjord för konfektyr"
+   ]
   ]
  },
  {
@@ -688,6 +828,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "light + crisp",
+    "lätt + krispig"
+   ],
+   [
+    "melts in the mouth",
+    "smälter i munnen"
    ]
   ]
  },
@@ -725,6 +875,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "juicy + vivid",
+    "saftig + färgstark"
+   ],
+   [
+    "great in snack mixes",
+    "perfekt i snacksmixar"
+   ]
   ]
  },
  {
@@ -760,6 +920,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "rich + sweet-tart",
+    "fyllig + sötsyrlig"
+   ],
+   [
+    "great for baking",
+    "perfekt för bakning"
    ]
   ]
  },
@@ -797,6 +967,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "crisp + rich",
+    "krispig + fyllig"
+   ],
+   [
+    "two-tone, skin on",
+    "tvåfärgad, med skal"
+   ]
   ]
  },
  {
@@ -832,6 +1012,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "decorative flower cut",
+    "dekorativ blomform"
+   ],
+   [
+    "made for gift boxes",
+    "gjord för presentaskar"
    ]
   ]
  },
@@ -869,6 +1059,16 @@ export const products:Product[] = [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
    ]
+  ],
+  "traits": [
+   [
+    "eye-catching star cut",
+    "iögonfallande stjärnform"
+   ],
+   [
+    "perfect for festive boxes",
+    "perfekt för festliga askar"
+   ]
   ]
  },
  {
@@ -904,6 +1104,16 @@ export const products:Product[] = [
    [
     "Packaging, storage and shelf life",
     "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "open blossom cut",
+    "öppen blomform"
+   ],
+   [
+    "a luxury presentation",
+    "en lyxig presentation"
    ]
   ]
  },
@@ -943,6 +1153,16 @@ export const products:Product[] = [
     "Packaging, order quantity, samples and delivery",
     "Förpackning, beställningsmängd, prov och leverans"
    ]
+  ],
+  "traits": [
+   [
+    "semi-dry + caramel-like",
+    "halvtorr + kolalik"
+   ],
+   [
+    "keeps well",
+    "god hållbarhet"
+   ]
   ]
  },
  {
@@ -981,11 +1201,21 @@ export const products:Product[] = [
     "Packaging, order quantity, samples and delivery",
     "Förpackning, beställningsmängd, prov och leverans"
    ]
+  ],
+  "traits": [
+   [
+    "soft + syrupy",
+    "mjuk + sirapsaktig"
+   ],
+   [
+    "best kept chilled",
+    "förvaras kylt"
+   ]
   ]
  }
 ];
 export const cat=(id:CategoryId)=>categories.find(c=>c.id===id)!;
-export const productImagePath=(p:Product,width:number)=>p.category==='dates'?`/assets/dates/${p.id}-${width}.webp`:`/assets/bowls/${p.id}-${width}.webp`;
-export const productDetailImagePath=(p:Product)=>p.category==='dates'?`/assets/dates/${p.id}-detail.webp`:`/assets/bowls/${p.id}-detail.webp`;
+export const productImagePath=(p:Product,width:number)=>`/assets/cutouts/${p.id}-${width}.webp`;
+export const productDetailImagePath=(p:Product)=>`/assets/cutouts/${p.id}-960.webp`;
 export const productOriginalImagePath=(p:Product,width:number)=>p.category==='dates'?productImagePath(p,width):`/assets/catalogue/${p.id}-${width}.webp`;
 export const productPhotoNote=(lang:Lang,p:Product)=>p.imageKind==='reference'?t(lang,'Reference photo of this variety.','Referensfoto av sorten.'):p.imageKind==='catalogue'?t(lang,'Image from our product catalogue.','Bild från vår produktkatalog.'):t(lang,'Illustrative image.','Illustrativ bild.');
