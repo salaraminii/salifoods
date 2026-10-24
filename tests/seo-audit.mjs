@@ -8,7 +8,7 @@ const render=(element,lang)=>renderToStaticMarkup(React.createElement(EnquiryPro
 const known=new Set(['/','/en','/sv','/admin']);
 const pages=[];
 for(const lang of ['en','sv']){
- const base=[['',site.Home,site.homeMetadata],['/catalogue',site.CataloguePage,site.catalogueMetadata],['/about',site.AboutPage,site.aboutMetadata],['/sourcing',site.SourcingPage,site.sourcingMetadata],['/guide',site.GuidePage,site.guideMetadata],['/quote',site.QuotePage,site.quoteMetadata],['/privacy',site.PrivacyPage,site.privacyMetadata],['/image-credits',site.ImageCreditsPage,site.creditsMetadata]];
+ const base=[['',site.Home,site.homeMetadata],['/catalogue',site.CataloguePage,site.catalogueMetadata],['/about',site.AboutPage,site.aboutMetadata],['/contact',site.ContactPage,site.contactMetadata],['/catalogue/dried-fruit',site.DriedFruitPage,site.driedMetadata],['/sourcing',site.SourcingPage,site.sourcingMetadata],['/guide',site.GuidePage,site.guideMetadata],['/quote',site.QuotePage,site.quoteMetadata],['/privacy',site.PrivacyPage,site.privacyMetadata],['/image-credits',site.ImageCreditsPage,site.creditsMetadata]];
  for(const [path,Page,metadata]of base)pages.push({lang,path,Page,metadata,params:{lang}});
  for(const p of products)pages.push({lang,path:`/products/${p.id}`,Page:site.ProductPage,metadata:site.productMetadata,params:{lang,slug:p.id}});
  for(const c of categories)pages.push({lang,path:`/catalogue/${c.id}`,Page:site.CategoryPage,metadata:site.categoryMetadata,params:{lang,category:c.id}});
@@ -27,7 +27,7 @@ for(const page of pages){
  for(const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
   const data=JSON.parse(match[1]);assert.equal(data['@context'],'https://schema.org');jsonCount++;
   if(data['@type']==='CollectionPage'){
-   const expected=page.path==='/catalogue'?products:products.filter(p=>p.category===page.params.category);
+   const expected=page.path==='/catalogue'?products:page.path==='/catalogue/dried-fruit'?products.filter(p=>p.category!=='dates'):products.filter(p=>p.category===page.params.category);
    assert.equal(data.mainEntity.numberOfItems,expected.length);assert.equal(data.mainEntity.itemListElement.length,expected.length);
   }
   if(data['@type']==='Product'){assert.equal(data.url,url);assert.ok(!data.offers&&!data.review&&!data.aggregateRating,'No fabricated commerce data');}

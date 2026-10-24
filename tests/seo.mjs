@@ -15,7 +15,7 @@ for(const lang of ['en','sv']){
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
-assert.equal(sitemap().length,72);assert.equal(robots().rules.allow,'/');assert.deepEqual(robots().rules.disallow,['/admin','/api/']);
+assert.equal(sitemap().length,76);assert.equal(robots().rules.allow,'/');assert.deepEqual(robots().rules.disallow,['/admin','/api/']);
 const newIds=['piarom-dates','mazafati-bam-dates'];
 assert.equal(products.length,23);
 assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);

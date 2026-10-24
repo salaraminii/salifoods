@@ -2,11 +2,12 @@ import {Mail,Phone} from 'lucide-react';
 import {contact,t,type Lang} from '../lib/content';
 import {WhatsAppIcon,whatsappLink} from './WhatsApp';
 
-export function Contact({lang}:{lang:Lang}){
+export function Contact({lang,page}:{lang:Lang;page?:boolean}){
+  const Heading=page?'h1':'h2';
   return <section id="contact" className="wrap section contact-section" aria-labelledby="contact-heading">
     <div className="contact-intro">
       <p className="eyebrow">{t(lang,'LET’S TALK','LÅT OSS PRATA')}</p>
-      <h2 id="contact-heading"><em>{t(lang,'Contact.','Kontakt.')}</em></h2>
+      <Heading id="contact-heading"><em>{t(lang,'Contact.','Kontakt.')}</em></Heading>
       <p>{t(lang,'Questions about availability, samples or packaging? Get in touch and tell us what you’re looking for.','Har du frågor om tillgänglighet, prov eller förpackning? Kontakta oss och berätta vad du söker.')}</p>
       <a className="button outline" href={`/${lang}/quote`}>{t(lang,'Request a wholesale quote','Begär en grossistoffert')}</a>
     </div>

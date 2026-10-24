@@ -211,3 +211,5 @@ h1,h2,h3{hyphens:manual;-webkit-hyphens:manual}
 .quote-form legend span{color:var(--gold);font-size:13px}
 /* Hyphenate only section headings on mobile; keep page titles and product names whole */
 @media(max-width:700px){h1,.product-card h3,.collection h3{hyphens:manual;-webkit-hyphens:manual}.product-card .button{gap:8px;padding:8px 14px}}
+/* Dedicated contact page uses the section as its page title */
+.contact-intro h1{margin-bottom:20px}

@@ -21,3 +21,5 @@ export {default as QuotePage,generateMetadata as quoteMetadata} from '../app/[la
 export {default as PrivacyPage,generateMetadata as privacyMetadata} from '../app/[lang]/privacy/page';
 export {generateMetadata as creditsMetadata} from '../app/[lang]/image-credits/page';
 export {Header,Footer} from '../app/components/Shell';
+export {default as ContactPage,generateMetadata as contactMetadata} from '../app/[lang]/contact/page';
+export {default as DriedFruitPage,generateMetadata as driedMetadata} from '../app/[lang]/catalogue/dried-fruit/page';
