@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {existsSync} from 'node:fs';
-import {Home,homeMetadata,productMetadata,sitemap,robots,EnquiryProvider,ProductPage,CataloguePage,CategoryPage,ProductMenu,products,productImagePath,productDetailImagePath,productOriginalImagePath,ImageCreditsPage,origin,preview} from '../.sites-runtime/seo-bundle.mjs';
+import {Home,homeMetadata,productMetadata,sitemap,robots,EnquiryProvider,ProductPage,CataloguePage,CategoryPage,ProductMenu,products,productImagePath,productDetailImagePath,ImageCreditsPage,origin,preview} from '../.sites-runtime/seo-bundle.mjs';
 for(const lang of ['en','sv']){
  const credits=renderToStaticMarkup(await ImageCreditsPage({params:Promise.resolve({lang})}));
  for(const text of ['Behnam N','Ivar Leidus','CC BY 4.0','CC BY-SA 4.0','creativecommons.org','commons.wikimedia.org'])assert.ok(credits.includes(text),text);
@@ -11,7 +11,7 @@ for(const lang of ['en','sv']){
  assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('application/ld+json'));assert.ok(html.includes(`/${lang}/catalogue/fig-patterns`));assert.ok(html.includes('cream-hero'));assert.ok(html.includes('/assets/cutouts/'));assert.ok(html.includes('product-traits'));
  assert.ok(html.includes(lang==='en'?'Dried fruit':'Torkad frukt'));
  assert.ok(!html.includes('catalogue-cover-art'));assert.ok(html.includes('srcSet=')||html.includes('srcset='));assert.ok(html.includes('loading="lazy"'));
- assert.ok(html.includes(lang==='sv'?'bild från produktkatalogen':'product catalogue image'));
+ assert.ok(html.includes(lang==='sv'?'bild från vår produktkatalog':'image from our product catalogue'));
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
@@ -22,9 +22,8 @@ assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
 assert.equal(products.filter(p=>p.category==='fruit-purees').length,0);
 assert.equal(products.filter(p=>p.category==='dates').length,2);
 for(const product of products){
- for(const width of [320,640,960])assert.ok(existsSync('public'+productImagePath(product,width)),`${product.id}: ${width}px bowl image exists`);
+ for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width)),`${product.id}: ${width}px cut-out image exists`);
  assert.ok(existsSync('public'+productDetailImagePath(product)),`${product.id}: native detail image exists`);
- assert.ok(existsSync('public'+productOriginalImagePath(product,960)),`${product.id}: original image exists`);
 }
 for(const lang of ['en','sv']){
  const render=element=>renderToStaticMarkup(React.createElement(EnquiryProvider,null,element));
@@ -39,7 +38,7 @@ for(const lang of ['en','sv']){
   assert.ok(!page.includes('concentrate-applications'),'Only dried fruit and dates are presented');
   assert.ok(page.includes(lang==='en'?'Enlarge image of':'Förstora bild av'));
   assert.ok(page.includes(productImagePath(product,960)));
-  if(product.category==='dates'){assert.ok(page.includes(`/${lang}/image-credits`));assert.ok(page.includes(lang==='en'?'illustrative date presentation':'illustrativ dadelpresentation'));}
+  if(product.category==='dates'){assert.ok(page.includes(`/${lang}/image-credits`));assert.ok(page.includes(lang==='en'?'illustrative image':'illustrativ bild'));}
   assert.ok(!page.includes(`src="${productDetailImagePath(product)}"`),'Detail images load only when viewer opens');
  }
  const menu=render(React.createElement(ProductMenu,{lang}));
@@ -58,7 +57,7 @@ for(const lang of ['en','sv']){
   assert.ok(html.includes(productImagePath(product,960)));
   assert.ok(catalogue.includes(`/${lang}/products/${id}`));assert.ok(menu.includes(`/${lang}/products/${id}`));
   assert.ok(sitemap().some(p=>p.url===metadata.alternates.canonical));
-  for(const width of [320,640,960])assert.ok(existsSync('public'+productImagePath(product,width)));
+  for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width)));
  }
 }
 console.log('English/Swedish SSR, metadata, responsive image references, structured data, sitemap and public indexing checks passed.');

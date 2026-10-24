@@ -8,7 +8,7 @@ export {default as ProductPage} from '../app/[lang]/products/[slug]/page';
 export {default as CataloguePage} from '../app/[lang]/catalogue/page';
 export {default as CategoryPage} from '../app/[lang]/catalogue/[category]/page';
 export {ProductMenu} from '../app/components/ProductMenu';
-export {products,productImagePath,productDetailImagePath,productOriginalImagePath} from '../app/lib/content';
+export {products,productImagePath,productDetailImagePath} from '../app/lib/content';
 
 export {default as ImageCreditsPage} from '../app/[lang]/image-credits/page';
 export {categories,origin,preview} from '../app/lib/content';

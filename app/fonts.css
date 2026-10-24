@@ -1,0 +1,7 @@
+/* Self-hosted, subset fonts (Latin + Swedish + typographic punctuation).
+   Fraunces keeps its optical-size axis (opsz 9–144) and weights 300–600; the italic is pinned to
+   display size (opsz 96) because it is only used for large accent words. Characters outside the
+   subset fall back to the system font. Files are preloaded in app/layout.tsx. */
+@font-face{font-family:'Fraunces Variable';font-style:normal;font-display:swap;font-weight:300 600;src:url(/fonts/fraunces-opsz.woff2) format('woff2-variations'),url(/fonts/fraunces-opsz.woff2) format('woff2')}
+@font-face{font-family:'Fraunces Variable';font-style:italic;font-display:swap;font-weight:300 500;src:url(/fonts/fraunces-italic.woff2) format('woff2-variations'),url(/fonts/fraunces-italic.woff2) format('woff2')}
+@font-face{font-family:'Figtree Variable';font-style:normal;font-display:swap;font-weight:300 900;src:url(/fonts/figtree.woff2) format('woff2-variations'),url(/fonts/figtree.woff2) format('woff2')}

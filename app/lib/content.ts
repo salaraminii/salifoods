@@ -31,11 +31,11 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
  {
   "id": "orchard-fruit",
   "name": [
-   "Orchard fruit",
-   "Frukt från fruktträd"
+   "Apples & pears",
+   "Äpplen & päron"
   ],
   "desc": [
-   "Pear and apple selections, including beetroot-colored apple.",
+   "Pear and apple selections, including beetroot-coloured apple.",
    "Ett urval av päron och äpplen, inklusive rödbetsfärgat äpple."
   ],
   "detail": [
@@ -51,12 +51,12 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
  {
   "id": "orchard-citrus",
   "name": [
-   "Orchard & citrus",
-   "Frukt & citrus"
+   "Citrus & persimmon",
+   "Citrus & persimon"
   ],
   "desc": [
-   "Persimmon, orange and mandarin.",
-   "Persimon, apelsin och mandarin."
+   "Orange, mandarin and persimmon.",
+   "Apelsin, mandarin och persimon."
   ],
   "detail": [
    "Dried persimmon, orange and mandarin slices with bright colours and aromatic flavours. Popular for drinks, tea blends, baking, chocolate and decoration.",
@@ -111,12 +111,12 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
  {
   "id": "fig-patterns",
   "name": [
-   "Fig patterns",
+   "Fig cuts",
    "Fikonformer"
   ],
   "desc": [
-   "Three distinctive open-cut presentations.",
-   "Tre olika öppna skärningar."
+   "Flower, star and blossom cuts.",
+   "Blom-, stjärn- och blomsterform."
   ],
   "detail": [
    "Dried figs cut into decorative flower, star and blossom shapes that reveal the seed-filled interior. Premium formats for gift boxes, cheese boards and desserts.",
@@ -171,7 +171,7 @@ export const products:Product[] = [
    "Snack mixes, muesli and granola, bakery, retail packs",
    "Snacksmixar, müsli och granola, bageri, detaljhandelsförpackningar"
   ],
-  "imageKind": "catalogue",
+  "imageKind": "illustrative",
   "checks": [
    [
     "Format, cut and sample appearance",
@@ -248,7 +248,7 @@ export const products:Product[] = [
   "category": "signature-range",
   "number": 3,
   "name": [
-   "Sliced dried fig",
+   "Sliced dried figs",
    "Skivade torkade fikon"
   ],
   "description": [
@@ -355,7 +355,7 @@ export const products:Product[] = [
    "Gift packs, cheese boards, cake decoration, snacking",
    "Presentförpackningar, ostbrickor, tårtdekoration, snacks"
   ],
-  "imageKind": "catalogue",
+  "imageKind": "illustrative",
   "checks": [
    [
     "Format, cut and sample appearance",
@@ -524,7 +524,7 @@ export const products:Product[] = [
   "category": "orchard-fruit",
   "number": 9,
   "name": [
-   "Beetroot-colored apple",
+   "Beetroot-coloured apple",
    "Rödbetsfärgat äpple"
   ],
   "description": [
@@ -708,7 +708,7 @@ export const products:Product[] = [
   "category": "strawberry-selection",
   "number": 13,
   "name": [
-   "Dried strawberry",
+   "Dried strawberries",
    "Torkade jordgubbar"
   ],
   "description": [
@@ -723,7 +723,7 @@ export const products:Product[] = [
    "Muesli and granola, yoghurt toppings, bakery, snack mixes",
    "Müsli och granola, yoghurttopping, bageri, snacksmixar"
   ],
-  "imageKind": "catalogue",
+  "imageKind": "illustrative",
   "checks": [
    [
     "Format, cut and sample appearance",
@@ -754,8 +754,8 @@ export const products:Product[] = [
   "category": "strawberry-selection",
   "number": 14,
   "name": [
-   "Gummy strawberry",
-   "Jordgubbar — gummy"
+   "Gummy strawberries",
+   "Gummy-jordgubbar"
   ],
   "description": [
    "Small, soft strawberry pieces with a chewy, gummy-like texture and a sweet, fruity taste. Easy to portion and well suited to snack mixes, bakery fillings and confectionery.",
@@ -800,7 +800,7 @@ export const products:Product[] = [
   "category": "strawberry-selection",
   "number": 15,
   "name": [
-   "Freeze-dried strawberry",
+   "Freeze-dried strawberries",
    "Frystorkade jordgubbar"
   ],
   "description": [
@@ -1217,5 +1217,5 @@ export const products:Product[] = [
 export const cat=(id:CategoryId)=>categories.find(c=>c.id===id)!;
 export const productImagePath=(p:Product,width:number)=>`/assets/cutouts/${p.id}-${width}.webp`;
 export const productDetailImagePath=(p:Product)=>`/assets/cutouts/${p.id}-960.webp`;
-export const productOriginalImagePath=(p:Product,width:number)=>p.category==='dates'?productImagePath(p,width):`/assets/catalogue/${p.id}-${width}.webp`;
+
 export const productPhotoNote=(lang:Lang,p:Product)=>p.imageKind==='reference'?t(lang,'Reference photo of this variety.','Referensfoto av sorten.'):p.imageKind==='catalogue'?t(lang,'Image from our product catalogue.','Bild från vår produktkatalog.'):t(lang,'Illustrative image.','Illustrativ bild.');
