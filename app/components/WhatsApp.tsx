@@ -8,7 +8,7 @@ export function WhatsAppIcon({size=24}:{size?:number}){
 
 /** Click-to-chat link with a short, language-appropriate opening message. */
 export function whatsappLink(lang:Lang){
-  const text=t(lang,'Hello Sali Foods, I would like to ask about your products.','Hej Sali Foods, jag vill fråga om era produkter.');
+  const text=t(lang,'Hello Sali Foods, I have a question about your products.','Hej Sali Foods, jag vill fråga om era produkter.');
   return `${contact.whatsappHref}?text=${encodeURIComponent(text)}`;
 }
 

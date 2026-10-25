@@ -10,21 +10,21 @@ export class EnquiryError extends Error{constructor(public status:number,message
 /** Writes only after validation; client UUID makes retries idempotent. */
 export async function saveEnquiry(db:D1Database,input:unknown,clientKey:string,now=Date.now()){
  const parsed=enquirySchema.safeParse(input);
- if(!parsed.success)throw new EnquiryError(400,'Please check your enquiry details.');
+ if(!parsed.success)throw new EnquiryError(400,'Make sure that your enquiry details are correct.');
  const data=parsed.data;
  const record={name:data.name,email:data.email.toLowerCase(),company:data.company,country:data.country,destination:data.destination,packaging:data.packaging,items:JSON.stringify(data.items),notes:data.notes,sample:data.sample?1:0,language:data.language};
  const matches=(row:Record<string,unknown>)=>Object.entries(record).every(([key,value])=>row[key]===value);
  const existing=await db.prepare('SELECT * FROM enquiries WHERE id = ?').bind(data.id).first<Record<string,unknown>>();
- if(existing){if(!matches(existing))throw new EnquiryError(409,'These details changed. Please start a new enquiry.');return {id:data.id,created:false,data};}
+ if(existing){if(!matches(existing))throw new EnquiryError(409,'These details changed. Start a new enquiry.');return {id:data.id,created:false,data};}
  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(`${clientKey}|${Math.floor(now/3600000)}`));
  const hash=Array.from(new Uint8Array(digest),x=>x.toString(16).padStart(2,'0')).join('');
  await db.prepare('DELETE FROM rate_limits WHERE expires_at < ?').bind(now).run();
  const allowance=await db.prepare('INSERT INTO rate_limits (key,count,expires_at) VALUES (?,1,?) ON CONFLICT(key) DO UPDATE SET count=count+1 WHERE count < 5 RETURNING count').bind(hash,now+3600000).first<{count:number}>();
- if(!allowance)throw new EnquiryError(429,'Too many enquiries. Please try again later.');
+ if(!allowance)throw new EnquiryError(429,'Too many enquiries. Try again later.');
  const result=await db.prepare('INSERT INTO enquiries (id,created_at,name,email,company,country,destination,packaging,items,notes,sample,language,status) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO NOTHING').bind(data.id,now,data.name,data.email.toLowerCase(),data.company,data.country,data.destination,data.packaging,JSON.stringify(data.items),data.notes,data.sample?1:0,data.language,'new').run();
- if(!result.success)throw new EnquiryError(503,'Your enquiry could not be saved. Please try again.');
+ if(!result.success)throw new EnquiryError(503,'The system cannot save your enquiry. Try again.');
  const saved=await db.prepare('SELECT * FROM enquiries WHERE id = ?').bind(data.id).first<Record<string,unknown>>();
- if(!saved)throw new EnquiryError(503,'Your enquiry could not be saved. Please try again.');
- if(!matches(saved))throw new EnquiryError(409,'These details changed. Please start a new enquiry.');
+ if(!saved)throw new EnquiryError(503,'The system cannot save your enquiry. Try again.');
+ if(!matches(saved))throw new EnquiryError(409,'These details changed. Start a new enquiry.');
  return {id:data.id,created:(result.meta?.changes??0)>0,data};
 }

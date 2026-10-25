@@ -1,7 +1,7 @@
 export type Lang = 'en' | 'sv';
 export const brand = 'Sali Foods';
 export {origin, preview} from './site-config';
-export const siteUpdated = '2026-10-23';
+export const siteUpdated = '2026-10-25';
 export const contact = {email:'info@salifoods.com',phone:'+46 70 747 85 62',phoneHref:'+46707478562',whatsappHref:'https://wa.me/46707478562'};
 export const t = (lang: Lang, en: string, sv: string) => lang === 'sv' ? sv : en;
 export const isLang = (value: string): value is Lang => value === 'en' || value === 'sv';
@@ -19,12 +19,12 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Mango, fikon, banan och persika."
   ],
   "detail": [
-   "Dried mango, banana, peach and sliced figs: popular, versatile fruits for snacking, retail packs and bakery. Ask for samples and wholesale prices.",
+   "Dried mango, banana, peach and sliced figs. These popular fruits have many uses: snacks, retail packs and bakery. Ask for samples and wholesale prices.",
    "Torkad mango, banan, persika och skivade fikon: populära, mångsidiga frukter för snacks, detaljhandel och bageri. Begär prov och grossistpriser."
   ],
   "image": "dried-banana",
   "uses": [
-   "Snacking · Retail packs · Bakery",
+   "Snacks · Retail packs · Bakery",
    "Snacks · Detaljhandel · Bageri"
   ]
  },
@@ -35,7 +35,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Äpplen & päron"
   ],
   "desc": [
-   "Pear and apple selections, including beetroot-coloured apple.",
+   "Pear and apple selections, with a beetroot-coloured apple.",
    "Ett urval av päron och äpplen, inklusive rödbetsfärgat äpple."
   ],
   "detail": [
@@ -44,7 +44,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
   ],
   "image": "dried-pear-brown-rim",
   "uses": [
-   "Muesli · Snacking · Tea blends",
+   "Muesli · Snacks · Tea blends",
    "Müsli · Snacks · Teblandningar"
   ]
  },
@@ -59,7 +59,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Apelsin, mandarin och persimon."
   ],
   "detail": [
-   "Dried persimmon, orange and mandarin slices with bright colours and aromatic flavours. Popular for drinks, tea blends, baking, chocolate and decoration.",
+   "Dried persimmon, orange and mandarin slices with bright colours and aromatic flavours. Popular for drinks, tea blends, bakery products, chocolate and decoration.",
    "Torkade skivor av persimon, apelsin och mandarin med klara färger och aromatiska smaker. Populära i drycker, teblandningar, bakning, choklad och dekoration."
   ],
   "image": "dried-orange",
@@ -79,7 +79,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Tre olika former av jordgubbar."
   ],
   "detail": [
-   "Three strawberry formats: sliced dried, soft gummy pieces and whole crisp freeze-dried berries. Choose the texture that fits your product.",
+   "Three strawberry formats: dried slices, soft gummy pieces and whole, crisp freeze-dried berries. Select the texture that is correct for your product.",
    "Tre jordgubbsformat: skivade torkade, mjuka gummiaktiga bitar och hela, krispiga frystorkade bär. Välj den konsistens som passar din produkt."
   ],
   "image": "freeze-dried-strawberry",
@@ -99,7 +99,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Nektarin, plommon och kokosringar."
   ],
   "detail": [
-   "Dried nectarine and plum rings with rich, sweet-tart flavours, plus skin-on coconut slices with a crisp bite. Colourful ingredients for snack mixes and granola.",
+   "Dried nectarine and plum rings with rich, sweet and tart flavours. Also crisp coconut slices with the skin. Colourful ingredients for snack mixes and granola.",
    "Torkade nektarin- och plommonringar med fyllig, sötsyrlig smak, samt kokosskivor med skal och krispig tugga. Färgglada ingredienser för snacksmixar och granola."
   ],
   "image": "dried-coconut-rings",
@@ -119,7 +119,7 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Blom-, stjärn- och blomsterform."
   ],
   "detail": [
-   "Dried figs cut into decorative flower, star and blossom shapes that reveal the seed-filled interior. Premium formats for gift boxes, cheese boards and desserts.",
+   "Dried figs in decorative flower, star and blossom cuts. The cuts show the seeds inside the fig. Premium formats for gift boxes, cheese boards and desserts.",
    "Torkade fikon skurna i dekorativa blom-, stjärn- och blomsterformer som visar den fröfyllda insidan. Premiumformat för presentaskar, ostbrickor och desserter."
   ],
   "image": "dried-fig-flower-cut",
@@ -139,12 +139,12 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
    "Piarom och Mazafati Bam — två iranska dadelsorter."
   ],
   "detail": [
-   "Piarom and Mazafati Bam dates from Iran, two of the country's best-known varieties, for retail packs, snacking and food production. Ask about grades and prices.",
+   "Piarom and Mazafati Bam dates, two of the best-known varieties from Iran. For retail packs, snacks and food production. Ask about grades and prices.",
    "Piarom- och Mazafati Bam-dadlar från Iran, två av landets mest kända sorter, för detaljhandel, snacks och livsmedelsproduktion. Fråga om kvaliteter och priser."
   ],
   "image": "piarom-dates",
   "uses": [
-   "Retail · Snacking · Food production",
+   "Retail · Snacks · Food production",
    "Detaljhandel · Snacks · Livsmedelsproduktion"
   ]
  }
@@ -160,7 +160,7 @@ export const products:Product[] = [
    "Torkad banan"
   ],
   "description": [
-   "Dried banana halves with a dense, chewy texture and a naturally sweet, rich banana flavour. A popular choice for snack mixes, muesli and retail packs.",
+   "Dried banana halves with a dense, chewy texture. They have a natural, sweet and rich banana flavour. A popular choice for snack mixes, muesli and retail packs.",
    "Torkade bananhalvor med fast, seg konsistens och naturligt söt, fyllig bananarom. Ett populärt val för snacksmixar, müsli och detaljhandelsförpackningar."
   ],
   "form": [
@@ -206,7 +206,7 @@ export const products:Product[] = [
    "Torkad mango"
   ],
   "description": [
-   "Long, pen-cut slices of dried mango with a soft, chewy bite and bright tropical sweetness. Great as a snack on its own, in trail mixes or as a colourful topping.",
+   "Long slices of dried mango with a pen cut (ghalam). They are soft and chewy, with a bright tropical sweetness. Good as a snack, in trail mixes or as a colourful topping.",
    "Långa, pennformade skivor av torkad mango med mjuk, seg tugga och frisk tropisk sötma. Perfekt som snacks, i nötmixar eller som färgstark topping."
   ],
   "form": [
@@ -214,7 +214,7 @@ export const products:Product[] = [
    "Långa skivor (ghalam-skärning)"
   ],
   "use": [
-   "Snacking, trail mixes, toppings, bakery, retail packs",
+   "Snacks, trail mixes, toppings, bakery, retail packs",
    "Snacks, nötmixar, toppings, bageri, detaljhandelsförpackningar"
   ],
   "imageKind": "illustrative",
@@ -252,7 +252,7 @@ export const products:Product[] = [
    "Skivade torkade fikon"
   ],
   "description": [
-   "Cross-cut dried fig slices that show the fig's natural seed pattern. Sweet and honey-like with a pleasant crunch, ideal for cheese boards, desserts and premium snacks.",
+   "Cross-cut slices of dried fig that show the natural seed pattern of the fig. They are sweet like honey and have a pleasant crunch. Good for cheese boards, desserts and premium snacks.",
    "Tvärskurna skivor av torkat fikon som visar fikonets naturliga frömönster. Söta och honungsaktiga med behaglig krispighet, perfekta till ostbrickor, desserter och exklusiva snacks."
   ],
   "form": [
@@ -298,7 +298,7 @@ export const products:Product[] = [
    "Torkad persika"
   ],
   "description": [
-   "Ring-sliced dried peach with a soft, juicy texture and a fruity sweet-tart flavour. Adds colour and a summery taste to snack mixes, breakfast products and baking.",
+   "Dried peach in ring slices, with a soft, juicy texture. It has a fruity, sweet and tart flavour. It adds colour and a summer taste to snack mixes, breakfast products and bakery products.",
    "Ringskivad torkad persika med mjuk, saftig konsistens och fruktig, sötsyrlig smak. Ger färg och sommarsmak åt snacksmixar, frukostprodukter och bakning."
   ],
   "form": [
@@ -344,7 +344,7 @@ export const products:Product[] = [
    "Torkat päron — gyllene kant"
   ],
   "description": [
-   "Thin dried pear slices with a golden edge and a light, delicate sweetness. Their elegant shape suits gift packs, cheese boards and the decoration of desserts and cakes.",
+   "Thin slices of dried pear with a golden edge and a light, delicate sweetness. Their elegant shape is good for gift packs, cheese boards and decoration on desserts and cakes.",
    "Tunna skivor torkat päron med gyllene kant och lätt, delikat sötma. Den eleganta formen passar i presentförpackningar, på ostbrickor och som dekoration på desserter och tårtor."
   ],
   "form": [
@@ -352,7 +352,7 @@ export const products:Product[] = [
    "Skivor med gyllene kant"
   ],
   "use": [
-   "Gift packs, cheese boards, cake decoration, snacking",
+   "Gift packs, cheese boards, cake decoration, snacks",
    "Presentförpackningar, ostbrickor, tårtdekoration, snacks"
   ],
   "imageKind": "illustrative",
@@ -390,7 +390,7 @@ export const products:Product[] = [
    "Torkat päron — brun kant"
   ],
   "description": [
-   "Dried pear slices with a natural brown rim and a deeper, caramel-like pear flavour. A rustic look that suits muesli, snack mixes and artisan bakery.",
+   "Dried pear slices with a natural brown rim. They have a deeper pear flavour, similar to caramel. Their rustic look is good for muesli, snack mixes and artisan bakery.",
    "Skivor torkat päron med naturligt brun kant och en djupare, kolaliknande päronsmak. Ett rustikt utseende som passar müsli, snacksmixar och hantverksbageri."
   ],
   "form": [
@@ -436,7 +436,7 @@ export const products:Product[] = [
    "Skalat torkat äpple"
   ],
   "description": [
-   "Peeled apple rings dried to a light colour with a mild, clean apple taste. A classic, versatile ingredient for snacking, muesli, baking and children's snack packs.",
+   "Peeled apple rings with a light colour and a mild, clean apple taste. A classic ingredient with many uses: snacks, muesli, bakery products and snack packs for children.",
    "Skalade äppelringar torkade till ljus färg med mild, ren äppelsmak. En klassisk, mångsidig ingrediens för snacks, müsli, bakning och mellanmål för barn."
   ],
   "form": [
@@ -444,7 +444,7 @@ export const products:Product[] = [
    "Ringskivor"
   ],
   "use": [
-   "Snacking, muesli, bakery, kids' snack packs",
+   "Snacks, muesli, bakery, snack packs for children",
    "Snacks, müsli, bageri, mellanmål för barn"
   ],
   "imageKind": "catalogue",
@@ -482,7 +482,7 @@ export const products:Product[] = [
    "Torkat äpple med skal"
   ],
   "description": [
-   "Apple rings dried with the peel on, giving a natural red-edged look and a fuller, fruity flavour. Well suited to snack packs, tea blends and decoration.",
+   "Dried apple rings with the peel. The peel gives a natural red edge and a fuller, fruity flavour. Good for snack packs, tea blends and decoration.",
    "Äppelringar torkade med skalet kvar, vilket ger ett naturligt utseende med röd kant och en fylligare, fruktig smak. Passar väl i snackspåsar, teblandningar och som dekoration."
   ],
   "form": [
@@ -528,7 +528,7 @@ export const products:Product[] = [
    "Rödbetsfärgat äpple"
   ],
   "description": [
-   "Unpeeled apple rings with a striking beetroot-red colour. A distinctive ingredient for eye-catching snack mixes, gift packs and dessert decoration.",
+   "Unpeeled apple rings with a strong beetroot-red colour. A special ingredient for attractive snack mixes, gift packs and decoration on desserts.",
    "Oskalade äppelringar med slående rödbetsröd färg. En särpräglad ingrediens för iögonfallande snacksmixar, presentförpackningar och dessertdekoration."
   ],
   "form": [
@@ -574,7 +574,7 @@ export const products:Product[] = [
    "Torkad persimon"
   ],
   "description": [
-   "Cross-cut slices of dried persimmon with a soft, date-like texture and mild, honeyed sweetness. A less common fruit that lifts premium snacks, cheese boards and desserts.",
+   "Cross-cut slices of dried persimmon with a soft texture, similar to dates. They have a mild sweetness, like honey. This less common fruit adds interest to premium snacks, cheese boards and desserts.",
    "Tvärskurna skivor av torkad persimon (kaki) med mjuk, dadelliknande konsistens och mild, honungslik sötma. En mindre vanlig frukt som lyfter exklusiva snacks, ostbrickor och desserter."
   ],
   "form": [
@@ -620,7 +620,7 @@ export const products:Product[] = [
    "Torkad apelsin"
   ],
   "description": [
-   "Whole dried orange slices with a bright colour, intense citrus aroma and a pleasant bittersweet note from the peel. Popular for drinks, tea blends, baking and decoration.",
+   "Whole slices of dried orange with a bright colour and an intense citrus aroma. The peel gives a pleasant bittersweet taste. Popular for drinks, tea blends, bakery products and decoration.",
    "Hela torkade apelsinskivor med klar färg, intensiv citrusarom och en behaglig bittersöt ton från skalet. Populära i drycker, teblandningar, bakning och dekoration."
   ],
   "form": [
@@ -666,7 +666,7 @@ export const products:Product[] = [
    "Torkad mandarin"
   ],
   "description": [
-   "Dried mandarin slices with a sweeter, softer citrus character than orange. Their smaller size is ideal for garnishing drinks, tea blends, chocolate and seasonal gift packs.",
+   "Dried mandarin slices. They are sweeter and softer than orange. Their small size is good for drink garnish, tea blends, chocolate and seasonal gift packs.",
    "Torkade mandarinskivor med sötare och mildare citruskaraktär än apelsin. Den mindre storleken är perfekt för garnering av drycker, teblandningar, choklad och säsongens presentförpackningar."
   ],
   "form": [
@@ -712,7 +712,7 @@ export const products:Product[] = [
    "Torkade jordgubbar"
   ],
   "description": [
-   "Sliced dried strawberries with a deep red colour and an intense sweet-tart berry flavour. A colourful addition to muesli, granola, yoghurt toppings and baking.",
+   "Sliced dried strawberries with a deep red colour. They have an intense, sweet and tart berry flavour. A colourful addition to muesli, granola, yoghurt toppings and bakery products.",
    "Skivade torkade jordgubbar med djupröd färg och intensiv, sötsyrlig bärsmak. Ett färgglatt tillskott i müsli, granola, som yoghurttopping och i bakning."
   ],
   "form": [
@@ -758,7 +758,7 @@ export const products:Product[] = [
    "Gummy-jordgubbar"
   ],
   "description": [
-   "Small, soft strawberry pieces with a chewy, gummy-like texture and a sweet, fruity taste. Easy to portion and well suited to snack mixes, bakery fillings and confectionery.",
+   "Small, soft strawberry pieces with a chewy texture, like gummy sweets. They have a sweet, fruity taste and are easy to portion. Good for snack mixes, bakery fillings and confectionery.",
    "Små, mjuka jordgubbsbitar med seg, gummiliknande konsistens och söt fruktsmak. Lätta att portionera och passar väl i snacksmixar, bakfyllningar och konfektyr."
   ],
   "form": [
@@ -804,7 +804,7 @@ export const products:Product[] = [
    "Frystorkade jordgubbar"
   ],
   "description": [
-   "Whole freeze-dried strawberries: light and crisp, with the berry's shape, colour and fresh flavour preserved. Ideal for cereals, desserts, chocolate and premium snacks.",
+   "Whole freeze-dried strawberries. They are light and crisp, and they keep the shape, colour and fresh flavour of the berry. Good for cereals, desserts, chocolate and premium snacks.",
    "Hela frystorkade jordgubbar: lätta och krispiga, med bärets form, färg och friska smak bevarade. Perfekta i flingor, desserter, choklad och exklusiva snacks."
   ],
   "form": [
@@ -850,7 +850,7 @@ export const products:Product[] = [
    "Torkad nektarin"
   ],
   "description": [
-   "Ring-sliced dried nectarine with a smooth skin, vivid colour and a juicy, sweet stone-fruit flavour. A colourful choice for snack mixes, breakfast products and baking.",
+   "Dried nectarine in ring slices, with a smooth skin and a vivid colour. It has a juicy, sweet stone-fruit flavour. A colourful choice for snack mixes, breakfast products and bakery products.",
    "Ringskivad torkad nektarin med slätt skal, livfull färg och saftig, söt stenfruktsmak. Ett färgglatt val för snacksmixar, frukostprodukter och bakning."
   ],
   "form": [
@@ -896,7 +896,7 @@ export const products:Product[] = [
    "Torkat plommon"
   ],
   "description": [
-   "Dried plum rings with a deep colour and a rich, sweet-tart flavour. A good match for muesli, baking, cheese boards and cooking.",
+   "Dried plum rings with a deep colour and a rich, sweet and tart flavour. Good for muesli, bakery products, cheese boards and hot dishes.",
    "Torkade plommonringar med djup färg och fyllig, sötsyrlig smak. Passar bra i müsli, bakning, på ostbrickor och i matlagning."
   ],
   "form": [
@@ -904,7 +904,7 @@ export const products:Product[] = [
    "Ringskivor"
   ],
   "use": [
-   "Muesli, bakery, cheese boards, cooking",
+   "Muesli, bakery, cheese boards, hot dishes",
    "Müsli, bageri, ostbrickor, matlagning"
   ],
   "imageKind": "catalogue",
@@ -942,7 +942,7 @@ export const products:Product[] = [
    "Torkade kokosringar"
   ],
   "description": [
-   "Dried coconut slices with the brown skin left on, for a natural two-tone look and a crisp, rich coconut taste. Great in snack mixes, granola, toppings and decoration.",
+   "Dried coconut slices with the brown skin. The skin gives a natural look with two colours. The slices are crisp and have a rich coconut taste. Good for snack mixes, granola, toppings and decoration.",
    "Torkade kokosskivor med det bruna skalet kvar, för ett naturligt tvåfärgat utseende och en krispig, fyllig kokossmak. Utmärkta i snacksmixar, granola, toppings och dekoration."
   ],
   "form": [
@@ -988,7 +988,7 @@ export const products:Product[] = [
    "Torkade fikon — blomform"
   ],
   "description": [
-   "Dried figs cut and opened into a flower shape that shows the fig's seed-filled interior. A decorative premium format for gift packs, cheese boards and desserts.",
+   "Dried figs, cut and opened into a flower shape. The shape shows the seeds inside the fig. A decorative premium format for gift packs, cheese boards and desserts.",
    "Torkade fikon skurna och öppnade i blomform som visar fikonets fröfyllda insida. Ett dekorativt premiumformat för presentförpackningar, ostbrickor och desserter."
   ],
   "form": [
@@ -1034,7 +1034,7 @@ export const products:Product[] = [
    "Torkade fikon — stjärnform"
   ],
   "description": [
-   "Dried figs cut into a multi-point star that opens up the fruit's rich red interior. An eye-catching format for premium snack boxes, gift packs and festive displays.",
+   "Dried figs, cut into a star with many points. The cut shows the rich red colour inside the fruit. An attractive format for premium snack boxes, gift packs and festive displays.",
    "Torkade fikon skurna i en fleruddig stjärna som öppnar upp fruktens rika, röda insida. Ett iögonfallande format för exklusiva snacksaskar, presentförpackningar och festliga uppläggningar."
   ],
   "form": [
@@ -1080,7 +1080,7 @@ export const products:Product[] = [
    "Torkade fikon — utslagen blomma"
   ],
   "description": [
-   "Dried figs opened into a full blossom shape with soft, layered petals. A distinctive presentation for luxury gift boxes, cheese boards and dessert plating.",
+   "Dried figs, opened into a full blossom shape with soft layers of petals. A special presentation for luxury gift boxes, cheese boards and plated desserts.",
    "Torkade fikon öppnade i en fullt utslagen blomform med mjuka, skiktade kronblad. En särpräglad presentation för lyxiga presentaskar, ostbrickor och dessertupplägg."
   ],
   "form": [
@@ -1088,7 +1088,7 @@ export const products:Product[] = [
    "Öppet utslaget blommönster"
   ],
   "use": [
-   "Luxury gift boxes, cheese boards, dessert plating",
+   "Luxury gift boxes, cheese boards, plated desserts",
    "Lyxiga presentaskar, ostbrickor, dessertupplägg"
   ],
   "imageKind": "catalogue",
@@ -1128,7 +1128,7 @@ export const products:Product[] = [
    "Piarom-dadlar"
   ],
   "description": [
-   "Piarom dates from Iran: a semi-dry variety with thin, dark skin and firm, caramel-like flesh. Valued for their rich flavour and good keeping quality.",
+   "Piarom dates from Iran. This semi-dry variety has a thin, dark skin and firm flesh, similar to caramel. Buyers like their rich flavour and long shelf life.",
    "Piarom-dadlar från Iran: en halvtorr sort med tunt, mörkt skal och fast, kolaliknande fruktkött. Uppskattade för sin fylliga smak och goda hållbarhet."
   ],
   "form": [
@@ -1176,7 +1176,7 @@ export const products:Product[] = [
    "Mazafati Bam-dadlar"
   ],
   "description": [
-   "Mazafati dates from Bam, Iran: a soft, moist variety with dark skin and sweet, syrupy flesh. A favourite for fresh eating and retail, best kept chilled.",
+   "Mazafati dates from Bam, Iran. This soft, moist variety has a dark skin and sweet flesh, like syrup. A favourite for fresh consumption and retail. Keep these dates cold.",
    "Mazafati-dadlar från Bam i Iran: en mjuk och saftig sort med mörkt skal och sött, sirapsaktigt fruktkött. En favorit att äta som de är och i detaljhandeln, förvaras helst kylt."
   ],
   "form": [

@@ -14,5 +14,5 @@ export async function POST(request:Request){
   const result=await saveEnquiry(env.DB,JSON.parse(text),request.headers.get('cf-connecting-ip')||'unknown');
   if(result.created)waitUntil(notifyOwner(env.NOTIFY,EmailMessage,result.data,result.id));
   return response({success:true,reference:result.id},201);
- }catch(error){if(error instanceof EnquiryError)return response({error:error.message},error.status);if(error instanceof SyntaxError)return response({error:'Invalid enquiry format.'},400);return response({error:'Your enquiry could not be saved. Please try again.'},503);}
+ }catch(error){if(error instanceof EnquiryError)return response({error:error.message},error.status);if(error instanceof SyntaxError)return response({error:'Invalid enquiry format.'},400);return response({error:'The system cannot save your enquiry. Try again.'},503);}
 }
