@@ -131,16 +131,16 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
  {
   "id": "dates",
   "name": [
-   "Iranian dates",
-   "Iranska dadlar"
+   "Dates",
+   "Dadlar"
   ],
   "desc": [
-   "Piarom and Mazafati Bam — two Iranian date varieties.",
-   "Piarom och Mazafati Bam — två iranska dadelsorter."
+   "Piarom and Mazafati — two premium date varieties.",
+   "Piarom och Mazafati — två förstklassiga dadelsorter."
   ],
   "detail": [
-   "Piarom and Mazafati Bam dates, two of the best-known varieties from Iran. For retail packs, snacks and food production. Ask about grades and prices.",
-   "Piarom- och Mazafati Bam-dadlar från Iran, två av landets mest kända sorter, för detaljhandel, snacks och livsmedelsproduktion. Fråga om kvaliteter och priser."
+   "Piarom and Mazafati dates, two well-known premium varieties. For retail packs, snacks and food production. Ask about grades and prices.",
+   "Piarom- och Mazafati-dadlar, två välkända förstklassiga sorter, för detaljhandel, snacks och livsmedelsproduktion. Fråga om kvaliteter och priser."
   ],
   "image": "piarom-dates",
   "uses": [
@@ -1128,8 +1128,8 @@ export const products:Product[] = [
    "Piarom-dadlar"
   ],
   "description": [
-   "Piarom dates from Iran. This semi-dry variety has a thin, dark skin and firm flesh, similar to caramel. Buyers like their rich flavour and long shelf life.",
-   "Piarom-dadlar från Iran: en halvtorr sort med tunt, mörkt skal och fast, kolaliknande fruktkött. Uppskattade för sin fylliga smak och goda hållbarhet."
+   "Piarom dates. This semi-dry variety has a thin, dark skin and firm flesh, similar to caramel. Buyers like their rich flavour and long shelf life.",
+   "Piarom-dadlar: en halvtorr sort med tunt, mörkt skal och fast, kolaliknande fruktkött. Uppskattade för sin fylliga smak och goda hållbarhet."
   ],
   "form": [
    "Whole dates",
@@ -1166,18 +1166,18 @@ export const products:Product[] = [
   ]
  },
  {
-  "id": "mazafati-bam-dates",
+  "id": "mazafati-dates",
   "photoWidth": 1254,
   "photoHeight": 1254,
   "category": "dates",
   "number": 35,
   "name": [
-   "Mazafati Bam dates",
-   "Mazafati Bam-dadlar"
+   "Mazafati dates",
+   "Mazafati-dadlar"
   ],
   "description": [
-   "Mazafati dates from Bam, Iran. This soft, moist variety has a dark skin and sweet flesh, like syrup. A favourite for fresh consumption and retail. Keep these dates cold.",
-   "Mazafati-dadlar från Bam i Iran: en mjuk och saftig sort med mörkt skal och sött, sirapsaktigt fruktkött. En favorit att äta som de är och i detaljhandeln, förvaras helst kylt."
+   "Mazafati dates. This soft, moist variety has a dark skin and sweet flesh, like syrup. A favourite for fresh consumption and retail. Keep these dates cold.",
+   "Mazafati-dadlar: en mjuk och saftig sort med mörkt skal och sött, sirapsaktigt fruktkött. En favorit att äta som de är och i detaljhandeln, förvaras helst kylt."
   ],
   "form": [
    "Whole dates",

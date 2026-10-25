@@ -16,7 +16,7 @@ for(const lang of ['en','sv']){
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
 assert.equal(sitemap().length,76);assert.equal(robots().rules.allow,'/');assert.deepEqual(robots().rules.disallow,['/admin','/api/']);
-const newIds=['piarom-dates','mazafati-bam-dates'];
+const newIds=['piarom-dates','mazafati-dates'];
 assert.equal(products.length,23);
 assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
 assert.equal(products.filter(p=>p.category==='fruit-purees').length,0);

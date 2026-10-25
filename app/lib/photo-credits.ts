@@ -9,7 +9,7 @@ export const datePhotoCredits = [
     "nativeHeight": 1200
   },
   {
-    "id": "mazafati-bam-dates",
+    "id": "mazafati-dates",
     "author": "Ivar Leidus",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
