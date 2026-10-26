@@ -36,6 +36,7 @@ for(const page of pages){
   const href=match[1].replaceAll('&amp;','&');if(!href.startsWith('/')||href.startsWith('//'))continue;
   const path=new URL(href,origin).pathname;assert.ok(known.has(path)||path.startsWith('/api/')||existsSync('public'+path),`Broken internal href ${href} on ${url}`);linkCount++;
  }
+ for(const match of html.matchAll(/<source\b[^>]*>/g)){assert.ok(/type="image\/avif"/.test(match[0]),`AVIF source type on ${url}`);for(const src of match[0].matchAll(/\bsrcSet="([^"]*)"/g))for(const candidate of src[1].split(',')){const path=candidate.trim().split(' ')[0];assert.ok(existsSync('public'+path),`Missing AVIF ${path}`);}}
  for(const match of html.matchAll(/<img\b[^>]*>/g)){
   assert.ok(/\balt="[^"]*"/.test(match[0]),`Missing alt on ${url}`);
   assert.ok(/\bwidth="\d+"/.test(match[0])&&/\bheight="\d+"/.test(match[0]),`Image dimensions on ${url}`);

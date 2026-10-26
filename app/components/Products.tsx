@@ -5,6 +5,8 @@ import {categories,cat,local,products,productImagePath,productPhotoNote,t,type L
 import {useEnquiry} from './EnquiryProvider';
 import {ImageZoom} from './ImageZoom';
 import {lockModalScroll} from '../lib/modal-scroll';
+import {preload} from 'react-dom';
+const avifSrcSet=(p:Product)=>[240,400,520,640,960].map(w=>`${productImagePath(p,w).replace('.webp','.avif')} ${w}w`).join(', ');
 
 export function CategoryImage({id,lang='en',className='',priority=false}:{id:CategoryId;lang?:Lang;className?:string;priority?:boolean}){
  const product=products.find(p=>p.id===cat(id).image)!;
@@ -12,7 +14,9 @@ export function CategoryImage({id,lang='en',className='',priority=false}:{id:Cat
 }
 export function ProductImage({product,lang='en',className='',priority=false}:{product:Product;lang?:Lang;className?:string;priority?:boolean}){
  const note=product.imageKind==='reference'?t(lang,'reference photo of the variety','referensfoto av sorten'):product.imageKind==='catalogue'?t(lang,'image from our product catalogue','bild från vår produktkatalog'):t(lang,'illustrative image','illustrativ bild');
- return <img src={productImagePath(product,400)} srcSet={[240,400,640,960].map(w=>`${productImagePath(product,w)} ${w}w`).join(', ')} sizes={priority?'(max-width:900px) 82vw, 520px':'(max-width:700px) 44vw, (max-width:1100px) 28vw, 280px'} width="960" height="960" alt={`${local(lang,product.name)} – ${note}`} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async" className={`category-image product-image ${className}`}/>;
+ const sizes=priority?'(max-width:900px) 82vw, 520px':'(max-width:700px) 44vw, (max-width:1100px) 28vw, 280px';const avif=avifSrcSet(product);
+ if(priority)preload(productImagePath(product,640).replace('.webp','.avif'),{as:'image',type:'image/avif',imageSrcSet:avif,imageSizes:sizes,fetchPriority:'high'});
+ return <picture><source type="image/avif" srcSet={avif} sizes={sizes}/><img src={productImagePath(product,400)} srcSet={[240,400,640,960].map(w=>`${productImagePath(product,w)} ${w}w`).join(', ')} sizes={sizes} width="960" height="960" alt={`${local(lang,product.name)} – ${note}`} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async" className={`category-image product-image ${className}`}/></picture>;
 }
 
 export function AddProduct({id,lang,compact=false}:{id:string;lang:Lang;compact?:boolean}){
