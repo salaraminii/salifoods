@@ -6,6 +6,6 @@ const keyCheck=await fetch(`https://${host}/${key}.txt`,{headers:{'user-agent':'
 console.log(`::notice::Key file HTTP ${keyCheck.status} ${keyCheck.headers.get('content-type')} body=${(await keyCheck.text()).slice(0,60)}`);
 const sitemap=await fetch(`https://${host}/sitemap.xml`).then(r=>r.text());
 const urlList=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-const res=await fetch('https://api.indexnow.org/indexnow',{method:'POST',headers:{'content-type':'application/json; charset=utf-8'},body:JSON.stringify({host,key,keyLocation:`https://${host}/${key}.txt`,urlList})});
+let res;for(const endpoint of ['https://api.indexnow.org/indexnow','https://www.bing.com/indexnow','https://yandex.com/indexnow']){res=await fetch(endpoint,{method:'POST',headers:{'content-type':'application/json; charset=utf-8'},body:JSON.stringify({host,key,keyLocation:`https://${host}/${key}.txt`,urlList})});console.log(`::notice::${endpoint} HTTP ${res.status}`);if([200,202].includes(res.status))break;}
 console.log(`IndexNow: ${urlList.length} URLs, HTTP ${res.status}`);
 if(urlList.length<10||![200,202].includes(res.status)){console.log(`::error::IndexNow HTTP ${res.status} for ${urlList.length} URLs: ${(await res.text()).slice(0,300)}`);process.exitCode=1;}
