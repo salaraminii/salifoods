@@ -23,3 +23,4 @@ export {generateMetadata as creditsMetadata} from '../app/[lang]/image-credits/p
 export {Header,Footer} from '../app/components/Shell';
 export {default as ContactPage,generateMetadata as contactMetadata} from '../app/[lang]/contact/page';
 export {default as DriedFruitPage,generateMetadata as driedMetadata} from '../app/[lang]/catalogue/dried-fruit/page';
+export {llmsIndex,llmsFull} from '../app/lib/llms';

@@ -22,8 +22,8 @@ declare global {
 declare namespace VinextRouteTypes {
   type PageRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin";
   type LayoutRoute = "/" | "/[lang]";
-  type RouteHandlerRoute = "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries";
-  type AppRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin" | "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries";
+  type RouteHandlerRoute = "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries" | "/llms-full.txt" | "/llms.txt";
+  type AppRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin" | "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries" | "/llms-full.txt" | "/llms.txt";
 
   interface ParamMap {
     "/": {};
@@ -44,6 +44,8 @@ declare namespace VinextRouteTypes {
     "/api/admin/enquiries/[id]": { id: string; };
     "/api/admin/export": {};
     "/api/enquiries": {};
+    "/llms-full.txt": {};
+    "/llms.txt": {};
   }
 
   interface LayoutSlotMap {

@@ -216,3 +216,20 @@ h1,h2,h3{hyphens:manual;-webkit-hyphens:manual}
 /* <picture> wrappers must not change image layout */
 picture{display:contents}
 .founder-photo{width:100%}
+
+/* Drying methods section */
+.drying-methods{padding-block:60px 10px;border-top:1px solid var(--line)}
+.drying-intro{max-width:640px}
+.drying-intro h2{font-size:clamp(32px,4vw,46px);margin-top:12px}
+.drying-intro p:not(.eyebrow){margin-top:16px;line-height:1.8;color:var(--muted)}
+.drying-grid{border-top:0;padding-block:36px 20px}
+.drying-grid h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-top:14px;color:var(--ink)}
+.drying-note{font-size:14px;color:var(--muted);padding-bottom:50px}
+/* Company facts (About) */
+.facts{border-top:1px solid var(--line);padding-block:50px 70px}
+.facts h2{font-size:clamp(28px,3.5vw,38px)}
+.facts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:24px}
+.facts dl>div{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.facts dd{margin:0;font-size:15px;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:800px){.facts dl{grid-template-columns:1fr}.facts dl>div{grid-template-columns:1fr;gap:4px}}

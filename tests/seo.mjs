@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import React from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
 import {existsSync} from 'node:fs';
-import {Home,homeMetadata,productMetadata,sitemap,robots,EnquiryProvider,ProductPage,CataloguePage,CategoryPage,ProductMenu,products,productImagePath,productDetailImagePath,ImageCreditsPage,origin,preview} from '../.sites-runtime/seo-bundle.mjs';
+import {Home,homeMetadata,productMetadata,sitemap,robots,EnquiryProvider,ProductPage,CataloguePage,CategoryPage,ProductMenu,products,productImagePath,productDetailImagePath,ImageCreditsPage,origin,preview,llmsIndex,llmsFull} from '../.sites-runtime/seo-bundle.mjs';
 for(const lang of ['en','sv']){
  const credits=renderToStaticMarkup(await ImageCreditsPage({params:Promise.resolve({lang})}));
  for(const text of ['Behnam N','Ivar Leidus','CC BY 4.0','CC BY-SA 4.0','creativecommons.org','commons.wikimedia.org'])assert.ok(credits.includes(text),text);
@@ -15,7 +15,7 @@ for(const lang of ['en','sv']){
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
-assert.equal(sitemap().length,76);assert.equal(robots().rules.allow,'/');assert.deepEqual(robots().rules.disallow,['/admin','/api/']);
+assert.equal(sitemap().length,76);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
 const newIds=['piarom-dates','mazafati-dates'];
 assert.equal(products.length,23);
 assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
@@ -72,3 +72,5 @@ for(const lang of ['en','sv']){
  for(const category of ['fruit-concentrates','fruit-purees'])await assert.rejects(CategoryPage({params:Promise.resolve({lang,category})}),/NOT_FOUND/);
 }
 console.log('Retired product/category routes reject access and are absent from public metadata and sitemap.');
+
+{const idx=llmsIndex(),full=llmsFull();for(const p of products)assert.ok(idx.includes(`/en/products/${p.id}`),`llms.txt lists ${p.id}`);assert.ok(/Freeze-dried/.test(full)&&/Sun-dried/.test(full),'llms-full has drying methods');assert.ok(!/iran/i.test(idx+full),'No Iran mention');console.log(`llms.txt ${idx.length} chars, llms-full.txt ${full.length} chars.`);}
