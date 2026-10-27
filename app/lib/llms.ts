@@ -7,13 +7,14 @@ const url=(path:string)=>`${origin}/en${path}`;
 
 const summary=`# ${brand}
 
-> ${brand} is a B2B wholesale supplier of dried fruit and dates for food businesses in Sweden: retailers, bakeries, cafés, caterers and food producers. The company works directly with selected producers and supplies sun-dried, heat-dried and freeze-dried fruit, plus Piarom and Mazafati dates. Buyers send an enquiry for samples, prices and packaging; there is no online checkout.
+> ${brand} is a B2B wholesale supplier of dried fruit and dates for food businesses in Sweden: retailers, bakeries, cafés, caterers and food producers. The company works directly with selected producers and supplies 100% natural sun-dried, heat-dried and freeze-dried fruit (no added sugar, no preservatives), plus Piarom and Mazafati dates. Buyers send an enquiry for samples, prices and packaging; there is no online checkout.
 
 Key facts:
 - Business type: wholesale (B2B) supplier of dried fruit and dates
 - Market: Sweden; website in English and Swedish (${origin}/sv)
 - Founder: Salar Amini, with several years of experience in the dried fruit and date trade
 - Range: ${products.filter(p=>p.category!=='dates').length} dried fruit products and ${products.filter(p=>p.category==='dates').length} date varieties
+- Production: 100% natural; no added sugar, no preservatives, no additives, no artificial colours or flavours
 - Drying methods: sun-dried, heat-dried (controlled warm air) and freeze-dried
 - Samples, prices, minimum order quantities and packaging: on request through the enquiry form
 - Contact: ${contact.email}, phone and WhatsApp ${contact.phone}
