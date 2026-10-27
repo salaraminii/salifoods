@@ -11,7 +11,7 @@ jobs:
           for path in /llms.txt /llms-full.txt /sv /en/about /assets/cutouts/dried-banana-520.avif /sitemap.xml; do
             echo "::notice::$path => $(curl -s -o /dev/null -w '%{http_code} %{content_type} %{size_download}B %{time_starttransfer}s' https://salifoods.com$path)"
           done
-          echo "::notice::About text => $(curl -s https://salifoods.com/en/about | grep -o 'several years of professional experience[^.]*' | head -1) | six-years-left=$(curl -s https://salifoods.com/en/about | grep -c 'six years')"
+          echo "::notice::Natural => home=$(curl -s https://salifoods.com/en | grep -c '100% natural') product=$(curl -s https://salifoods.com/sv/products/dried-mango | grep -c '100 % naturligt') llms=$(curl -s https://salifoods.com/llms.txt | grep -c 'no added sugar')"
           echo "::notice::Drying => $(curl -s https://salifoods.com/en/sourcing | grep -o 'Three drying\|Sun-dried\|Heat-dried\|Freeze-dried' | sort -u | tr '\n' ' ')"
           for ua in "PerplexityBot/1.0" "Claude-SearchBot/1.0" "bingbot/2.0"; do
             echo "::notice::UA $ua => $(curl -s -o /dev/null -w '%{http_code}' -A "Mozilla/5.0 (compatible; $ua)" https://salifoods.com/en)"
