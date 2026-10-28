@@ -5,6 +5,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - name: Check mail DNS
+        run: |
+          echo "::notice::MX => $(dig +short MX salifoods.com | tr '\n' ' ')"
+          echo "::notice::SPF/TXT => $(dig +short TXT salifoods.com | tr '\n' ' ' | cut -c1-400)"
+          echo "::notice::DMARC => $(dig +short TXT _dmarc.salifoods.com | tr '\n' ' ')"
+          echo "::notice::NS => $(dig +short NS salifoods.com | tr '\n' ' ')"
       - name: Check robots, llms.txt and AI crawler access
         run: |
           echo "::notice::robots.txt => $(curl -s https://salifoods.com/robots.txt | tr '\n' ' ' | cut -c1-900)"
