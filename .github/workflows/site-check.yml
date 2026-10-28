@@ -10,6 +10,7 @@ jobs:
           echo "::notice::MX => $(dig +short MX salifoods.com | tr '\n' ' ')"
           echo "::notice::SPF/TXT => $(dig +short TXT salifoods.com | tr '\n' ' ' | cut -c1-400)"
           echo "::notice::DMARC => $(dig +short TXT _dmarc.salifoods.com | tr '\n' ' ')"
+          echo "::notice::STRATO => smtpin=$(dig +short A smtpin.rzone.de | head -2 | tr '\n' ' ') spf=$(dig +short TXT smtp.rzone.de | tr '\n' ' ' | cut -c1-200) dkim=$(dig +short TXT strato-dkim-0002._domainkey.strato.de | cut -c1-60)"
           echo "::notice::NS => $(dig +short NS salifoods.com | tr '\n' ' ')"
       - name: Check robots, llms.txt and AI crawler access
         run: |
