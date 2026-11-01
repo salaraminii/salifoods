@@ -275,3 +275,34 @@ picture{display:contents}
 @media(max-width:800px){.article-card{grid-template-columns:110px 1fr;gap:18px;padding:22px 0}.article-card p:not(.article-meta){display:none}.article-lead{font-size:17px}.article-body p{font-size:16px}}
 .article-card-image img,.article-figure img{background:none!important;padding:0!important;border:0!important;box-shadow:none!important}
 .article-meta a{text-decoration:underline;text-underline-offset:3px}
+
+/* Home hero motion art: a slow sun and floating dried fruit. Transform/opacity only. */
+.cream-hero{position:relative;isolation:isolate}
+.cream-hero>:not(.hero-motion){position:relative;z-index:1}
+.hero-motion{position:absolute;inset:-40px calc(50% - 50vw) -10px;z-index:0;pointer-events:none;overflow:hidden;--mx:0;--my:0}
+.hero-sun{position:absolute;left:50%;top:44%;width:min(620px,90vw);aspect-ratio:1;transform:translate(-50%,-50%) translate(calc(var(--mx)*-14px),calc(var(--my)*-10px));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.hero-sun:before{content:"";position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,#f3d79a 0%,#f1dcae66 38%,#f5eee000 70%);animation:sun-breathe 9s ease-in-out infinite}
+.hero-sun .ring{position:absolute;border-radius:50%;border:1px solid #c9a25c40}
+.hero-sun .r1{inset:6%;border-style:dashed;border-color:#c9a25c55;animation:sun-turn 90s linear infinite}
+.hero-sun .r2{inset:20%;animation:sun-turn 60s linear infinite reverse}
+.hero-sun .r3{inset:-2%;border-color:#39463118;animation:sun-turn 40s linear infinite}
+.hero-sun .r3 i{position:absolute;left:50%;top:-4px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:var(--gold-soft,#d8b46a)}
+.hero-fruit{position:absolute;width:var(--s);aspect-ratio:1;transform:translate(calc(var(--mx)*var(--d)),calc(var(--my)*var(--d)));transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.hero-fruit .drift{width:100%;height:100%;opacity:0;animation:fruit-in 1.1s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--i)*.12s) forwards,fruit-float var(--t,9s) ease-in-out calc(1.3s + var(--i)*.12s) infinite alternate}
+.hero-fruit img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 22px #5a3d1a26);user-select:none}
+.hero-fruit.spin img{animation:fruit-spin var(--spin,50s) linear infinite}
+.hero-fruit.f1{--s:clamp(110px,13vw,190px);left:4%;top:16%;--d:-26px;--t:10s;--r:-6deg}
+.hero-fruit.f2{--s:clamp(96px,11vw,160px);left:11%;top:60%;--d:-40px;--t:8s;--spin:70s}
+.hero-fruit.f3{--s:clamp(104px,12vw,175px);right:5%;top:12%;--d:-32px;--t:11s;--r:7deg}
+.hero-fruit.f4{--s:clamp(96px,11vw,160px);right:11%;top:58%;--d:-22px;--t:9s;--r:-5deg}
+.hero-fruit.f5{--s:clamp(80px,8vw,120px);left:20%;top:9%;--d:-48px;--t:12s;--r:9deg}
+.hero-fruit.f6{--s:clamp(64px,6.5vw,96px);right:22%;top:8%;--d:-56px;--t:7s;--spin:40s}
+.hero-fruit.f7{--s:clamp(70px,7vw,104px);left:2%;bottom:12%;--d:-18px;--t:10s;--r:-8deg}
+@keyframes fruit-in{from{opacity:0;transform:translateY(46px) scale(.8) rotate(calc(var(--r,0deg)*-2))}to{opacity:1;transform:translateY(0) scale(1) rotate(var(--r,0deg))}}
+@keyframes fruit-float{from{opacity:1;transform:translateY(0) rotate(var(--r,0deg))}to{opacity:1;transform:translateY(-16px) rotate(calc(var(--r,0deg)*-1))}}
+@keyframes fruit-spin{to{transform:rotate(360deg)}}
+@keyframes sun-turn{to{transform:rotate(360deg)}}
+@keyframes sun-breathe{0%,100%{transform:scale(.94);opacity:.75}50%{transform:scale(1.04);opacity:1}}
+@media(max-width:900px){.cream-hero{padding-bottom:150px}.hero-fruit.f3,.hero-fruit.f5,.hero-fruit.f6,.hero-fruit.f7{display:none}.hero-fruit{--s:clamp(84px,15vw,120px)!important;top:auto!important;bottom:24px;--d:0px}.hero-fruit.f1{left:8%}.hero-fruit.f2{left:calc(50% - var(--s)/2)}.hero-fruit.f4{left:auto;right:8%}.hero-sun{top:40%}}
+@media(prefers-reduced-motion:reduce){.hero-sun:before,.hero-sun .ring,.hero-fruit.spin img{animation:none}.hero-fruit .drift{animation:none;opacity:1}.hero-fruit,.hero-sun{transition:none}}
+#main{overflow-x:clip}
