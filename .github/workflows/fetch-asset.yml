@@ -27,10 +27,12 @@ jobs:
         if: inputs.files != ''
         run: |
           mkdir out
+          n=0
           for f in ${{ inputs.files }}; do
+            n=$((n+1))
             url=$(curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|extmetadata" | python3 -c "import json,sys;d=json.load(sys.stdin);p=list(d['query']['pages'].values())[0];print(p['imageinfo'][0]['url'])")
-            curl -sL -A "SaliFoodsBot/1.0 (info@salifoods.com)" -o "out/$(basename "$url")" "$url"
-            curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|size|extmetadata" > "out/$(basename "$url").json"
+            curl -sL -A "SaliFoodsBot/1.0 (info@salifoods.com)" -o "out/img$n.$(echo "${url%%\?*}" | sed 's/.*\.//')" "$url"
+            curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|size|extmetadata" > "out/img$n.json"
           done
           ls -la out
       - uses: actions/upload-artifact@v4
