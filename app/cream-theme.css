@@ -347,3 +347,19 @@ picture{display:contents}
  .hero-photo{justify-self:center;width:min(86%,420px);order:-1;margin-top:10px}
 }
 .premium-hero+.promise-strip{margin-top:0;border-top:0}
+/* ===== Green & cream: hero band and product names in the site olive ===== */
+.premium-hero{background:radial-gradient(ellipse 60% 85% at 78% 50%,#2f6650 0%,#1f4636 55%,#183a2c 100%)}
+.premium-hero .hero-description{color:#dfe6d6}
+.premium-hero .hero-primary:hover{background:#e3c88f;border-color:#e3c88f}
+.hero-photo img{box-shadow:0 30px 60px #0a1d1566}
+.product-card h3 span{background:var(--olive);color:#f4eee3}
+.product-card h3 a{color:inherit}
+.product-card h3 a:hover span{background:#2c5d48}
+.product-card h3 a:hover{color:#f4eee3}
+.collection h3{color:var(--olive)}
+/* Product-family photos */
+.collection-image .family-photo{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:4px}
+.collection{padding:10px 10px 20px}
+.collection h3{margin-top:14px}
+.category-art .family-photo{display:block;width:min(100%,480px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:999px 999px 14px 14px;box-shadow:0 20px 44px #1f46362e}
+.collection-image{max-width:none}
