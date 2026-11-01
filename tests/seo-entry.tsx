@@ -24,3 +24,6 @@ export {Header,Footer} from '../app/components/Shell';
 export {default as ContactPage,generateMetadata as contactMetadata} from '../app/[lang]/contact/page';
 export {default as DriedFruitPage,generateMetadata as driedMetadata} from '../app/[lang]/catalogue/dried-fruit/page';
 export {llmsIndex,llmsFull} from '../app/lib/llms';
+export {default as ArticlesPage,generateMetadata as articlesMetadata} from '../app/[lang]/articles/page';
+export {default as ArticlePage,generateMetadata as articleMetadata} from '../app/[lang]/articles/[slug]/page';
+export {articles} from '../app/lib/articles';

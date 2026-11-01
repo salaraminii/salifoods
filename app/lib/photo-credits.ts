@@ -18,3 +18,15 @@ export const datePhotoCredits = [
     "nativeHeight": 5504
   }
 ] as const;
+/** Real product photographs (not generated) shown with a cut-out background. */
+export const productPhotoCredits = [
+  {
+    "id": "dried-mulberry",
+    "author": "Zeynel Cebeci",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Dried_mulberries,_Malatya_01.jpg",
+    "nativeWidth": 4032,
+    "nativeHeight": 3024
+  }
+] as const;

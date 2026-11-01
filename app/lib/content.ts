@@ -1,7 +1,7 @@
 export type Lang = 'en' | 'sv';
 export const brand = 'Sali Foods';
 export {origin, preview} from './site-config';
-export const siteUpdated = '2026-10-27';
+export const siteUpdated = '2026-11-01';
 export const contact = {email:'info@salifoods.com',phone:'+46 70 747 85 62',phoneHref:'+46707478562',whatsappHref:'https://wa.me/46707478562'};
 export const t = (lang: Lang, en: string, sv: string) => lang === 'sv' ? sv : en;
 export const isLang = (value: string): value is Lang => value === 'en' || value === 'sv';
@@ -71,16 +71,16 @@ export const categories: {id:CategoryId; name:[string,string]; desc:[string,stri
  {
   "id": "strawberry-selection",
   "name": [
-   "Strawberry selection",
-   "Jordgubbssortimentet"
+   "Berries",
+   "Bär"
   ],
   "desc": [
-   "Three distinct strawberry formats.",
-   "Tre olika former av jordgubbar."
+   "Three strawberry formats and white mulberries.",
+   "Tre jordgubbsformat och vita mullbär."
   ],
   "detail": [
-   "Three strawberry formats: dried slices, soft gummy pieces and whole, crisp freeze-dried berries. Select the texture that is correct for your product.",
-   "Tre jordgubbsformat: skivade torkade, mjuka gummiaktiga bitar och hela, krispiga frystorkade bär. Välj den konsistens som passar din produkt."
+   "Three strawberry formats (dried slices, soft gummy pieces and whole freeze-dried berries) and naturally sweet dried white mulberries.",
+   "Tre jordgubbsformat (torkade skivor, mjuka gummiaktiga bitar och hela frystorkade bär) samt naturligt söta torkade vita mullbär."
   ],
   "image": "freeze-dried-strawberry",
   "uses": [
@@ -838,6 +838,52 @@ export const products:Product[] = [
    [
     "melts in the mouth",
     "smälter i munnen"
+   ]
+  ]
+ },
+ {
+  "id": "dried-mulberry",
+  "category": "strawberry-selection",
+  "number": 36,
+  "name": [
+   "Dried white mulberries",
+   "Torkade vita mullbär"
+  ],
+  "description": [
+   "Whole dried white mulberries with a soft, chewy texture and a natural sweetness, similar to honey and fig. Good as a snack on their own, in trail mixes, muesli and granola, and in bakery products.",
+   "Hela torkade vita mullbär med mjuk, seg konsistens och en naturlig sötma som påminner om honung och fikon. Passar som snacks, i nötmixar, müsli och granola och i bageriprodukter."
+  ],
+  "form": [
+   "Whole berries",
+   "Hela bär"
+  ],
+  "use": [
+   "Snacks, trail mixes, muesli and granola, bakery, retail packs",
+   "Snacks, nötmixar, müsli och granola, bageri, detaljhandelsförpackningar"
+  ],
+  "imageKind": "reference",
+  "checks": [
+   [
+    "Berry size, colour and moisture",
+    "Bärstorlek, färg och fukthalt"
+   ],
+   [
+    "Full ingredient and allergen declaration",
+    "Fullständig ingrediens- och allergeninformation"
+   ],
+   [
+    "Packaging, storage and shelf life",
+    "Förpackning, lagring och hållbarhet"
+   ]
+  ],
+  "traits": [
+   [
+    "honey-sweet + chewy",
+    "honungssöt + seg"
+   ],
+   [
+    "great in trail mixes",
+    "perfekt i nötmixar"
    ]
   ]
  },

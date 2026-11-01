@@ -1,0 +1,4 @@
+import {local,products,t} from '../lib/content';
+import {articles,articlePath} from '../lib/articles';
+import {ProductImage} from './Products';
+export function ArticleList({lang,limit}:{lang:'en'|'sv';limit?:number}){return <div className="article-list">{articles.slice(0,limit).map(a=><article key={a.slug} className="article-card"><a href={articlePath(lang,a.slug)} className="article-card-image" tabIndex={-1} aria-hidden="true"><ProductImage product={products.find(p=>p.id===a.image)!} lang={lang}/></a><div><p className="article-meta"><time dateTime={a.date}>{new Date(a.date).toLocaleDateString(lang==='sv'?'sv-SE':'en-GB',{day:'numeric',month:'long',year:'numeric'})}</time></p><h2><a href={articlePath(lang,a.slug)}>{local(lang,a.title)}</a></h2><p>{local(lang,a.description)}</p><a className="text-link" href={articlePath(lang,a.slug)}>{t(lang,'Read the article','Läs artikeln')}</a></div></article>)}</div>;}

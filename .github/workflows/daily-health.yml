@@ -1,0 +1,54 @@
+name: Daily health check
+on:
+  schedule:
+    - cron: '17 4 * * *'   # every day, about 05:17 Swedish time
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  live-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Check the live website
+        id: check
+        run: node scripts/health-check.mjs https://salifoods.com
+      - name: Open or update an issue when a problem is found
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Website health check found problems"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue comment "$num" --body-file health-report.md; else gh issue create --title "$title" --body-file health-report.md; fi
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Type check
+        run: pnpm run typecheck
+      - name: SEO and content tests
+        run: node scripts/test-seo.mjs
+      - name: Enquiry form tests
+        run: node scripts/test-enquiries.mjs
+      - name: Security audit of packages (high and critical)
+        run: pnpm audit --prod --audit-level high
+      - name: Open an issue when code checks fail
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Daily code check failed"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          body="The daily code check failed. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

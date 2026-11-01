@@ -20,15 +20,17 @@ declare global {
 }
 
 declare namespace VinextRouteTypes {
-  type PageRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin";
+  type PageRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/articles" | "/[lang]/articles/[slug]" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin";
   type LayoutRoute = "/" | "/[lang]";
   type RouteHandlerRoute = "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries" | "/llms-full.txt" | "/llms.txt";
-  type AppRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin" | "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries" | "/llms-full.txt" | "/llms.txt";
+  type AppRoute = "/" | "/[lang]" | "/[lang]/about" | "/[lang]/articles" | "/[lang]/articles/[slug]" | "/[lang]/catalogue" | "/[lang]/catalogue/[category]" | "/[lang]/catalogue/dried-fruit" | "/[lang]/contact" | "/[lang]/guide" | "/[lang]/image-credits" | "/[lang]/privacy" | "/[lang]/products/[slug]" | "/[lang]/quote" | "/[lang]/sourcing" | "/admin" | "/api/admin/backup" | "/api/admin/enquiries/[id]" | "/api/admin/export" | "/api/enquiries" | "/llms-full.txt" | "/llms.txt";
 
   interface ParamMap {
     "/": {};
     "/[lang]": { lang: string; };
     "/[lang]/about": { lang: string; };
+    "/[lang]/articles": { lang: string; };
+    "/[lang]/articles/[slug]": { lang: string; slug: string; };
     "/[lang]/catalogue": { lang: string; };
     "/[lang]/catalogue/[category]": { category: string; lang: string; };
     "/[lang]/catalogue/dried-fruit": { lang: string; };

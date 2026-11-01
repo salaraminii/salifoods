@@ -32,7 +32,7 @@ assert.equal((await submit({...a,email:'another@example.invalid'})).status,409);
 assert.equal((await submit({...a,items:[{id:'dried-mango',quantity:500,unit:'kg'}]})).status,409);checks++;
 staleReads=1;assert.equal((await submit({...a,notes:'Changed after retry'},{'cf-connecting-ip':'192.0.2.4'})).status,409);assert.equal(sqlite.prepare('SELECT notes FROM enquiries WHERE id=?').get(a.id).notes,'TEST DATA');checks++;
 for(let i=0;i<4;i++){assert.equal((await submit(valid())).status,201);checks++;}assert.equal((await submit(valid())).status,429);checks++;
-const fullCatalogue={...valid(),items:products.map(p=>({id:p.id,quantity:1,unit:'kg'}))};assert.equal((await submit(fullCatalogue,{'cf-connecting-ip':'192.0.2.10'})).status,201);assert.equal(JSON.parse(sqlite.prepare('SELECT items FROM enquiries WHERE id=?').get(fullCatalogue.id).items).length,23);checks++;
+const fullCatalogue={...valid(),items:products.map(p=>({id:p.id,quantity:1,unit:'kg'}))};assert.equal((await submit(fullCatalogue,{'cf-connecting-ip':'192.0.2.10'})).status,201);assert.equal(JSON.parse(sqlite.prepare('SELECT items FROM enquiries WHERE id=?').get(fullCatalogue.id).items).length,products.length);checks++;
 const ownerHeaders={'cf-access-jwt-assertion':await tokenFor()};
 const changeStatus=(id,status,origin='https://salar-foods.salar-7.chatgpt.site')=>updateStatus(new Request(`https://salar-foods.salar-7.chatgpt.site/api/admin/enquiries/${id}`,{method:'PATCH',headers:{'content-type':'application/json',origin},body:JSON.stringify({status})}),{params:Promise.resolve({id})});
 globalThis.__TEST_HEADERS__={};assert.equal((await changeStatus(a.id,'reviewed')).status,401);assert.equal((await exportEnquiries()).status,401);assert.equal((await backupEnquiries()).status,401);checks++;

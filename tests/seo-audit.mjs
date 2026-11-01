@@ -8,9 +8,10 @@ const render=(element,lang)=>renderToStaticMarkup(React.createElement(EnquiryPro
 const known=new Set(['/','/en','/sv','/admin']);
 const pages=[];
 for(const lang of ['en','sv']){
- const base=[['',site.Home,site.homeMetadata],['/catalogue',site.CataloguePage,site.catalogueMetadata],['/about',site.AboutPage,site.aboutMetadata],['/contact',site.ContactPage,site.contactMetadata],['/catalogue/dried-fruit',site.DriedFruitPage,site.driedMetadata],['/sourcing',site.SourcingPage,site.sourcingMetadata],['/guide',site.GuidePage,site.guideMetadata],['/quote',site.QuotePage,site.quoteMetadata],['/privacy',site.PrivacyPage,site.privacyMetadata],['/image-credits',site.ImageCreditsPage,site.creditsMetadata]];
+ const base=[['',site.Home,site.homeMetadata],['/catalogue',site.CataloguePage,site.catalogueMetadata],['/about',site.AboutPage,site.aboutMetadata],['/contact',site.ContactPage,site.contactMetadata],['/catalogue/dried-fruit',site.DriedFruitPage,site.driedMetadata],['/articles',site.ArticlesPage,site.articlesMetadata],['/sourcing',site.SourcingPage,site.sourcingMetadata],['/guide',site.GuidePage,site.guideMetadata],['/quote',site.QuotePage,site.quoteMetadata],['/privacy',site.PrivacyPage,site.privacyMetadata],['/image-credits',site.ImageCreditsPage,site.creditsMetadata]];
  for(const [path,Page,metadata]of base)pages.push({lang,path,Page,metadata,params:{lang}});
  for(const p of products)pages.push({lang,path:`/products/${p.id}`,Page:site.ProductPage,metadata:site.productMetadata,params:{lang,slug:p.id}});
+ for(const ar of site.articles)pages.push({lang,path:`/articles/${ar.slug}`,Page:site.ArticlePage,metadata:site.articleMetadata,params:{lang,slug:ar.slug}});
  for(const c of categories)pages.push({lang,path:`/catalogue/${c.id}`,Page:site.CategoryPage,metadata:site.categoryMetadata,params:{lang,category:c.id}});
 }
 for(const page of pages)known.add(`/${page.lang}${page.path}`);

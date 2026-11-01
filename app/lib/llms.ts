@@ -1,6 +1,7 @@
 import {brand,categories,contact,origin,products} from './content';
 import {dryingMethods,faqs} from '../components/Editorial';
 import {guideSections} from './guide';
+import {articles} from './articles';
 
 const en=(pair:readonly [string,string])=>pair[0];
 const url=(path:string)=>`${origin}/en${path}`;
@@ -30,6 +31,8 @@ export function llmsIndex(){
 - [About us](${url('/about')}): founder, purpose and values
 - [How we work](${url('/sourcing')}): from enquiry to quote, drying methods, buyer questions
 - [Buyer’s guide](${url('/guide')}): what to ask about varieties, cuts, samples and delivery
+- [Articles](${url('/articles')}): practical articles for buyers
+${articles.map(a=>`- [${en(a.title)}](${url(`/articles/${a.slug}`)}): ${en(a.description)}`).join('\n')}
 - [Contact](${url('/contact')}): email, phone and WhatsApp
 - [Request a quote](${url('/quote')}): wholesale enquiry form
 
@@ -55,6 +58,8 @@ export function llmsFull(){
  for(const q of faqs)out.push(`\n**${q[0]}**\n${q[2]}`);
  out.push('\n## Buyer’s guide');
  for(const g of guideSections)out.push(`\n**${g[1]}**\n${g[3]}`);
+ out.push('\n## Articles');
+ for(const a of articles){out.push(`\n### ${en(a.title)}\nURL: ${url(`/articles/${a.slug}`)}\n${en(a.lead)}`);for(const sec of a.sections){out.push(`\n**${en(sec.heading)}**\n${sec.paragraphs.map(en).join('\n')}`);}}
  out.push(`\n## Contact\nEmail: ${contact.email}\nPhone and WhatsApp: ${contact.phone}\nEnquiry form: ${url('/quote')}\n`);
  return out.join('\n');
 }

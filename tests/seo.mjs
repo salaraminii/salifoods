@@ -15,9 +15,9 @@ for(const lang of ['en','sv']){
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
-assert.equal(sitemap().length,76);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
+assert.equal(sitemap().length,90);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
 const newIds=['piarom-dates','mazafati-dates'];
-assert.equal(products.length,23);
+assert.equal(products.length,24);
 assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
 assert.equal(products.filter(p=>p.category==='fruit-purees').length,0);
 assert.equal(products.filter(p=>p.category==='dates').length,2);
@@ -74,3 +74,5 @@ for(const lang of ['en','sv']){
 console.log('Retired product/category routes reject access and are absent from public metadata and sitemap.');
 
 {const idx=llmsIndex(),full=llmsFull();for(const p of products)assert.ok(idx.includes(`/en/products/${p.id}`),`llms.txt lists ${p.id}`);assert.ok(/Freeze-dried/.test(full)&&/Sun-dried/.test(full),'llms-full has drying methods');assert.ok(!/iran/i.test(idx+full),'No Iran mention');console.log(`llms.txt ${idx.length} chars, llms-full.txt ${full.length} chars.`);}
+
+{const {articles}=await import('../.sites-runtime/seo-bundle.mjs');for(const a of articles){for(const id of [a.image,...a.products])assert.ok(products.some(p=>p.id===id),`Article ${a.slug} product ${id}`);const all=JSON.stringify(a);assert.ok(!/iran/i.test(all),`No Iran in ${a.slug}`);for(const sec of a.sections)for(const [en] of sec.paragraphs)for(const sentence of en.split(/(?<=[.?!])\s+/))assert.ok(sentence.split(/\s+/).length<=30,`Long sentence in ${a.slug}: ${sentence}`);}console.log(`${articles.length} articles checked.`);}
