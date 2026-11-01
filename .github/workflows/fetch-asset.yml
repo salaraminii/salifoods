@@ -42,9 +42,11 @@ jobs:
           ls -la out
       - name: Download URLs
         if: inputs.urls != ''
+        env:
+          URLS: ${{ inputs.urls }}
         run: |
           mkdir -p out; n=0
-          for u in ${{ inputs.urls }}; do n=$((n+1)); curl -sL -A "Mozilla/5.0" -o "out/url$n.bin" -w "url$n %{http_code} %{content_type} %{size_download}\n" "$u"; done
+          for u in $URLS; do n=$((n+1)); curl -sL -A "Mozilla/5.0" -o "out/url$n.bin" -w "url$n %{http_code} %{content_type} %{size_download}\n" "$u"; done
           file out/* || true
       - name: Push to raw-assets branch
         if: inputs.files != '' || inputs.urls != ''
