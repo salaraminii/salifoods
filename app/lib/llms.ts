@@ -12,6 +12,7 @@ const summary=`# ${brand}
 
 Key facts:
 - Business type: wholesale (B2B) supplier of dried fruit and dates
+- Origin of the products: selected producers in the Middle East and Asia
 - Market: Sweden; website in English and Swedish (${origin}/sv)
 - Founder: Salar Amini, with several years of experience in the dried fruit and date trade
 - Range: ${products.filter(p=>p.category!=='dates').length} dried fruit products and ${products.filter(p=>p.category==='dates').length} date varieties
