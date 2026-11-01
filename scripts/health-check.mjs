@@ -3,7 +3,7 @@
 const origin=process.argv[2]||'https://salifoods.com';
 const problems=[],notes=[];
 const ua={'user-agent':'SaliFoodsHealthCheck/1.0 (+https://salifoods.com)'};
-const get=async(url,opt={})=>{const t=Date.now();try{const r=await fetch(url,{headers:ua,redirect:'manual',...opt});return {r,ms:Date.now()-t,text:opt.method==='HEAD'?'':await r.text()};}catch(e){return {r:null,ms:Date.now()-t,error:String(e)};}};
+const get=async(url,opt={},retry=1)=>{const t=Date.now();try{const r=await fetch(url,{headers:ua,redirect:'manual',...opt});if(r.status>=500&&retry>0){await new Promise(x=>setTimeout(x,3000));return get(url,opt,retry-1);}return {r,ms:Date.now()-t,text:opt.method==='HEAD'?'':await r.text()};}catch(e){return {r:null,ms:Date.now()-t,error:String(e)};}};
 
 // 1. Sitemap pages
 const sm=await get(`${origin}/sitemap.xml`);
