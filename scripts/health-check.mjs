@@ -3,7 +3,7 @@
 const origin=process.argv[2]||'https://salifoods.com';
 const problems=[],notes=[];
 const ua={'user-agent':'SaliFoodsHealthCheck/1.0 (+https://salifoods.com)'};
-const get=async(url,opt={},retry=1)=>{const t=Date.now();try{const r=await fetch(url,{headers:ua,redirect:'manual',...opt});if(r.status>=500&&retry>0){await new Promise(x=>setTimeout(x,3000));return get(url,opt,retry-1);}return {r,ms:Date.now()-t,text:opt.method==='HEAD'?'':await r.text()};}catch(e){return {r:null,ms:Date.now()-t,error:String(e)};}};
+const get=async(url,opt={},retry=1)=>{const t=Date.now();try{const r=await fetch(url,{headers:ua,redirect:'manual',...opt});if(r.status>=500&&retry>0){await new Promise(x=>setTimeout(x,8000));return get(url,opt,retry-1);}if(r.status>=500){const b=(await r.text()).replace(/\s+/g,' ');const m=b.match(/<title>[^<]*|Error \d+|exceeded[^<.]*/g);return {r,ms:Date.now()-t,text:'',detail:(m||[b.slice(0,120)]).join(' | ')};}return {r,ms:Date.now()-t,text:opt.method==='HEAD'?'':await r.text()};}catch(e){return {r:null,ms:Date.now()-t,error:String(e)};}};
 
 // 1. Sitemap pages
 const sm=await get(`${origin}/sitemap.xml`);
@@ -14,7 +14,7 @@ if(pages.length<50)problems.push(`Sitemap lists only ${pages.length} pages`);
 const links=new Set(),slow=[];
 for(const url of pages){
  const p=await get(url);
- if(!p.r||p.r.status!==200){problems.push(`${url} returned ${p.r?.status??p.error}`);continue;}
+ if(!p.r||p.r.status!==200){problems.push(`${url} returned ${p.r?.status??p.error}${p.detail?` (${p.detail})`:''}`);continue;}
  if(p.ms>2500)slow.push(`${url} (${p.ms} ms)`);
  const h=p.text;
  if(!/<title>[^<]{10,}<\/title>/.test(h))problems.push(`${url}: missing title`);
