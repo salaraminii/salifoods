@@ -1261,7 +1261,10 @@ export const products:Product[] = [
  }
 ];
 export const cat=(id:CategoryId)=>categories.find(c=>c.id===id)!;
-export const productImagePath=(p:Product,width:number)=>`/assets/cutouts/${p.id}-${width}.webp`;
-export const productDetailImagePath=(p:Product)=>`/assets/cutouts/${p.id}-960.webp`;
+/** Bump a product's image revision when its photo file changes (assets are cached for 30 days). */
+const imageRev:Record<string,string>={'beetroot-colored-apple':'2'};
+const rev=(id:string)=>imageRev[id]?`?v=${imageRev[id]}`:'';
+export const productImagePath=(p:Product,width:number)=>`/assets/cutouts/${p.id}-${width}.webp${rev(p.id)}`;
+export const productDetailImagePath=(p:Product)=>`/assets/cutouts/${p.id}-960.webp${rev(p.id)}`;
 
 export const productPhotoNote=(lang:Lang,p:Product)=>p.imageKind==='reference'?t(lang,'Reference photo of this variety.','Referensfoto av sorten.'):p.imageKind==='catalogue'?t(lang,'Image from our product catalogue.','Bild från vår produktkatalog.'):t(lang,'Illustrative image.','Illustrativ bild.');

@@ -23,7 +23,7 @@ for(const page of pages){
  assert.ok(meta.description?.length>40,`Description: ${url}`);
  assert.equal(meta.alternates.languages.en,`${origin}/en${page.path}`);assert.equal(meta.alternates.languages.sv,`${origin}/sv${page.path}`);assert.equal(meta.alternates.languages['x-default'],`${origin}/en${page.path}`);
  assert.equal(meta.robots.index,page.path==='/image-credits'?false:!preview);
- for(const image of meta.openGraph.images){const path=new URL(image.url).pathname;assert.ok(existsSync('public'+path),`OG image: ${url}`);}
+ for(const image of meta.openGraph.images){const path=new URL(image.url).pathname;assert.ok(existsSync('public'+path.split('?')[0]),`OG image: ${url}`);}
  globalThis.__TEST_PATHNAME__=`/${page.lang}${page.path}`;const html=render(await page.Page(input),page.lang);assert.ok(!/concentrat|koncentrat|purées?|puréer|puree|brix/i.test(html),`Retired range absent from page: ${url}`);assert.equal((html.match(/<h1(?:\s|>)/g)||[]).length,1,`One H1: ${url}`);
  for(const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)){
   const data=JSON.parse(match[1]);assert.equal(data['@context'],'https://schema.org');jsonCount++;
@@ -35,13 +35,13 @@ for(const page of pages){
  }
  for(const match of html.matchAll(/<a\b[^>]*href="([^"]*)"/g)){
   const href=match[1].replaceAll('&amp;','&');if(!href.startsWith('/')||href.startsWith('//'))continue;
-  const path=new URL(href,origin).pathname;assert.ok(known.has(path)||path.startsWith('/api/')||existsSync('public'+path),`Broken internal href ${href} on ${url}`);linkCount++;
+  const path=new URL(href,origin).pathname;assert.ok(known.has(path)||path.startsWith('/api/')||existsSync('public'+path.split('?')[0]),`Broken internal href ${href} on ${url}`);linkCount++;
  }
- for(const match of html.matchAll(/<source\b[^>]*>/g)){assert.ok(/type="image\/avif"/.test(match[0]),`AVIF source type on ${url}`);for(const src of match[0].matchAll(/\bsrcSet="([^"]*)"/g))for(const candidate of src[1].split(',')){const path=candidate.trim().split(' ')[0];assert.ok(existsSync('public'+path),`Missing AVIF ${path}`);}}
+ for(const match of html.matchAll(/<source\b[^>]*>/g)){assert.ok(/type="image\/avif"/.test(match[0]),`AVIF source type on ${url}`);for(const src of match[0].matchAll(/\bsrcSet="([^"]*)"/g))for(const candidate of src[1].split(',')){const path=candidate.trim().split(' ')[0];assert.ok(existsSync('public'+path.split('?')[0]),`Missing AVIF ${path}`);}}
  for(const match of html.matchAll(/<img\b[^>]*>/g)){
   assert.ok(/\balt="[^"]*"/.test(match[0]),`Missing alt on ${url}`);
   assert.ok(/\bwidth="\d+"/.test(match[0])&&/\bheight="\d+"/.test(match[0]),`Image dimensions on ${url}`);
-  for(const src of match[0].matchAll(/\b(?:src|srcSet|srcset)="([^"]*)"/g))for(const candidate of src[1].split(',')){const path=candidate.trim().split(' ')[0];if(path.startsWith('/'))assert.ok(existsSync('public'+path),`Missing image ${path}`);}
+  for(const src of match[0].matchAll(/\b(?:src|srcSet|srcset)="([^"]*)"/g))for(const candidate of src[1].split(',')){const path=candidate.trim().split(' ')[0];if(path.startsWith('/'))assert.ok(existsSync('public'+path.split('?')[0]),`Missing image ${path}`);}
   imageCount++;
  }
 }

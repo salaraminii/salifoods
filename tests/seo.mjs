@@ -12,7 +12,7 @@ for(const lang of ['en','sv']){
  assert.ok(html.includes(lang==='en'?'Dried fruit':'Torkad frukt'));
  assert.ok(!html.includes('catalogue-cover-art'));assert.ok(html.includes('srcSet=')||html.includes('srcset='));assert.ok(html.includes('loading="lazy"'));
  assert.ok(html.includes(lang==='sv'?'bild från vår produktkatalog':'image from our product catalogue'));
- for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path),path);}}
+ for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path.split('?')[0]),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
 assert.equal(sitemap().length,92);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
@@ -22,8 +22,8 @@ assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
 assert.equal(products.filter(p=>p.category==='fruit-purees').length,0);
 assert.equal(products.filter(p=>p.category==='dates').length,2);
 for(const product of products){
- for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width)),`${product.id}: ${width}px cut-out image exists`);
- assert.ok(existsSync('public'+productDetailImagePath(product)),`${product.id}: native detail image exists`);
+ for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width).split('?')[0]),`${product.id}: ${width}px cut-out image exists`);
+ assert.ok(existsSync('public'+productDetailImagePath(product).split('?')[0]),`${product.id}: native detail image exists`);
 }
 for(const lang of ['en','sv']){
  const render=element=>renderToStaticMarkup(React.createElement(EnquiryProvider,null,element));
@@ -57,7 +57,7 @@ for(const lang of ['en','sv']){
   assert.ok(html.includes(productImagePath(product,960)));
   assert.ok(catalogue.includes(`/${lang}/products/${id}`));assert.ok(menu.includes(`/${lang}/products/${id}`));
   assert.ok(sitemap().some(p=>p.url===metadata.alternates.canonical));
-  for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width)));
+  for(const width of [240,400,640,960])assert.ok(existsSync('public'+productImagePath(product,width).split('?')[0]));
  }
 }
 console.log('English/Swedish SSR, metadata, responsive image references, structured data, sitemap and public indexing checks passed.');
