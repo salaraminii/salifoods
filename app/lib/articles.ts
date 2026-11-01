@@ -8,6 +8,36 @@ export type Article={slug:string;seoTitle:Pair;date:string;image:string;products
 
 export const articles:readonly Article[]=[
  {
+  slug:'dried-fruit-for-christmas-gift-boxes',
+  seoTitle:['Dried fruit for Christmas gift boxes','Torkad frukt till julklappar och presentaskar'],
+  date:'2026-11-01',
+  image:'dried-fig-star-cut',
+  products:['dried-fig-star-cut','dried-pear','dried-mandarin','piarom-dates'],
+  title:['Dried fruit for Christmas gift boxes: a guide for shops and companies','Torkad frukt till julklappar och presentaskar: en guide för butiker och företag'],
+  description:['How to select dried fruit and dates for Christmas gift boxes: decorative cuts, products that keep well, box design and when to order before the season.','Så väljer du torkad frukt och dadlar till julklappar och presentaskar: dekorativa format, god hållbarhet, förpackning och när du ska beställa.'],
+  lead:['Many shops, cafés and companies in Sweden sell or give gift boxes at Christmas. Dried fruit and dates are a good fit for these boxes. They look attractive and they keep well, if you select the correct products. This article helps you to select the fruit and to plan your order.','Många butiker, kaféer och företag i Sverige säljer eller ger bort presentaskar till jul. Torkad frukt och dadlar passar bra i sådana askar. De ser inbjudande ut och håller bra, om du väljer rätt produkter. Den här artikeln hjälper dig att välja frukt och att planera din beställning.'],
+  sections:[
+   {heading:['Select fruit that looks good','Välj frukt som ser bra ut'],paragraphs:[
+    ['A gift box must look good when the customer opens it. Decorative cuts help. Our star-cut figs show the rich red colour inside the fruit. We also supply figs in a flower cut and a blossom cut.','En presentask ska se bra ut när kunden öppnar den. Dekorativa format hjälper. Våra stjärnskurna fikon visar den djupt röda färgen inne i frukten. Vi levererar även fikon skurna som en blomma och som en blomknopp.'],
+    ['Dried pear slices with a golden edge have an elegant shape. Dried mandarin slices are small and they give a bright colour. A mix of shapes and colours gives the box a festive look.','Torkade päronskivor med gyllene kant har en elegant form. Torkade mandarinskivor är små och ger en klar färg. En blandning av former och färger ger asken en festlig känsla.']]},
+   {heading:['Select products that keep well','Välj produkter som håller bra'],paragraphs:[
+    ['A gift box often stays in a shop, an office or a home for several weeks. For this reason, select products with a long shelf life and simple storage needs.','En presentask står ofta i en butik, på ett kontor eller i ett hem i flera veckor. Välj därför produkter med lång hållbarhet och enkla krav på förvaring.'],
+    ['Piarom dates are semi-dry, with firm flesh similar to caramel. They keep well in a cool, dry place. Soft Mazafati dates must be kept cold. For this reason, they are a less good choice for a box that stays on a shelf.','Piarom-dadlar är halvtorra, med fast fruktkött som påminner om kola. De håller bra på en sval, torr plats. Mjuka Mazafati-dadlar ska förvaras kallt. Därför är de ett sämre val för en ask som står på en hylla.'],
+    ['Freeze-dried fruit absorbs moisture very quickly. If you put it in a gift box, use a separate, airtight bag.','Frystorkad frukt tar snabbt upp fukt. Om du lägger den i en presentask ska du använda en separat, lufttät påse.']]},
+   {heading:['Design the box','Utforma asken'],paragraphs:[
+    ['Put each product in its own compartment or bag. Then the flavours and the moisture do not move from one fruit to another. Softer fruit can make drier fruit sticky.','Lägg varje produkt i ett eget fack eller en egen påse. Då flyttar sig inte smak och fukt från en frukt till en annan. Mjukare frukt kan göra torrare frukt kladdig.'],
+    ['If you sell the boxes to consumers in Sweden, the label must be in Swedish. The label must also give the ingredients and the allergen information. Agree with us early about who is responsible for the label.','Om du säljer askarna till konsumenter i Sverige ska märkningen vara på svenska. Märkningen ska också ange ingredienser och allergeninformation. Kom tidigt överens med oss om vem som ansvarar för märkningen.'],
+    ['All the products in this article are 100% natural. We do not add sugar, preservatives or other additives.','Alla produkter i den här artikeln är 100 % naturliga. Vi tillsätter inget socker, inga konserveringsmedel och inga andra tillsatser.']]},
+   {heading:['An example box','Ett exempel på en ask'],paragraphs:[
+    ['For example, a box can contain star-cut figs, golden-rim pear slices, mandarin slices and Piarom dates. This gives four shapes, four colours and four flavours. All four products keep well in a cool, dry place.','En ask kan till exempel innehålla stjärnskurna fikon, päronskivor med gyllene kant, mandarinskivor och Piarom-dadlar. Det ger fyra former, fyra färger och fyra smaker. Alla fyra produkterna håller bra på en sval, torr plats.'],
+    ['For a smaller gift, use two or three products. A small bag of Piarom dates and star-cut figs is a simple gift product for a café or a shop counter.','Till en mindre gåva räcker två eller tre produkter. En liten påse med Piarom-dadlar och stjärnskurna fikon är en enkel presentprodukt för ett kafé eller en butiksdisk.'],
+    ['Dried mandarin slices are also a good addition to a box with tea or chocolate. The small slices fit well in a small pack.','Torkade mandarinskivor passar också bra i en ask med te eller choklad. De små skivorna får lätt plats i en liten förpackning.']]},
+   {heading:['Order before the season','Beställ i god tid före säsongen'],paragraphs:[
+    ['Shops and companies need time to pack, label and price the boxes before December. For this reason, start early.','Butiker och företag behöver tid att packa, märka och prissätta askarna före december. Börja därför i god tid.'],
+    ['Ask for samples first. Test the products in your real box and look at them again after some days. Then confirm the quantity, the pack size and the delivery date. Tell us your plan in the enquiry, and we help you to select the products.','Be först om prov. Testa produkterna i din riktiga ask och titta på dem igen efter några dagar. Bekräfta sedan mängd, förpackningsstorlek och leveransdatum. Berätta om din plan i förfrågan, så hjälper vi dig att välja produkter.']]},
+  ],
+ },
+ {
   slug:'sun-dried-heat-dried-freeze-dried',
   seoTitle:['Sun-dried vs heat-dried vs freeze-dried fruit','Soltorkad, värmetorkad eller frystorkad frukt'],
   date:'2026-11-01',
