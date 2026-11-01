@@ -5,6 +5,12 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
+      - name: Probe 5xx
+        run: |
+          for i in 1 2 3; do for u in /sv/products/dried-fig-flower-cut /sv/products/mazafati-dates /en /sv/catalogue /en/articles; do
+            r=$(curl -s -o body.txt -w '%{http_code} %{time_total}' https://salifoods.com$u); echo "$i $u $r $(head -c 300 body.txt | tr '\n' ' ' | grep -o 'Error [0-9]*\|exceeded[^<]*\|<title>[^<]*' | head -2 | tr '\n' ' ')"
+          done; done
+          curl -sI https://salifoods.com/sv/products/mazafati-dates | grep -iE "cf-ray|server|cache"
       - name: Check mail DNS
         run: |
           echo "::notice::MX => $(dig +short MX salifoods.com | tr '\n' ' ')"
