@@ -14,6 +14,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+          package-manager-cache: false
       - name: Check the live website
         id: check
         run: node scripts/health-check.mjs https://salifoods.com
@@ -23,8 +24,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           title="Website health check found problems"
-          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
-          if [ -n "$num" ]; then gh issue comment "$num" --body-file health-report.md; else gh issue create --title "$title" --body-file health-report.md; fi
+          num=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=50" --jq ".[] | select(.title==\"$title\") | .number" | head -1)
+          if [ -n "$num" ]; then gh api "repos/${{ github.repository }}/issues/$num/comments" -F body=@health-report.md >/dev/null; else gh api "repos/${{ github.repository }}/issues" -f title="$title" -F body=@health-report.md >/dev/null; fi
   code:
     runs-on: ubuntu-latest
     steps:
@@ -49,6 +50,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           title="Daily code check failed"
-          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          num=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=50" --jq ".[] | select(.title==\"$title\") | .number" | head -1)
           body="The daily code check failed. See ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+          if [ -n "$num" ]; then gh api "repos/${{ github.repository }}/issues/$num/comments" -f body="$body" >/dev/null; else gh api "repos/${{ github.repository }}/issues" -f title="$title" -f body="$body" >/dev/null; fi

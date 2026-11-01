@@ -11,6 +11,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 22
+          package-manager-cache: false
       # Wait for the Cloudflare build to publish the new version first.
       - run: sleep 240
       - run: node scripts/indexnow.mjs
