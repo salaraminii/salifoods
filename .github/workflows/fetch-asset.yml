@@ -8,6 +8,9 @@ on:
       files:
         description: Space-separated Commons file titles to download
         required: false
+      urls:
+        description: Space-separated direct URLs to download (saved as url1, url2, ...)
+        required: false
 permissions:
   contents: write
 jobs:
@@ -37,8 +40,14 @@ jobs:
             curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|size|extmetadata" > "out/img$n.json"
           done
           ls -la out
+      - name: Download URLs
+        if: inputs.urls != ''
+        run: |
+          mkdir -p out; n=0
+          for u in ${{ inputs.urls }}; do n=$((n+1)); curl -sL -A "Mozilla/5.0" -o "out/url$n.bin" -w "url$n %{http_code} %{content_type} %{size_download}\n" "$u"; done
+          file out/* || true
       - name: Push to raw-assets branch
-        if: inputs.files != ''
+        if: inputs.files != '' || inputs.urls != ''
         run: |
           cd out
           git init -q -b raw-assets
