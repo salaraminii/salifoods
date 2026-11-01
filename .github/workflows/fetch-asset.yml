@@ -1,0 +1,40 @@
+name: Fetch asset (manual)
+on:
+  workflow_dispatch:
+    inputs:
+      search:
+        description: Commons search
+        required: false
+      files:
+        description: Space-separated Commons file titles to download
+        required: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Search
+        if: inputs.search != ''
+        run: |
+          curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=$(python3 -c "import urllib.parse,sys;print(urllib.parse.quote(sys.argv[1]))" "${{ inputs.search }}")&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist" > search.json
+          python3 - <<'PY'
+          import json
+          d=json.load(open('search.json'))
+          for p in d.get('query',{}).get('pages',{}).values():
+              ii=p['imageinfo'][0];m=ii.get('extmetadata',{})
+              print(f"::notice::{p['title']} | {ii['width']}x{ii['height']} | {m.get('LicenseShortName',{}).get('value')} | {m.get('Artist',{}).get('value','')[:80]}")
+          PY
+      - name: Download
+        if: inputs.files != ''
+        run: |
+          mkdir out
+          for f in ${{ inputs.files }}; do
+            url=$(curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|extmetadata" | python3 -c "import json,sys;d=json.load(sys.stdin);p=list(d['query']['pages'].values())[0];print(p['imageinfo'][0]['url'])")
+            curl -sL -A "SaliFoodsBot/1.0 (info@salifoods.com)" -o "out/$(basename "$url")" "$url"
+            curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|size|extmetadata" > "out/$(basename "$url").json"
+          done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        if: inputs.files != ''
+        with:
+          name: asset
+          path: out
