@@ -8,6 +8,8 @@ on:
       files:
         description: Space-separated Commons file titles to download
         required: false
+permissions:
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -35,8 +37,12 @@ jobs:
             curl -s -A "SaliFoodsBot/1.0 (info@salifoods.com)" "https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=$f&prop=imageinfo&iiprop=url|size|extmetadata" > "out/img$n.json"
           done
           ls -la out
-      - uses: actions/upload-artifact@v4
+      - name: Push to raw-assets branch
         if: inputs.files != ''
-        with:
-          name: asset
-          path: out
+        run: |
+          cd out
+          git init -q -b raw-assets
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -qm "Raw reference images"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" raw-assets
