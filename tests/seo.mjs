@@ -8,7 +8,7 @@ for(const lang of ['en','sv']){
  for(const text of ['Behnam N','Ivar Leidus','CC BY 4.0','CC BY-SA 4.0','creativecommons.org','commons.wikimedia.org'])assert.ok(credits.includes(text),text);
  const meta=await homeMetadata({params:Promise.resolve({lang})});assert.equal(meta.alternates.canonical,`${origin}/${lang}`);assert.ok(meta.alternates.languages.en);assert.ok(meta.alternates.languages.sv);assert.equal(meta.robots.index,!preview);
  const html=renderToStaticMarkup(React.createElement(EnquiryProvider,null,await Home({params:Promise.resolve({lang})})));
- assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('application/ld+json'));assert.ok(html.includes(`/${lang}/catalogue/fig-patterns`));assert.ok(html.includes('cream-hero'));assert.ok(html.includes('/assets/cutouts/'));assert.ok(html.includes('product-traits'));
+ assert.equal((html.match(/<h1>/g)||[]).length,1);assert.ok(html.includes('application/ld+json'));assert.ok(html.includes(`/${lang}/catalogue/fig-patterns`));assert.ok(html.includes('premium-hero'));assert.ok(html.includes('/assets/cutouts/'));assert.ok(html.includes('product-traits'));
  assert.ok(html.includes(lang==='en'?'Dried fruit':'Torkad frukt'));
  assert.ok(!html.includes('catalogue-cover-art'));assert.ok(html.includes('srcSet=')||html.includes('srcset='));assert.ok(html.includes('loading="lazy"'));
  assert.ok(html.includes(lang==='sv'?'bild från vår produktkatalog':'image from our product catalogue'));

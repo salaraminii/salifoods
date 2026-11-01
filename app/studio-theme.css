@@ -2,7 +2,7 @@
 
 h1,h2{font-weight:500}.eyebrow{letter-spacing:2.4px}:focus-visible{outline:2px solid var(--line);outline-offset:5px}
 .button{border-radius:5px;font-weight:600}
-.announcement{border-bottom:1px solid var(--line)}.header{backdrop-filter:blur(16px)}.nav-bar{height:88px}/* Full-bleed, viewport-height imagery; no split image column. */
+.announcement{border-bottom:1px solid var(--line)}.nav-bar{height:88px}/* Full-bleed, viewport-height imagery; no split image column. */
 
 @keyframes studio-breathe{from{transform:scale(1)}to{transform:scale(1.025)}}
 .promise-strip{padding-block:31px}.search:focus-within{outline:2px solid var(--line);outline-offset:3px}.section{padding-block:77px}
