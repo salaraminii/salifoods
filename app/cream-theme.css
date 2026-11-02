@@ -363,3 +363,10 @@ picture{display:contents}
 .collection h3{margin-top:14px}
 .category-art .family-photo{display:block;width:min(100%,480px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:999px 999px 14px 14px;box-shadow:0 20px 44px #1f46362e}
 .collection-image{max-width:none}
+/* LinkedIn links */
+.linkedin-link{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.linkedin-link svg{flex-shrink:0;border-radius:4px}
+.footer .footer-linkedin{margin-top:18px;color:#efe8d8;font-weight:500;padding:6px 14px 6px 6px;border:1px solid #4a4237;border-radius:999px;transition:border-color .2s,background .2s}
+.footer .footer-linkedin:hover{color:#fff;border-color:#0A66C2;background:rgba(10,102,194,.14)}
+.mobile-nav-contact .linkedin-link{color:var(--olive)}
+.contact-icon.linkedin-icon{background:var(--white)}

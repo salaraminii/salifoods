@@ -1,4 +1,4 @@
-import {brand,categories,contact,origin,products} from './content';
+import {brand,categories,contact,origin,products,social} from './content';
 import {dryingMethods,faqs} from '../components/Editorial';
 import {guideSections} from './guide';
 import {articles} from './articles';
@@ -20,6 +20,7 @@ Key facts:
 - Drying methods: sun-dried, heat-dried (controlled warm air) and freeze-dried
 - Samples, prices, minimum order quantities and packaging: on request through the enquiry form
 - Contact: ${contact.email}, phone and WhatsApp ${contact.phone}
+- LinkedIn: ${social.linkedin}
 `;
 
 export function llmsIndex(){
