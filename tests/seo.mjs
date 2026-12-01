@@ -15,7 +15,7 @@ for(const lang of ['en','sv']){
  for(const match of html.matchAll(/(?:src|srcSet)="([^"]*)"/gi)){for(const image of match[1].split(',')){const path=image.trim().split(' ')[0];if(path.startsWith('/assets/'))assert.ok(existsSync('public'+path.split('?')[0]),path);}}
  const p=await productMetadata({params:Promise.resolve({lang,slug:'dried-mango'})});assert.equal(p.alternates.canonical,`${origin}/${lang}/products/dried-mango`);
 }
-assert.equal(sitemap().length,92);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
+assert.equal(sitemap().length,94);for(const rule of robots().rules){assert.equal(rule.allow,'/');assert.deepEqual(rule.disallow,['/admin','/api/']);}assert.ok(robots().rules.some(r=>Array.isArray(r.userAgent)&&r.userAgent.includes('GPTBot')),'AI crawlers allowed');
 const newIds=['piarom-dates','mazafati-dates'];
 assert.equal(products.length,24);
 assert.equal(products.filter(p=>p.category==='fruit-concentrates').length,0);
