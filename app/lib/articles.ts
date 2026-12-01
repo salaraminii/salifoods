@@ -8,6 +8,35 @@ export type Article={slug:string;seoTitle:Pair;date:string;image:string;products
 
 export const articles:readonly Article[]=[
  {
+  slug:'ramadan-2027-date-order-planning',
+  seoTitle:['Dates for Ramadan 2027: plan your order','Dadlar till ramadan 2027: planera inköpet'],
+  date:'2026-12-01',
+  image:'mazafati-dates',
+  products:['mazafati-dates','piarom-dates','sliced-figs','dried-mulberry'],
+  title:['Dates for Ramadan 2027: how shops, cafés and caterers plan the order','Dadlar till ramadan 2027: så planerar butiker, kaféer och cateringföretag'],
+  description:['Plan your date order for Ramadan 2027: expected dates, Piarom or Mazafati, pack sizes, cold storage and what to confirm with your supplier.','Planera dadelinköpet till ramadan 2027: förväntade datum, Piarom eller Mazafati, förpackningar, kylförvaring och frågor till leverantören.'],
+  lead:['Many people eat dates during Ramadan, often when they break the fast at sunset. For shops, cafés and caterers in Sweden, this can be an important season. This guide helps you to plan the order in good time.','Många äter dadlar under ramadan, ofta när fastan bryts vid solnedgången. För butiker, kaféer och cateringföretag i Sverige kan det vara en viktig säsong. Den här guiden hjälper dig att planera inköpet i god tid.'],
+  sections:[
+   {heading:['When is Ramadan 2027?','När infaller ramadan 2027?'],paragraphs:[
+    ['Ramadan 2027 is expected to start on about 8 February. Eid al-Fitr, the festival at the end of the month, is expected on about 9 or 10 March. The exact dates depend on when people see the new moon, so they can change by a day.','Ramadan 2027 väntas börja omkring den 8 februari. Eid al-Fitr, högtiden när månaden är slut, väntas omkring den 9 eller 10 mars. De exakta datumen beror på när nymånen syns och kan därför skilja på en dag.'],
+    ['Your customers often buy before the month starts. For this reason, plan to have the dates in your shop or kitchen some weeks before the first day. December and January are a good time to ask for samples and a quote.','Dina kunder handlar ofta innan månaden börjar. Planera därför så att dadlarna finns i butiken eller köket några veckor före första dagen. December och januari är en bra tid att be om prov och offert.']]},
+   {heading:['Piarom or Mazafati?','Piarom eller Mazafati?'],paragraphs:[
+    ['Mazafati dates are soft and moist, with a dark skin and a very sweet taste, similar to syrup. They are a good choice for fresh consumption. Keep them cold.','Mazafati-dadlar är mjuka och saftiga, med mörkt skal och en mycket söt smak som påminner om sirap. De passar bra att äta som de är. Förvara dem kallt.'],
+    ['Piarom dates are semi-dry, with firm flesh similar to caramel. They keep well in a cool, dry place. This makes them practical for shelf displays and gift packs.','Piarom-dadlar är halvtorra, med fast fruktkött som påminner om kola. De håller bra på en sval, torr plats. Det gör dem praktiska för hyllan och för presentförpackningar.'],
+    ['If your customers know both varieties, stock both. If you are not sure, test samples first and ask your regular customers for their opinion.','Om dina kunder känner till båda sorterna kan du ha båda i sortimentet. Om du är osäker, testa prov först och fråga dina stamkunder vad de tycker.']]},
+   {heading:['Estimate the quantity and pack size','Uppskatta mängd och förpackningsstorlek'],paragraphs:[
+    ['Start with your sales from last Ramadan, if you have them. Add the orders that regular customers or event organisers have given you. If this is your first season, start with a careful quantity and agree early on a possible second delivery.','Utgå från förra årets försäljning under ramadan, om du har siffrorna. Lägg till beställningar från stamkunder eller arrangörer. Om det är din första säsong, börja med en försiktig mängd och kom tidigt överens om en möjlig andra leverans.'],
+    ['Shops often need small retail packs for families. Caterers and restaurants often need larger cartons for shared meals. Check your cold storage space before you order Mazafati dates.','Butiker behöver ofta små konsumentförpackningar för familjer. Cateringföretag och restauranger behöver ofta större kartonger till gemensamma måltider. Kontrollera ditt kylutrymme innan du beställer Mazafati-dadlar.'],
+    ['Record your sales each week in the season. These numbers help you to plan the next year. Also write down which pack size sold out first.','Notera försäljningen varje vecka under säsongen. Siffrorna hjälper dig att planera nästa år. Skriv också upp vilken förpackningsstorlek som tog slut först.']]},
+   {heading:['Add fruit next to the dates','Komplettera med frukt bredvid dadlarna'],paragraphs:[
+    ['A seasonal display can include more than dates. Sliced dried figs show their seed pattern and look good on a plate. Dried white mulberries are small, chewy berries that are easy to serve in a bowl.','En säsongshylla kan innehålla mer än dadlar. Skivade torkade fikon visar sitt frömönster och är dekorativa på ett fat. Torkade vita mullbär är små, sega bär som är lätta att servera i en skål.'],
+    ['Put each product in its own tray or pack. Then the moisture does not move from one product to another. Our products are 100% natural. We do not add sugar, preservatives or other additives.','Lägg varje produkt på ett eget fat eller i en egen förpackning. Då flyttar sig inte fukten från en produkt till en annan. Våra produkter är 100 % naturliga. Vi tillsätter inget socker, inga konserveringsmedel och inga andra tillsatser.']]},
+   {heading:['What to confirm with your supplier','Det här bör du bekräfta med leverantören'],paragraphs:[
+    ['Ask for the specification, the allergen information, the shelf life and the storage conditions. Confirm the price, the minimum order quantity, the pack size and the delivery date. If you sell to consumers in Sweden, the label must be in Swedish. Agree on who makes the label.','Be om specifikation, allergeninformation, hållbarhet och lagringsvillkor. Bekräfta pris, minsta ordermängd, förpackningsstorlek och leveransdatum. Om du säljer till konsumenter i Sverige ska märkningen vara på svenska. Kom överens om vem som tar fram etiketten.'],
+    ['Send us your enquiry with the variety, the quantity and the week when you need the goods. We then tell you what is available.','Skicka en förfrågan med sort, mängd och den vecka då du behöver varorna. Då berättar vi vad som finns tillgängligt.']]},
+  ],
+ },
+ {
   slug:'dried-fruit-for-christmas-gift-boxes',
   seoTitle:['Dried fruit for Christmas gift boxes','Torkad frukt till julklappar och presentaskar'],
   date:'2026-11-01',
