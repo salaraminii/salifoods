@@ -23,6 +23,8 @@ overrides:
   browserslist: '>=4.28.9'
   source-map-js: '>=1.2.2'
   es-toolkit: '>=1.53.1 <2'
+  semver@6: '>=6.3.2 <7'
+  semver@7: '>=7.8.6 <8'
   fast-uri@3: '>=3.1.9 <4'
   baseline-browser-mapping: '>=2.11.0'
   '@babel/core@7': '>=7.29.7 <8'
