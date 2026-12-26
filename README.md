@@ -18,7 +18,6 @@ enquiry list, quote form and a private owner inbox.
 - Enquiries and rate limits are stored in Cloudflare D1 (SQLite).
 - SEO: canonical URLs, hreflang, sitemap, Open Graph, JSON-LD and `llms.txt`.
 - IndexNow script tells search engines when pages change.
-- GitHub Actions run a daily health check of the live site.
 
 ## Tech stack
 
